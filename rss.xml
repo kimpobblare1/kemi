@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Thu, 26 Nov 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 6.21% 급등 5221…외국인 2.9조 순매수, 3개월여 만에 최대에 장중 최고가로 마감</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-11-30.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-11-30.html</guid>
+    <pubDate>Mon, 30 Nov 2026 18:00:00 +0900</pubDate>
+    <description>코스피가 6.21% 올라 5,221.17로 마감했어요. 외국인 3개월여 만의 최대 순매수, 장 막판 동시호가 급등, SK하이닉스 자사주 확대, 주가 폭등 속 공매도 6배 급증을 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 0.29% 오른 4711…금리 3.25% 인상에 4800 찍고 반납, 기관 7500억 매수</title>
