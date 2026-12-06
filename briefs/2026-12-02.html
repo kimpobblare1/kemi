@@ -39,8 +39,8 @@
 <style>
   :root{
     --bg:#FFFFFF; --surface:#F6F7F9; --border:#E8EAED;
-    --text:#16181C; --text-soft:#8A8F98; --accent:#0F9B8E; --accent-soft:#E4F6F3;
-    --up:#E5484D; --down:#3B82F6;
+    --text:#16181C; --text-soft:#646A73; --accent:#0A7A70; --accent-soft:#E4F6F3;
+    --up:#D42A36; --down:#2563EB;
   }
   *{box-sizing:border-box;}
   body{
@@ -111,6 +111,41 @@
   .flow-table th, .flow-table td{ text-align:left; }
   td.hl{ background:var(--accent-soft); position:relative; }
   td.hl::after{ content:'★ 교차'; display:inline-block; margin-left:8px; font-size:10.5px; font-weight:800; color:var(--accent); vertical-align:middle; }
+
+  /* gd-fix-20261206 : 디자인 리뷰 반영 */
+  .new-badge{position:static!important;display:inline-block;margin-left:3px;vertical-align:2px;background:#C8323A!important;color:#fff;font-size:9px;font-weight:800;padding:1px 4px!important;line-height:1.3;border-radius:5px}
+  .tab-nav{position:relative}
+  @media (max-width:1040px){.tab-nav::after{content:"";position:absolute;top:0;right:0;bottom:1px;width:36px;pointer-events:none;background:linear-gradient(to right,transparent,var(--surface) 80%)}}
+  .table-scroll{background:linear-gradient(to right,var(--surface) 30%,transparent) left center/24px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right center/24px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.14),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.14),transparent) right center/10px 100% no-repeat scroll}
+  .gd-summary{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:0 0 24px}
+  .gd-summary-title{font-size:13px;font-weight:800;color:var(--accent);margin:0 0 8px;display:flex;align-items:center}
+  .gd-summary ul{margin:0;padding-left:18px}
+  .gd-summary li{font-size:14.5px;line-height:1.65;margin:2px 0;color:var(--text)}
+  .gd-more-btn{display:block;width:100%;margin:6px 0 24px;padding:13px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--accent);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+  .gd-more-btn:hover{border-color:var(--accent)}
+  .post-card.gd-hidden{display:none}
+  .gi{display:inline-block;width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:5px;background:currentColor;flex-shrink:0;-webkit-mask:var(--gi) center/contain no-repeat;mask:var(--gi) center/contain no-repeat}
+.gi-bulb{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 22h4'/%3E%3Cpath d='M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z'/%3E%3C/svg%3E")}
+.gi-clock{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E")}
+.gi-alert{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 17h.01'/%3E%3C/svg%3E")}
+.gi-chart{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M8 16v-5M13 16V8M18 16v-3'/%3E%3C/svg%3E")}
+.gi-pen{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z'/%3E%3C/svg%3E")}
+.gi-eye{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E")}
+.gi-pin{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 17v5'/%3E%3Cpath d='M9 3h6l-1 6 3 3v2H7v-2l3-3z'/%3E%3C/svg%3E")}
+.gi-news{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Cpath d='M7 8h10M7 12h10M7 16h6'/%3E%3C/svg%3E")}
+.gi-book{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z'/%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'/%3E%3C/svg%3E")}
+.gi-mega{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z'/%3E%3Cpath d='M16 9a4 4 0 0 1 0 6'/%3E%3C/svg%3E")}
+.gi-cal{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E")}
+.gi-up{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l6-6 4 4 8-8'/%3E%3Cpath d='M15 7h6v6'/%3E%3C/svg%3E")}
+.gi-down{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7l6 6 4-4 8 8'/%3E%3Cpath d='M15 17h6v-6'/%3E%3C/svg%3E")}
+.gi-chat{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/%3E%3C/svg%3E")}
+.gi-share{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12v8h16v-8'/%3E%3Cpath d='M12 3v13M7 8l5-5 5 5'/%3E%3C/svg%3E")}
+.gi-hand{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-2a2 2 0 0 0-4 0'/%3E%3C/svg%3E")}
+.gi-sun{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
+.gi-moon{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'/%3E%3C/svg%3E")}
+.gi-check{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
+
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
 </head>
@@ -172,6 +207,9 @@
       <div class="chg up">▲ 0.48 (+0.07%)</div>
     </div>
   </div>
+
+  <div class="gd-summary"><p class="gd-summary-title"><span class="gi gi-check" aria-hidden="true"></span>한눈에 보기</p><ul><li>12월 2일 코스피는 외국인 매수에 장중 5,460선까지 올랐다가 1.22% 오른 5,348.86으로 마감해 5거래일 연속 상승했어요.</li><li>종가 5300선은 11월 12일 이후 14거래일 만이고, 외국인은 4거래일 연속 순매수했어요.</li></ul></div>
+
 
   <p>12/2 코스피는 <strong>1.87% 상승 출발 → 장중 5,460선(+3.34%) → 5,348.86(+1.22%) 마감</strong>이었어요. 장중 고점보다 112.24포인트 낮게 끝났지만, <strong>5거래일 연속 상승</strong>했고 종가 5300선은 11월 12일(5,342.73) 이후 14거래일 만이에요. 삼성전자·SK하이닉스는 장중 202,500원·1,332,000원까지 올라 12거래일 만에 "20만전자·130만닉스"를 찍었지만 차익 실현 매물에 밀렸어요. 코스닥은 0.07% 오른 732.20으로 강보합 마감했어요.</p>
 
@@ -277,11 +315,11 @@
   <!-- ===== 사이트 전용 섹션 끝 ===== -->
 
   <div class="example">
-    💡 참고: 공매도는 12/2 기준, 신용잔고 순위는 12/2 공표분이에요(신용잔고는 하루 1회 갱신, 실시간 아님). 표의 종목 가격·등락률은 개미데이터 집계 시점(넥스트레이드 시간외 포함) 기준이라 정규장 종가와 다를 수 있어요. 오늘은 시간외에서 많이 밀려 차이가 커요(예: 삼성전자 정규장 +1.19%·195,500원, 표 -0.62% / SK하이닉스 정규장 +2.46%·1,291,000원, 표 +0.40%). 시장 전체 신용융자잔고는 11/30 기준 <strong>24조7,624억 원으로 2,267억 원(-0.91%) 줄어 9거래일 연속 감소</strong>했어요. 미수금은 9,502억 원으로 나흘 만에 1조 원 아래로 내려왔고, 고객예탁금은 86.2조 원에서 87.7조 원으로 늘었어요.
+    <span class="gi gi-bulb" aria-hidden="true"></span>참고: 공매도는 12/2 기준, 신용잔고 순위는 12/2 공표분이에요(신용잔고는 하루 1회 갱신, 실시간 아님). 표의 종목 가격·등락률은 개미데이터 집계 시점(넥스트레이드 시간외 포함) 기준이라 정규장 종가와 다를 수 있어요. 오늘은 시간외에서 많이 밀려 차이가 커요(예: 삼성전자 정규장 +1.19%·195,500원, 표 -0.62% / SK하이닉스 정규장 +2.46%·1,291,000원, 표 +0.40%). 시장 전체 신용융자잔고는 11/30 기준 <strong>24조7,624억 원으로 2,267억 원(-0.91%) 줄어 9거래일 연속 감소</strong>했어요. 미수금은 9,502억 원으로 나흘 만에 1조 원 아래로 내려왔고, 고객예탁금은 86.2조 원에서 87.7조 원으로 늘었어요.
   </div>
   <p>공매도 비중 TOP5는 에코프로비엠(27.50%)·한화시스템(23.31%)·HLB테라퓨틱스(20.56%)·엘앤에프(20.23%)·강원랜드(18.05%)예요. 신용잔고 비율 TOP5는 HPSP(2.11%)·OCI홀딩스(2.10%)·심텍(1.93%)·에코프로(1.92%)·DB하이텍(1.88%)으로 반도체 소재·장비주가 많아요. 금액으로는 삼성전기(8,036억 원)가 1위이고, <strong>상위 5종목 중 삼성전기만 전날보다 잔고가 늘었어요</strong>.</p>
 
-  <h2>💡 이 데이터가 의미하는 것</h2>
+  <h2><span class="gi gi-bulb" aria-hidden="true"></span>이 데이터가 의미하는 것</h2>
   <div class="insight">
     <p>오늘은 <strong>"5300선은 되찾았지만, 높은 곳에선 파는 사람이 많았던 날"</strong>이에요. 한 증권사 연구원은 외국인의 4거래일 연속 순매수와 AI 관련주 반등이 상승을 이끌었지만, 젠슨 황 청문회를 앞둔 경계와 매크로 부담에 상승폭을 일부 반납했다고 봤어요(대신증권). 다른 연구원은 코스피가 먼저 바닥을 확인한 만큼 외국인 수급이 추세적으로 들어올 수 있고, 반등의 강도는 외국인이 결정할 것이라고 했어요(한화투자증권).</p>
     <p>외국인은 나흘째 사며 <strong>SK하이닉스를 다시 매수 1위</strong>로 올렸지만, 기관은 같은 종목을 사흘 연속 가장 많이 팔았어요. 교차 7종목 중 6종목이 엇갈렸다는 건, 5거래일 동안 12% 넘게 오른 지수를 두고 "더 간다"와 "이익 실현"으로 두 주체의 판단이 뚜렷하게 갈렸다는 뜻이에요.</p>
@@ -313,7 +351,7 @@
   </table>
   <p>코스피가 6% 넘게 오른 11/30에도 <strong>신용잔고는 2,267억 원 더 줄었어요</strong>. 9거래일 연속 감소로, 2025년 10월 24일(24조6,518억 원) 이후 가장 적은 수준이에요. 반등장에서 빚을 내 더 사기보다 <strong>오른 김에 신용을 갚은 투자자가 많았다는 뜻</strong>이에요. 미수금도 나흘 만에 1조 원 아래로 내려와, 단기 결제 부담은 조금 줄었어요. 지난 급락장 흐름은 <a href="/briefs/2026-11-26.html">11/26 시황</a>에서 볼 수 있어요.</p>
 
-  <h2>🔭 다음 관전 포인트</h2>
+  <h2><span class="gi gi-eye" aria-hidden="true"></span>다음 관전 포인트</h2>
   <div class="outlook">
     <ol style="margin:8px 0 0; padding-left:20px;">
       <li style="margin-bottom:10px;">코스피가 5300선을 지키며 6거래일 연속 상승할지 볼게요.</li>
@@ -323,18 +361,18 @@
     </ol>
   </div>
   <div class="caution">
-    ⚠️ 위 관전 포인트는 지금까지의 데이터 흐름에 근거한 참고용 서술이며, 특정 종목이나 지수의 매수·매도를 권유하는 내용이 아니에요. 시장은 언제든 예상과 다르게 움직일 수 있으니, 실제 투자 판단과 최종 결정은 반드시 본인의 책임 하에 신중하게 이뤄져야 합니다.
+    <span class="gi gi-alert" aria-hidden="true"></span>위 관전 포인트는 지금까지의 데이터 흐름에 근거한 참고용 서술이며, 특정 종목이나 지수의 매수·매도를 권유하는 내용이 아니에요. 시장은 언제든 예상과 다르게 움직일 수 있으니, 실제 투자 판단과 최종 결정은 반드시 본인의 책임 하에 신중하게 이뤄져야 합니다.
   </div>
 
   <h2>오늘 시황 정리</h2>
   <p>코스피는 장중 5,460선까지 올랐다가 1.22% 오른 5,348.86으로 마감, 5거래일 연속 상승했어요. 외국인은 SK하이닉스를 매수 1위로 샀고, 기관은 같은 종목을 사흘 연속 매도 1위로 팔았어요. 신용잔고는 24조7,624억 원으로 9거래일 연속 줄었고, 미수금은 9,502억 원으로 1조 원 아래로 내려왔어요.</p>
 
   <div class="disclaimer">
-    📊 이 글은 12/2 데이터를 기준으로 작성했어요. 기관·외국인 매매 데이터는 하루 중 정해진 시각의 집계라 다소 시차가 있을 수 있어요.
+    <span class="gi gi-chart" aria-hidden="true"></span>이 글은 12/2 데이터를 기준으로 작성했어요. 기관·외국인 매매 데이터는 하루 중 정해진 시각의 집계라 다소 시차가 있을 수 있어요.
   </div>
 
   <div class="disclaimer">
-    📝 이 글은 <a href="https://blog.naver.com/qrator_bin/224501793974" target="_blank" rel="noopener noreferrer">네이버 블로그</a>에서도 보실 수 있어요.
+    <span class="gi gi-pen" aria-hidden="true"></span>이 글은 <a href="https://blog.naver.com/qrator_bin/224501793974" target="_blank" rel="noopener noreferrer">네이버 블로그</a>에서도 보실 수 있어요.
   </div>
 
   <div class="post-nav">
@@ -349,5 +387,9 @@
     <a href="/insights.html">경제인사이트</a>
   </div>
 </div>
+<script>/* gd-fix-20261206 */(function(){
+var n=document.querySelector('.tab-nav-inner'),a=n&&n.querySelector('.tab-link.active');
+if(a&&n.scrollWidth>n.clientWidth){var x=a.getBoundingClientRect().left-n.getBoundingClientRect().left+n.scrollLeft;n.scrollLeft=Math.max(0,x-n.clientWidth/2+a.offsetWidth/2);}
+})();</script>
 </body>
 </html>

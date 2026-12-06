@@ -52,14 +52,14 @@
     --surface-2:#F6F7F9;
     --border:#E8EAED;
     --text:#16181C;
-    --text-soft:#8A8F98;
-    --accent:#0F9B8E;
+    --text-soft:#646A73;
+    --accent:#0A7A70;
     --accent-soft:#E4F6F3;
-    --up:#E5484D;
+    --up:#D42A36;
     --up-soft:#FDECEC;
-    --down:#3B82F6;
+    --down:#2563EB;
     --down-soft:#EAF2FE;
-    --flat:#9AA0A8;
+    --flat:#6E747D;
     --font-sans:'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-mono:'Pretendard', monospace;
     --max-w:1000px;
@@ -337,6 +337,56 @@
     .two-col-home{ gap:10px; }
     .two-col-home + .two-col-home{ margin-top:10px; }
   }
+
+  /* gd-fix-20261206 : 디자인 리뷰 반영 */
+  .new-badge{position:static!important;display:inline-block;margin-left:3px;vertical-align:2px;background:#C8323A!important;color:#fff;font-size:9px;font-weight:800;padding:1px 4px!important;line-height:1.3;border-radius:5px}
+  .tab-nav{position:relative}
+  @media (max-width:1040px){.tab-nav::after{content:"";position:absolute;top:0;right:0;bottom:1px;width:36px;pointer-events:none;background:linear-gradient(to right,transparent,var(--surface) 80%)}}
+  .table-scroll{background:linear-gradient(to right,var(--surface) 30%,transparent) left center/24px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right center/24px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.14),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.14),transparent) right center/10px 100% no-repeat scroll}
+  .gd-summary{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:0 0 24px}
+  .gd-summary-title{font-size:13px;font-weight:800;color:var(--accent);margin:0 0 8px;display:flex;align-items:center}
+  .gd-summary ul{margin:0;padding-left:18px}
+  .gd-summary li{font-size:14.5px;line-height:1.65;margin:2px 0;color:var(--text)}
+  .gd-more-btn{display:block;width:100%;margin:6px 0 24px;padding:13px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--accent);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+  .gd-more-btn:hover{border-color:var(--accent)}
+  .post-card.gd-hidden{display:none}
+  .gi{display:inline-block;width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:5px;background:currentColor;flex-shrink:0;-webkit-mask:var(--gi) center/contain no-repeat;mask:var(--gi) center/contain no-repeat}
+.gi-bulb{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 22h4'/%3E%3Cpath d='M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z'/%3E%3C/svg%3E")}
+.gi-clock{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E")}
+.gi-alert{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 17h.01'/%3E%3C/svg%3E")}
+.gi-chart{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M8 16v-5M13 16V8M18 16v-3'/%3E%3C/svg%3E")}
+.gi-pen{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z'/%3E%3C/svg%3E")}
+.gi-eye{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E")}
+.gi-pin{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 17v5'/%3E%3Cpath d='M9 3h6l-1 6 3 3v2H7v-2l3-3z'/%3E%3C/svg%3E")}
+.gi-news{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Cpath d='M7 8h10M7 12h10M7 16h6'/%3E%3C/svg%3E")}
+.gi-book{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z'/%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'/%3E%3C/svg%3E")}
+.gi-mega{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z'/%3E%3Cpath d='M16 9a4 4 0 0 1 0 6'/%3E%3C/svg%3E")}
+.gi-cal{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E")}
+.gi-up{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l6-6 4 4 8-8'/%3E%3Cpath d='M15 7h6v6'/%3E%3C/svg%3E")}
+.gi-down{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7l6 6 4-4 8 8'/%3E%3Cpath d='M15 17h6v-6'/%3E%3C/svg%3E")}
+.gi-chat{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/%3E%3C/svg%3E")}
+.gi-share{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12v8h16v-8'/%3E%3Cpath d='M12 3v13M7 8l5-5 5 5'/%3E%3C/svg%3E")}
+.gi-hand{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-2a2 2 0 0 0-4 0'/%3E%3C/svg%3E")}
+.gi-sun{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
+.gi-moon{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'/%3E%3C/svg%3E")}
+.gi-check{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
+
+
+  /* gd-mobile-cols */
+  @media (max-width:640px){ #matched-flow-tbody td:nth-child(4),table:has(#matched-flow-tbody) th:nth-child(4),#home-short-value-tbody td:nth-child(3),table:has(#home-short-value-tbody) th:nth-child(3),#home-credit-value-tbody td:nth-child(3),table:has(#home-credit-value-tbody) th:nth-child(3),#home-short-tbody td:nth-child(3),table:has(#home-short-tbody) th:nth-child(3),#home-credit-tbody td:nth-child(3),table:has(#home-credit-tbody) th:nth-child(3),#shortflow-tbody td:nth-child(4),table:has(#shortflow-tbody) th:nth-child(4),#creditflow-tbody td:nth-child(4),table:has(#creditflow-tbody) th:nth-child(4),#cap-tbody td:nth-child(4),table:has(#cap-tbody) th:nth-child(4),#volume-tbody td:nth-child(4),table:has(#volume-tbody) th:nth-child(4),#fluctuation-tbody td:nth-child(4),table:has(#fluctuation-tbody) th:nth-child(4),#instflow-tbody td:nth-child(4),table:has(#instflow-tbody) th:nth-child(4),#foreignflow-tbody td:nth-child(4),table:has(#foreignflow-tbody) th:nth-child(4){display:none} }
+
+  .topbar-inner{position:relative}
+  .theme-icon-btn{margin-left:auto;align-self:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--text-soft);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+  .theme-icon-btn:hover{color:var(--accent);border-color:var(--accent)}
+  .theme-icon-btn .switch-thumb{display:flex;font-size:16px}
+  .theme-icon-btn .gi{margin:0}
+  .gd-flow-note{font-size:11.5px;color:var(--text-soft);margin:-4px 0 16px;line-height:1.5}
+  .gd-flow-note a{color:var(--accent);font-weight:700}
+  @media (max-width:480px){ .brand-tag{display:none} .gd-flow-note{margin:-4px 0 12px} }
+
+  /* gd-chip: 비율 칩 글자 대비 (테두리 진하기로 크기 표현은 유지) */
+  :root:not(.dark) .ratio-chip{color:#8A4B06!important}
 </style>
 <script type="application/ld+json">
 {
@@ -405,6 +455,7 @@
 
 </svg></span><span class="brand-name">개미데이터</span></div>
     <span class="brand-tag">데일리 코스피 공매도 순위·신용잔고 보는 사이트</span>
+    <button class="theme-icon-btn" id="theme-toggle" role="switch" aria-checked="false" aria-label="다크 모드 전환" title="다크 모드" onclick="toggleTheme()"><span class="switch-thumb"><span class="gi gi-sun" aria-hidden="true"></span></span></button>
   </div>
   <nav class="tab-nav">
     <div class="tab-nav-inner">
@@ -423,58 +474,53 @@
     </div>
   </nav>
 </header>
-<div class="status-bar" id="status-bar">🔄 캐시 데이터 · 기준시각 2026. 10. 20. 오후 1:54:45</div>
+<div class="status-bar" id="status-bar"><span class="gi gi-clock" aria-hidden="true"></span>데이터 불러오는 중...</div>
 
 <main class="main-content">
 
   <!-- ================= HOME ================= -->
   <section id="page-home" class="page active">
-    <h2 class="page-title">시장 스냅샷</h2>
-    <p class="page-sub">코스피·코스닥 수급 현황과 공매도·신용잔고 TOP10 (ETF 제외)</p>
+    <h1 class="page-title">오늘의 코스피 수급·공매도·신용잔고</h1>
+    <p class="page-sub">개미데이터가 매일 정리해요 · 코스피·코스닥 수급 현황과 공매도·신용잔고 TOP10 (ETF 제외)</p>
 
-    <div class="theme-toggle-wrap">
-      <span class="theme-toggle-label">다크 모드</span>
-      <button class="switch" id="theme-toggle" role="switch" aria-checked="false" aria-label="다크 모드 전환" onclick="toggleTheme()">
-        <span class="switch-thumb">☀️</span>
-      </button>
-    </div>
 
     <div class="index-grid">
       <div class="index-card">
         <div class="index-head">
-          <div><div class="index-name">KOSPI</div><div class="index-value" id="kospi-value">5,522.94</div></div>
-          <div class="index-change chg-down" id="kospi-change"><span class="trend-mark">▼</span><span>245.07</span><span>4.25%</span></div>
+          <div><div class="index-name">KOSPI</div><div class="index-value" id="kospi-value">7,019.59</div></div>
+          <div class="index-change chg-up" id="kospi-change"><span class="trend-mark">▲</span><span>125.36</span><span>1.82%</span></div>
         </div>
         <div class="flow-row">
-          <div class="flow-item"><div class="flow-label">개인</div><div class="flow-value chg-up" id="kospi-individual">+10,690</div></div>
-          <div class="flow-item"><div class="flow-label">외국인</div><div class="flow-value chg-down" id="kospi-foreign">-8,048</div></div>
-          <div class="flow-item"><div class="flow-label">기관</div><div class="flow-value chg-down" id="kospi-institution">-7,991</div></div>
+          <div class="flow-item"><div class="flow-label">개인</div><div class="flow-value chg-down" id="kospi-individual">-19,841</div></div>
+          <div class="flow-item"><div class="flow-label">외국인</div><div class="flow-value chg-up" id="kospi-foreign">+235</div></div>
+          <div class="flow-item"><div class="flow-label">기관</div><div class="flow-value chg-up" id="kospi-institution">+10,202</div></div>
         </div>
       </div>
       <div class="index-card">
         <div class="index-head">
-          <div><div class="index-name">KOSDAQ</div><div class="index-value" id="kosdaq-value">783.38</div></div>
-          <div class="index-change chg-down" id="kosdaq-change"><span class="trend-mark">▼</span><span>25.51</span><span>3.15%</span></div>
+          <div><div class="index-name">KOSDAQ</div><div class="index-value" id="kosdaq-value">835.22</div></div>
+          <div class="index-change chg-up" id="kosdaq-change"><span class="trend-mark">▲</span><span>8.10</span><span>0.98%</span></div>
         </div>
         <div class="flow-row">
-          <div class="flow-item"><div class="flow-label">개인</div><div class="flow-value chg-up" id="kosdaq-individual">+3,165</div></div>
-          <div class="flow-item"><div class="flow-label">외국인</div><div class="flow-value chg-down" id="kosdaq-foreign">-2,452</div></div>
-          <div class="flow-item"><div class="flow-label">기관</div><div class="flow-value chg-down" id="kosdaq-institution">-677</div></div>
+          <div class="flow-item"><div class="flow-label">개인</div><div class="flow-value chg-up" id="kosdaq-individual">+1,174</div></div>
+          <div class="flow-item"><div class="flow-label">외국인</div><div class="flow-value chg-down" id="kosdaq-foreign">-747</div></div>
+          <div class="flow-item"><div class="flow-label">기관</div><div class="flow-value chg-down" id="kosdaq-institution">-265</div></div>
         </div>
       </div>
       <div class="index-card credit-card">
         <div class="index-head">
-          <div><div class="index-name">신용잔고 · 시장전체</div><div class="index-value" id="market-credit-value">32.3조원</div></div>
+          <div><div class="index-name">신용잔고 · 시장전체</div><div class="index-value" id="market-credit-value">33.1조원</div></div>
           <span class="daily-badge">일간</span>
         </div>
-        <div class="credit-asof" id="market-credit-asof">⏰ 10/16 기준 · 실시간 아님 (하루 1회 갱신)</div>
-        <div class="index-change chg-down" id="market-credit-change" style="margin-bottom:10px;"><span class="trend-mark">▼</span><span>4,971억</span><span>1.52%</span></div>
+        <div class="credit-asof" id="market-credit-asof"><span class="gi gi-clock" aria-hidden="true"></span>09/17 기준 · 실시간 아님 (하루 1회 갱신)</div>
+        <div class="index-change chg-down" id="market-credit-change" style="margin-bottom:10px;"><span class="trend-mark">▼</span><span>5억</span><span>0.00%</span></div>
         <div class="credit-sub-row">
-          <div class="credit-sub-item"><div class="flow-label">고객예탁금</div><div class="credit-sub-value" id="market-credit-deposit">94.4조원</div></div>
-          <div class="credit-sub-item"><div class="flow-label">미수금</div><div class="credit-sub-value" id="market-credit-unsettled">12,323억</div></div>
+          <div class="credit-sub-item"><div class="flow-label">고객예탁금</div><div class="credit-sub-value" id="market-credit-deposit">97.5조원</div></div>
+          <div class="credit-sub-item"><div class="flow-label">미수금</div><div class="credit-sub-value" id="market-credit-unsettled">10,138억</div></div>
         </div>
       </div>
     </div>
+    <p class="gd-flow-note"><span class="gi gi-clock" aria-hidden="true"></span>카드의 개인·외국인·기관 금액(억 원)은 장중 잠정 집계라 장 마감 확정치와 다를 수 있어요. 확정치는 <a href="/market-brief.html">시황분석</a>에서 확인하세요.</p>
 
     <!-- ================= 최신 시황·수급분석 글 (2026-09-22 추가) ================= -->
     <!-- SEO 목적: 홈페이지(가장 크롤링 우선순위가 높은 페이지)에서 최신 briefs/flows 글로
@@ -483,7 +529,7 @@
          매일 새 글 발행 시 맨 위에 새 카드 1개를 넣고 가장 오래된 카드 1개를 빼서 4개를 유지(9/28부터 통합 글 1개/일). -->
     <div class="panel" style="margin-bottom:14px;">
       <div class="panel-head">
-        <h3>📰 최신 시황·수급분석</h3>
+        <h3><span class="gi gi-news" aria-hidden="true"></span>최신 시황·수급분석</h3>
       </div>
       <div style="padding:4px 16px 16px;">
         <a href="/briefs/2026-12-05-weekly.html" class="latest-post-link">
@@ -545,7 +591,7 @@
 
     <div class="panel" style="margin-bottom:14px;">
       <div class="panel-head"><h3>수급 일치 종목</h3><span class="rank-badge">기관·외국인 동시매매</span></div>
-      <div class="info-note" style="margin:12px 16px 12px;">💡 기관·외국인이 같은 방향으로 동시에 사고판 종목이에요 (ETF 제외)</div>
+      <div class="info-note" style="margin:12px 16px 12px;"><span class="gi gi-bulb" aria-hidden="true"></span>기관·외국인이 같은 방향으로 동시에 사고판 종목이에요 (ETF 제외)</div>
       <div class="flow-toggle-row">
         <button class="flow-toggle-btn active" id="matched-buy-btn" onclick="setMatchedView('buy')">동시 순매수</button>
         <button class="flow-toggle-btn" id="matched-sell-btn" onclick="setMatchedView('sell')">동시 순매도</button>
@@ -563,90 +609,90 @@
     <div class="two-col-home" style="margin-bottom:14px;">
       <div class="panel">
         <div class="panel-head"><h3>공매도 금액 TOP10</h3><span class="rank-badge" data-asof="short">LIVE</span></div>
-        <div class="info-note" style="margin:12px 16px 12px;">⏰ 공매도 데이터는 <span class="asof-ref" data-metric="short">-</span> 기준이에요</div>
+        <div class="info-note" style="margin:12px 16px 12px;"><span class="gi gi-clock" aria-hidden="true"></span>공매도 데이터는 <span class="asof-ref" data-metric="short">-</span> 기준이에요</div>
         <div class="table-scroll">
         <table class="data-table">
           <thead><tr><th>종목명</th><th class="num-th">현재가</th><th class="num-th">변동금액</th><th class="num-th">등락률</th><th class="num-th">공매도비중</th><th class="num-th amount-th">공매도금액(억)</th></tr></thead>
           <tbody id="home-short-value-tbody">
     <tr>
-      <td class="name-cell">LG에너지솔루션</td>
-      <td class="num-cell">412,500</td>
-      <td class="num-cell chg-down">▼ 19,500</td>
-      <td class="num-cell chg-down">▼ 4.51%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(177,93,9);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.63)">19.61%</span></td>
-      <td class="num-cell amount-cell">878</td>
+      <td class="name-cell">삼성전자</td>
+      <td class="num-cell">274,000</td>
+      <td class="num-cell chg-up">▲ 13,000</td>
+      <td class="num-cell chg-up">▲ 4.98%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.33)">4.34%</span></td>
+      <td class="num-cell amount-cell">2,717</td>
     </tr>
     <tr>
-      <td class="name-cell">한미반도체</td>
-      <td class="num-cell">199,800</td>
-      <td class="num-cell chg-down">▼ 12,200</td>
-      <td class="num-cell chg-down">▼ 5.75%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(180,99,12);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.60)">17.97%</span></td>
-      <td class="num-cell amount-cell">386</td>
+      <td class="name-cell">SK하이닉스</td>
+      <td class="num-cell">1,875,000</td>
+      <td class="num-cell chg-up">▲ 18,000</td>
+      <td class="num-cell chg-up">▲ 0.97%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,151,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">2.16%</span></td>
+      <td class="num-cell amount-cell">2,592</td>
+    </tr>
+    <tr>
+      <td class="name-cell">이수페타시스</td>
+      <td class="num-cell">108,400</td>
+      <td class="num-cell chg-up">▲ 4,700</td>
+      <td class="num-cell chg-up">▲ 4.53%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(192,120,24);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.47)">11.62%</span></td>
+      <td class="num-cell amount-cell">396</td>
+    </tr>
+    <tr>
+      <td class="name-cell">NAVER</td>
+      <td class="num-cell">197,800</td>
+      <td class="num-cell chg-up">▲ 100</td>
+      <td class="num-cell chg-up">▲ 0.05%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(195,124,27);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.44)">10.23%</span></td>
+      <td class="num-cell amount-cell">365</td>
+    </tr>
+    <tr>
+      <td class="name-cell">두산에너빌리티</td>
+      <td class="num-cell">85,600</td>
+      <td class="num-cell chg-up">▲ 700</td>
+      <td class="num-cell chg-up">▲ 0.82%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(199,132,31);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.40)">8.02%</span></td>
+      <td class="num-cell amount-cell">316</td>
+    </tr>
+    <tr>
+      <td class="name-cell">대우건설</td>
+      <td class="num-cell">18,460</td>
+      <td class="num-cell chg-down">▼ 450</td>
+      <td class="num-cell chg-down">▼ 2.38%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(197,128,29);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.42)">9.02%</span></td>
+      <td class="num-cell amount-cell">138</td>
     </tr>
     <tr>
       <td class="name-cell">한화시스템</td>
-      <td class="num-cell">70,800</td>
-      <td class="num-cell chg-down">▼ 11,200</td>
-      <td class="num-cell chg-down">▼ 13.66%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">21.87%</span></td>
-      <td class="num-cell amount-cell">333</td>
-    </tr>
-    <tr>
-      <td class="name-cell">주성엔지니어링</td>
-      <td class="num-cell">201,000</td>
-      <td class="num-cell chg-down">▼ 8,500</td>
-      <td class="num-cell chg-down">▼ 4.06%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(193,122,25);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.46)">11.00%</span></td>
-      <td class="num-cell amount-cell">328</td>
-    </tr>
-    <tr>
-      <td class="name-cell">에코프로비엠</td>
-      <td class="num-cell">106,000</td>
-      <td class="num-cell chg-down">▼ 9,800</td>
-      <td class="num-cell chg-down">▼ 8.46%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">24.05%</span></td>
-      <td class="num-cell amount-cell">189</td>
-    </tr>
-    <tr>
-      <td class="name-cell">한국항공우주</td>
-      <td class="num-cell">108,900</td>
-      <td class="num-cell chg-down">▼ 7,700</td>
-      <td class="num-cell chg-down">▼ 6.60%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">22.45%</span></td>
-      <td class="num-cell amount-cell">171</td>
-    </tr>
-    <tr>
-      <td class="name-cell">리노공업</td>
-      <td class="num-cell">68,200</td>
-      <td class="num-cell chg-down">▼ 1,200</td>
-      <td class="num-cell chg-down">▼ 1.73%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">20.15%</span></td>
-      <td class="num-cell amount-cell">160</td>
-    </tr>
-    <tr>
-      <td class="name-cell">한화오션</td>
-      <td class="num-cell">59,150</td>
-      <td class="num-cell chg-down">▼ 5,050</td>
-      <td class="num-cell chg-down">▼ 7.87%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(212,155,44);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.26)">0.89%</span></td>
-      <td class="num-cell amount-cell">133</td>
+      <td class="num-cell">78,200</td>
+      <td class="num-cell chg-down">▼ 1,800</td>
+      <td class="num-cell chg-down">▼ 2.25%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(202,137,34);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.37)">6.38%</span></td>
+      <td class="num-cell amount-cell">113</td>
     </tr>
     <tr>
       <td class="name-cell">에코프로</td>
-      <td class="num-cell">83,800</td>
-      <td class="num-cell chg-down">▼ 6,600</td>
-      <td class="num-cell chg-down">▼ 7.30%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(201,135,33);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.38)">7.08%</span></td>
-      <td class="num-cell amount-cell">121</td>
+      <td class="num-cell">79,800</td>
+      <td class="num-cell chg-down">▼ 1,300</td>
+      <td class="num-cell chg-down">▼ 1.60%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(184,106,16);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.55)">15.68%</span></td>
+      <td class="num-cell amount-cell">110</td>
     </tr>
     <tr>
-      <td class="name-cell">신한지주</td>
-      <td class="num-cell">90,600</td>
-      <td class="num-cell chg-down">▼ 2,700</td>
-      <td class="num-cell chg-down">▼ 2.89%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(192,119,24);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.47)">11.74%</span></td>
-      <td class="num-cell amount-cell">117</td>
+      <td class="name-cell">현대해상</td>
+      <td class="num-cell">49,200</td>
+      <td class="num-cell chg-up">▲ 400</td>
+      <td class="num-cell chg-up">▲ 0.82%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">23.04%</span></td>
+      <td class="num-cell amount-cell">84</td>
+    </tr>
+    <tr>
+      <td class="name-cell">브이엠</td>
+      <td class="num-cell">54,500</td>
+      <td class="num-cell chg-down">▼ 600</td>
+      <td class="num-cell chg-down">▼ 1.09%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(199,131,31);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.40)">8.08%</span></td>
+      <td class="num-cell amount-cell">71</td>
     </tr></tbody>
         </table>
         </div>
@@ -654,100 +700,100 @@
       </div>
       <div class="panel">
         <div class="panel-head"><h3>신용잔고 금액 TOP10</h3><span class="rank-badge" data-asof="credit">일간</span></div>
-        <div class="info-note" style="margin:12px 16px 12px;">⏰ 신용잔고는 실시간이 아니라 하루 한 번 갱신되는 데이터예요</div>
+        <div class="info-note" style="margin:12px 16px 12px;"><span class="gi gi-clock" aria-hidden="true"></span>신용잔고는 실시간이 아니라 하루 한 번 갱신되는 데이터예요</div>
         <div class="table-scroll">
         <table class="data-table">
           <thead><tr><th>종목명</th><th class="num-th">현재가</th><th class="num-th">변동금액</th><th class="num-th">등락률</th><th class="num-th">신용잔고비율</th><th class="num-th">시총대비</th><th class="num-th amount-th">신용잔고금액(억)</th></tr></thead>
           <tbody id="home-credit-value-tbody">
     <tr>
       <td class="name-cell">삼성전기</td>
-      <td class="num-cell">1,160,000</td>
-      <td class="num-cell chg-down">▼ 10,000</td>
-      <td class="num-cell chg-down">▼ 0.85%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(211,152,43);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.27)">0.84%</span></td>
+      <td class="num-cell">1,417,000</td>
+      <td class="num-cell chg-up">▲ 29,000</td>
+      <td class="num-cell chg-up">▲ 2.09%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,152,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">0.96%</span></td>
       <td class="num-cell"><span class="ratio-chip" style="color:rgb(211,152,43);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.27)">0.86%</span></td>
-      <td class="num-cell amount-cell">7,780</td>
+      <td class="num-cell amount-cell">9,013</td>
     </tr>
     <tr>
       <td class="name-cell">두산에너빌리티</td>
-      <td class="num-cell">62,300</td>
-      <td class="num-cell chg-down">▼ 4,300</td>
-      <td class="num-cell chg-down">▼ 6.46%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(209,149,41);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.29)">1.37%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(208,148,40);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.30)">1.53%</span></td>
-      <td class="num-cell amount-cell">6,516</td>
+      <td class="num-cell">85,500</td>
+      <td class="num-cell chg-up">▲ 600</td>
+      <td class="num-cell chg-up">▲ 0.71%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(209,149,41);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.29)">1.35%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(209,150,41);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.29)">1.19%</span></td>
+      <td class="num-cell amount-cell">6,655</td>
     </tr>
     <tr>
       <td class="name-cell">NAVER</td>
-      <td class="num-cell">177,400</td>
-      <td class="num-cell chg-down">▼ 5,500</td>
-      <td class="num-cell chg-down">▼ 3.01%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,146,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.31)">1.87%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.05%</span></td>
-      <td class="num-cell amount-cell">5,695</td>
+      <td class="num-cell">197,800</td>
+      <td class="num-cell chg-up">▲ 100</td>
+      <td class="num-cell chg-up">▲ 0.05%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,145,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">1.94%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,145,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.02%</span></td>
+      <td class="num-cell amount-cell">6,091</td>
     </tr>
     <tr>
       <td class="name-cell">알테오젠</td>
-      <td class="num-cell">231,000</td>
-      <td class="num-cell chg-down">▼ 8,000</td>
-      <td class="num-cell chg-down">▼ 3.35%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,143,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.33)">2.21%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(204,140,36);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.35)">2.75%</span></td>
-      <td class="num-cell amount-cell">4,566</td>
+      <td class="num-cell">257,000</td>
+      <td class="num-cell chg-up">▲ 3,500</td>
+      <td class="num-cell chg-up">▲ 1.38%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(205,142,37);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.34)">2.42%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(203,139,35);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.36)">2.89%</span></td>
+      <td class="num-cell amount-cell">5,134</td>
     </tr>
     <tr>
       <td class="name-cell">삼성SDI</td>
-      <td class="num-cell">564,000</td>
-      <td class="num-cell chg-down">▼ 28,000</td>
-      <td class="num-cell chg-down">▼ 4.73%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,150,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.29)">1.14%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(211,152,43);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">0.92%</span></td>
-      <td class="num-cell amount-cell">4,373</td>
+      <td class="num-cell">533,000</td>
+      <td class="num-cell chg-down">▼ 8,000</td>
+      <td class="num-cell chg-down">▼ 1.48%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,151,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">1.10%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,152,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">0.95%</span></td>
+      <td class="num-cell amount-cell">4,167</td>
     </tr>
     <tr>
       <td class="name-cell">한화오션</td>
-      <td class="num-cell">59,100</td>
-      <td class="num-cell chg-down">▼ 5,100</td>
-      <td class="num-cell chg-down">▼ 7.94%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,151,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.29)">1.13%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(208,148,40);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.30)">1.54%</span></td>
-      <td class="num-cell amount-cell">3,047</td>
+      <td class="num-cell">82,100</td>
+      <td class="num-cell chg-down">▼ 800</td>
+      <td class="num-cell chg-down">▼ 0.97%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(209,150,41);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.29)">1.21%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(209,149,41);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.29)">1.34%</span></td>
+      <td class="num-cell amount-cell">3,435</td>
     </tr>
     <tr>
       <td class="name-cell">에코프로</td>
-      <td class="num-cell">83,800</td>
-      <td class="num-cell chg-down">▼ 6,600</td>
-      <td class="num-cell chg-down">▼ 7.30%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.33)">2.17%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(205,142,37);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.34)">2.38%</span></td>
-      <td class="num-cell amount-cell">2,919</td>
-    </tr>
-    <tr>
-      <td class="name-cell">LG전자</td>
-      <td class="num-cell">163,000</td>
-      <td class="num-cell chg-down">▼ 7,500</td>
-      <td class="num-cell chg-down">▼ 4.40%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(211,152,43);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.27)">0.84%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,152,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">0.94%</span></td>
-      <td class="num-cell amount-cell">2,618</td>
-    </tr>
-    <tr>
-      <td class="name-cell">POSCO홀딩스</td>
-      <td class="num-cell">302,500</td>
-      <td class="num-cell chg-down">▼ 12,000</td>
-      <td class="num-cell chg-down">▼ 3.82%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,152,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">0.96%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,151,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">1.04%</span></td>
-      <td class="num-cell amount-cell">2,574</td>
+      <td class="num-cell">79,800</td>
+      <td class="num-cell chg-down">▼ 1,300</td>
+      <td class="num-cell chg-down">▼ 1.60%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(205,143,37);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.33)">2.24%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(204,140,36);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.35)">2.72%</span></td>
+      <td class="num-cell amount-cell">3,043</td>
     </tr>
     <tr>
       <td class="name-cell">한미반도체</td>
-      <td class="num-cell">199,900</td>
-      <td class="num-cell chg-down">▼ 12,100</td>
-      <td class="num-cell chg-down">▼ 5.71%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(209,150,41);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.29)">1.24%</span></td>
+      <td class="num-cell">237,500</td>
+      <td class="num-cell chg-up">▲ 1,500</td>
+      <td class="num-cell chg-up">▲ 0.64%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(209,149,41);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.30)">1.40%</span></td>
       <td class="num-cell"><span class="ratio-chip" style="color:rgb(209,150,41);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.29)">1.22%</span></td>
-      <td class="num-cell amount-cell">2,532</td>
+      <td class="num-cell amount-cell">2,800</td>
+    </tr>
+    <tr>
+      <td class="name-cell">LS ELECTRIC</td>
+      <td class="num-cell">208,000</td>
+      <td class="num-cell chg-down">▼ 3,500</td>
+      <td class="num-cell chg-down">▼ 1.65%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(211,152,43);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">0.90%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(211,153,43);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.27)">0.82%</span></td>
+      <td class="num-cell amount-cell">2,595</td>
+    </tr>
+    <tr>
+      <td class="name-cell">POSCO홀딩스</td>
+      <td class="num-cell">319,500</td>
+      <td class="num-cell chg-down">▼ 3,500</td>
+      <td class="num-cell chg-down">▼ 1.08%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,152,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">0.94%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(210,151,42);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.28)">1.00%</span></td>
+      <td class="num-cell amount-cell">2,567</td>
     </tr></tbody>
         </table>
         </div>
@@ -758,90 +804,90 @@
     <div class="two-col-home">
       <div class="panel">
         <div class="panel-head"><h3>공매도 비중 TOP10</h3><span class="rank-badge" data-asof="short">LIVE</span></div>
-        <div class="info-note" style="margin:12px 16px 12px;">⏰ 공매도 데이터는 <span class="asof-ref" data-metric="short">-</span> 기준이에요</div>
+        <div class="info-note" style="margin:12px 16px 12px;"><span class="gi gi-clock" aria-hidden="true"></span>공매도 데이터는 <span class="asof-ref" data-metric="short">-</span> 기준이에요</div>
         <div class="table-scroll">
         <table class="data-table">
           <thead><tr><th>종목명</th><th class="num-th">현재가</th><th class="num-th">변동금액</th><th class="num-th">등락률</th><th class="num-th">공매도비중</th><th class="num-th amount-th">공매도금액(억)</th></tr></thead>
           <tbody id="home-short-tbody">
     <tr>
-      <td class="name-cell">파트론</td>
-      <td class="num-cell">4,820</td>
-      <td class="num-cell chg-up">▲ 70</td>
-      <td class="num-cell chg-up">▲ 1.47%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">36.22%</span></td>
-      <td class="num-cell amount-cell">6</td>
+      <td class="name-cell">넥써쓰</td>
+      <td class="num-cell">1,810</td>
+      <td class="num-cell chg-down">▼ 8</td>
+      <td class="num-cell chg-down">▼ 0.44%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">35.84%</span></td>
+      <td class="num-cell amount-cell">2</td>
     </tr>
     <tr>
-      <td class="name-cell">에코프로비엠</td>
-      <td class="num-cell">106,000</td>
-      <td class="num-cell chg-down">▼ 9,800</td>
-      <td class="num-cell chg-down">▼ 8.46%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">24.05%</span></td>
-      <td class="num-cell amount-cell">189</td>
+      <td class="name-cell">현대해상</td>
+      <td class="num-cell">49,200</td>
+      <td class="num-cell chg-up">▲ 400</td>
+      <td class="num-cell chg-up">▲ 0.82%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">23.04%</span></td>
+      <td class="num-cell amount-cell">84</td>
     </tr>
     <tr>
-      <td class="name-cell">한국항공우주</td>
-      <td class="num-cell">108,900</td>
-      <td class="num-cell chg-down">▼ 7,700</td>
-      <td class="num-cell chg-down">▼ 6.60%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">22.45%</span></td>
-      <td class="num-cell amount-cell">171</td>
-    </tr>
-    <tr>
-      <td class="name-cell">한화시스템</td>
-      <td class="num-cell">70,800</td>
-      <td class="num-cell chg-down">▼ 11,200</td>
-      <td class="num-cell chg-down">▼ 13.66%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">21.87%</span></td>
-      <td class="num-cell amount-cell">333</td>
-    </tr>
-    <tr>
-      <td class="name-cell">리노공업</td>
-      <td class="num-cell">68,200</td>
-      <td class="num-cell chg-down">▼ 1,200</td>
-      <td class="num-cell chg-down">▼ 1.73%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(176,92,8);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.64)">20.15%</span></td>
-      <td class="num-cell amount-cell">160</td>
-    </tr>
-    <tr>
-      <td class="name-cell">LG에너지솔루션</td>
-      <td class="num-cell">412,500</td>
-      <td class="num-cell chg-down">▼ 19,500</td>
-      <td class="num-cell chg-down">▼ 4.51%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(177,93,9);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.63)">19.61%</span></td>
-      <td class="num-cell amount-cell">878</td>
-    </tr>
-    <tr>
-      <td class="name-cell">한미반도체</td>
-      <td class="num-cell">199,800</td>
-      <td class="num-cell chg-down">▼ 12,200</td>
-      <td class="num-cell chg-down">▼ 5.75%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(180,99,12);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.60)">17.97%</span></td>
-      <td class="num-cell amount-cell">386</td>
-    </tr>
-    <tr>
-      <td class="name-cell">실리콘투</td>
-      <td class="num-cell">32,900</td>
-      <td class="num-cell chg-down">▼ 1,350</td>
-      <td class="num-cell chg-down">▼ 3.94%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(188,113,20);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.51)">13.57%</span></td>
-      <td class="num-cell amount-cell">51</td>
+      <td class="name-cell">에코프로</td>
+      <td class="num-cell">79,800</td>
+      <td class="num-cell chg-down">▼ 1,300</td>
+      <td class="num-cell chg-down">▼ 1.60%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(184,106,16);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.55)">15.68%</span></td>
+      <td class="num-cell amount-cell">110</td>
     </tr>
     <tr>
       <td class="name-cell">한화생명</td>
-      <td class="num-cell">4,600</td>
-      <td class="num-cell chg-down">▼ 195</td>
-      <td class="num-cell chg-down">▼ 4.07%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(190,116,22);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.49)">12.66%</span></td>
+      <td class="num-cell">5,800</td>
+      <td class="num-cell chg-down">▼ 60</td>
+      <td class="num-cell chg-down">▼ 1.02%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(185,108,17);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.54)">15.24%</span></td>
+      <td class="num-cell amount-cell">27</td>
+    </tr>
+    <tr>
+      <td class="name-cell">현대바이오</td>
+      <td class="num-cell">6,990</td>
+      <td class="num-cell chg-up">▲ 190</td>
+      <td class="num-cell chg-up">▲ 2.79%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(187,110,19);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.53)">14.46%</span></td>
       <td class="num-cell amount-cell">9</td>
     </tr>
     <tr>
-      <td class="name-cell">LG디스플레이</td>
-      <td class="num-cell">7,270</td>
-      <td class="num-cell chg-down">▼ 190</td>
-      <td class="num-cell chg-down">▼ 2.55%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(190,117,22);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.49)">12.48%</span></td>
-      <td class="num-cell amount-cell">20</td>
+      <td class="name-cell">이수페타시스</td>
+      <td class="num-cell">108,400</td>
+      <td class="num-cell chg-up">▲ 4,700</td>
+      <td class="num-cell chg-up">▲ 4.53%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(192,120,24);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.47)">11.62%</span></td>
+      <td class="num-cell amount-cell">396</td>
+    </tr>
+    <tr>
+      <td class="name-cell">한온시스템</td>
+      <td class="num-cell">3,340</td>
+      <td class="num-cell chg-down">▼ 105</td>
+      <td class="num-cell chg-down">▼ 3.05%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(194,124,26);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.45)">10.39%</span></td>
+      <td class="num-cell amount-cell">14</td>
+    </tr>
+    <tr>
+      <td class="name-cell">NAVER</td>
+      <td class="num-cell">197,800</td>
+      <td class="num-cell chg-up">▲ 100</td>
+      <td class="num-cell chg-up">▲ 0.05%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(195,124,27);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.44)">10.23%</span></td>
+      <td class="num-cell amount-cell">365</td>
+    </tr>
+    <tr>
+      <td class="name-cell">고영</td>
+      <td class="num-cell">28,400</td>
+      <td class="num-cell chg-up">▲ 750</td>
+      <td class="num-cell chg-up">▲ 2.71%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(196,127,28);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.43)">9.50%</span></td>
+      <td class="num-cell amount-cell">42</td>
+    </tr>
+    <tr>
+      <td class="name-cell">대우건설</td>
+      <td class="num-cell">18,460</td>
+      <td class="num-cell chg-down">▼ 450</td>
+      <td class="num-cell chg-down">▼ 2.38%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(197,128,29);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.42)">9.02%</span></td>
+      <td class="num-cell amount-cell">138</td>
     </tr></tbody>
         </table>
         </div>
@@ -849,100 +895,100 @@
       </div>
       <div class="panel">
         <div class="panel-head"><h3>신용잔고 비율 TOP10</h3><span class="rank-badge" data-asof="credit">일간</span></div>
-        <div class="info-note" style="margin:12px 16px 12px;">⏰ 신용잔고는 실시간이 아니라 하루 한 번 갱신되는 데이터예요</div>
+        <div class="info-note" style="margin:12px 16px 12px;"><span class="gi gi-clock" aria-hidden="true"></span>신용잔고는 실시간이 아니라 하루 한 번 갱신되는 데이터예요</div>
         <div class="table-scroll">
         <table class="data-table">
           <thead><tr><th>종목명</th><th class="num-th">현재가</th><th class="num-th">변동금액</th><th class="num-th">등락률</th><th class="num-th">신용잔고비율</th><th class="num-th">시총대비</th><th class="num-th amount-th">신용잔고금액(억)</th></tr></thead>
           <tbody id="home-credit-tbody">
     <tr>
-      <td class="name-cell">OCI홀딩스</td>
-      <td class="num-cell">200,500</td>
-      <td class="num-cell chg-down">▼ 17,500</td>
-      <td class="num-cell chg-down">▼ 8.03%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(204,141,36);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.34)">2.55%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(205,142,37);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.34)">2.43%</span></td>
-      <td class="num-cell amount-cell">984</td>
+      <td class="name-cell">제주반도체</td>
+      <td class="num-cell">74,900</td>
+      <td class="num-cell chg-up">▲ 1,500</td>
+      <td class="num-cell chg-up">▲ 2.04%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(198,130,30);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.41)">4.26%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(199,133,31);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.39)">3.84%</span></td>
+      <td class="num-cell amount-cell">971</td>
     </tr>
     <tr>
-      <td class="name-cell">파마리서치</td>
-      <td class="num-cell">267,500</td>
-      <td class="num-cell chg-down">▼ 10,000</td>
-      <td class="num-cell chg-down">▼ 3.60%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(205,142,37);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.34)">2.48%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(203,139,35);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.35)">2.87%</span></td>
-      <td class="num-cell amount-cell">828</td>
+      <td class="name-cell">OCI홀딩스</td>
+      <td class="num-cell">195,900</td>
+      <td class="num-cell chg-down">▼ 8,100</td>
+      <td class="num-cell chg-down">▼ 3.97%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(204,141,36);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.34)">2.59%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(204,141,36);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.34)">2.62%</span></td>
+      <td class="num-cell amount-cell">1,004</td>
     </tr>
     <tr>
       <td class="name-cell">알테오젠</td>
-      <td class="num-cell">231,000</td>
-      <td class="num-cell chg-down">▼ 8,000</td>
-      <td class="num-cell chg-down">▼ 3.35%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,143,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.33)">2.21%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(204,140,36);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.35)">2.75%</span></td>
-      <td class="num-cell amount-cell">4,566</td>
+      <td class="num-cell">257,000</td>
+      <td class="num-cell chg-up">▲ 3,500</td>
+      <td class="num-cell chg-up">▲ 1.38%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(205,142,37);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.34)">2.42%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(203,139,35);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.36)">2.89%</span></td>
+      <td class="num-cell amount-cell">5,134</td>
+    </tr>
+    <tr>
+      <td class="name-cell">파마리서치</td>
+      <td class="num-cell">326,500</td>
+      <td class="num-cell chg-down">▼ 1,000</td>
+      <td class="num-cell chg-down">▼ 0.31%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(205,142,37);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.33)">2.35%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(205,142,37);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.34)">2.48%</span></td>
+      <td class="num-cell amount-cell">851</td>
     </tr>
     <tr>
       <td class="name-cell">에코프로</td>
-      <td class="num-cell">83,800</td>
-      <td class="num-cell chg-down">▼ 6,600</td>
-      <td class="num-cell chg-down">▼ 7.30%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.33)">2.17%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(205,142,37);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.34)">2.38%</span></td>
-      <td class="num-cell amount-cell">2,919</td>
+      <td class="num-cell">79,800</td>
+      <td class="num-cell chg-down">▼ 1,300</td>
+      <td class="num-cell chg-down">▼ 1.60%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(205,143,37);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.33)">2.24%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(204,140,36);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.35)">2.72%</span></td>
+      <td class="num-cell amount-cell">3,043</td>
     </tr>
     <tr>
       <td class="name-cell">LG씨엔에스</td>
-      <td class="num-cell">68,800</td>
-      <td class="num-cell chg-down">▼ 1,100</td>
-      <td class="num-cell chg-down">▼ 1.57%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,145,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.04%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.11%</span></td>
-      <td class="num-cell amount-cell">1,430</td>
-    </tr>
-    <tr>
-      <td class="name-cell">HPSP</td>
-      <td class="num-cell">50,300</td>
-      <td class="num-cell chg-down">▼ 2,300</td>
-      <td class="num-cell chg-down">▼ 4.37%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,145,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.00%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,146,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.31)">1.85%</span></td>
-      <td class="num-cell amount-cell">799</td>
-    </tr>
-    <tr>
-      <td class="name-cell">NAVER</td>
-      <td class="num-cell">177,400</td>
-      <td class="num-cell chg-down">▼ 5,500</td>
-      <td class="num-cell chg-down">▼ 3.01%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,146,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.31)">1.87%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.05%</span></td>
-      <td class="num-cell amount-cell">5,695</td>
+      <td class="num-cell">69,700</td>
+      <td class="num-cell chg-down">▼ 900</td>
+      <td class="num-cell chg-down">▼ 1.27%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.12%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,143,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.33)">2.22%</span></td>
+      <td class="num-cell amount-cell">1,515</td>
     </tr>
     <tr>
       <td class="name-cell">한미약품</td>
-      <td class="num-cell">378,000</td>
-      <td class="num-cell chg-down">▼ 11,500</td>
-      <td class="num-cell chg-down">▼ 2.95%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,146,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.31)">1.84%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,145,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">1.99%</span></td>
-      <td class="num-cell amount-cell">1,007</td>
-    </tr>
-    <tr>
-      <td class="name-cell">대한전선</td>
-      <td class="num-cell">22,300</td>
-      <td class="num-cell chg-down">▼ 1,500</td>
-      <td class="num-cell chg-down">▼ 6.30%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,146,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.31)">1.84%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.11%</span></td>
-      <td class="num-cell amount-cell">984</td>
+      <td class="num-cell">507,000</td>
+      <td class="num-cell chg-up">▲ 4,000</td>
+      <td class="num-cell chg-up">▲ 0.80%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.06%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,146,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.31)">1.78%</span></td>
+      <td class="num-cell amount-cell">1,154</td>
     </tr>
     <tr>
       <td class="name-cell">한전기술</td>
-      <td class="num-cell">97,500</td>
-      <td class="num-cell chg-down">▼ 6,200</td>
-      <td class="num-cell chg-down">▼ 5.98%</td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,146,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.31)">1.80%</span></td>
-      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.11%</span></td>
-      <td class="num-cell amount-cell">840</td>
+      <td class="num-cell">131,300</td>
+      <td class="num-cell chg-down">▼ 2,500</td>
+      <td class="num-cell chg-down">▼ 1.87%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,144,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.05%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,145,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">1.89%</span></td>
+      <td class="num-cell amount-cell">978</td>
+    </tr>
+    <tr>
+      <td class="name-cell">NAVER</td>
+      <td class="num-cell">197,800</td>
+      <td class="num-cell chg-up">▲ 100</td>
+      <td class="num-cell chg-up">▲ 0.05%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,145,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">1.94%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,145,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.02%</span></td>
+      <td class="num-cell amount-cell">6,091</td>
+    </tr>
+    <tr>
+      <td class="name-cell">LG이노텍</td>
+      <td class="num-cell">520,000</td>
+      <td class="num-cell chg-down">▼ 12,000</td>
+      <td class="num-cell chg-down">▼ 2.26%</td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(207,147,39);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.31)">1.73%</span></td>
+      <td class="num-cell"><span class="ratio-chip" style="color:rgb(206,145,38);background:rgba(194,118,12,0.09);border:1px solid rgba(194,118,12,0.32)">2.03%</span></td>
+      <td class="num-cell amount-cell">2,556</td>
     </tr></tbody>
         </table>
         </div>
@@ -952,7 +998,7 @@
 
     <!-- ================= 용어 해설 · 실전 활용법 ================= -->
     <div class="glossary-section">
-      <h2 class="page-title" style="margin-top:32px;">📖 처음 보는 용어, 이렇게 활용하세요</h2>
+      <h2 class="page-title" style="margin-top:32px;"><span class="gi gi-book" aria-hidden="true"></span>처음 보는 용어, 이렇게 활용하세요</h2>
       <p class="page-sub">
         위에 뜨는 신용잔고·공매도·예탁금 숫자, 처음엔 낯설 수 있어요.
         각 지표가 무엇을 뜻하는지, 실전에서는 어떻게 참고하면 좋은지 정리했어요.
@@ -971,7 +1017,7 @@
           </p>
           <p class="glossary-formula">신용잔고비율(%) = 신용으로 산 주식 수 ÷ 상장주식 수 × 100</p>
           <div class="glossary-howto">
-            <span class="glossary-label">💡 실전에서는 이렇게 봐요</span>
+            <span class="glossary-label"><span class="gi gi-bulb" aria-hidden="true"></span>실전에서는 이렇게 봐요</span>
             <p>
               신용잔고비율이 높다는 건 그만큼 빚으로 주식을 산 사람이 많다는 뜻이에요.
               이런 종목은 주가가 하락할 때 <strong>반대매매(담보 부족으로 증권사가
@@ -981,7 +1027,7 @@
             </p>
           </div>
           <p class="glossary-caveat">
-            ⚠️ "몇 %부터 위험하다"는 업계 공식 기준은 따로 없어요. <strong>절대
+            <span class="gi gi-alert" aria-hidden="true"></span>"몇 %부터 위험하다"는 업계 공식 기준은 따로 없어요. <strong>절대
             수치보다 평소 그 종목의 신용잔고비율과 비교해 갑자기 튀었는지, 며칠째
             늘고 있는지 추이를 보는 게 더 중요해요.</strong> 위 신용잔고 TOP10에서
             순위가 급상승한 종목은 눈여겨볼 만해요.
@@ -1001,7 +1047,7 @@
           </p>
           <p class="glossary-formula">공매도 비중(%) = 당일 공매도 거래량 ÷ 당일 전체 거래량 × 100</p>
           <div class="glossary-howto">
-            <span class="glossary-label">💡 실전에서는 이렇게 봐요</span>
+            <span class="glossary-label"><span class="gi gi-bulb" aria-hidden="true"></span>실전에서는 이렇게 봐요</span>
             <p>
               공매도 비중이 높다는 건 "이 주식, 곧 떨어진다"에 베팅한 투자자(주로
               기관·외국인)가 많다는 뜻이에요. 참고로 (위에서 보여드리는 '당일 거래량
@@ -1013,7 +1059,7 @@
             </p>
           </div>
           <p class="glossary-caveat">
-            ⚠️ 공매도는 실적 우려·밸류에이션 부담 등을 반영하는 경우가 많지만,
+            <span class="gi gi-alert" aria-hidden="true"></span>공매도는 실적 우려·밸류에이션 부담 등을 반영하는 경우가 많지만,
             단순히 헤지(위험 회피) 목적의 거래일 수도 있어요. <strong>공매도 비중
             하나만 보고 판단하기보다는, 그날 주가 등락률과 함께 봐야 의미가
             명확해져요.</strong>
@@ -1032,7 +1078,7 @@
             납입)를 못 끝낸 금액이에요.
           </p>
           <div class="glossary-howto">
-            <span class="glossary-label">💡 실전에서는 이렇게 봐요</span>
+            <span class="glossary-label"><span class="gi gi-bulb" aria-hidden="true"></span>실전에서는 이렇게 봐요</span>
             <p>
               고객예탁금이 꾸준히 늘어나면 증시로 들어올 준비가 된 대기 자금이
               쌓이고 있다는 뜻으로, 시장에 대한 관심이 커지고 있다는 신호로
@@ -1044,7 +1090,7 @@
             </p>
           </div>
           <p class="glossary-caveat">
-            ⚠️ 예탁금·미수금도 하루 단위로만 보면 의미를 읽기 어려워요.
+            <span class="gi gi-alert" aria-hidden="true"></span>예탁금·미수금도 하루 단위로만 보면 의미를 읽기 어려워요.
             <strong>최소 1~2주 흐름을 이어서 보면서 늘어나는 추세인지 줄어드는
             추세인지 확인하는 게 실전에서 더 유용해요.</strong>
           </p>
@@ -1062,7 +1108,7 @@
             보여주는 지표예요. 순매수가 양수(+)면 사는 쪽이 더 많았다는 뜻이에요.
           </p>
           <div class="glossary-howto">
-            <span class="glossary-label">💡 실전에서는 이렇게 봐요</span>
+            <span class="glossary-label"><span class="gi gi-bulb" aria-hidden="true"></span>실전에서는 이렇게 봐요</span>
             <p>
               개인 투자자보다 정보력과 자금력이 큰 기관·외국인의 매매 방향은
               시장의 큰 흐름을 읽는 참고 지표로 많이 활용돼요. 특히 기관과
@@ -1074,7 +1120,7 @@
             </p>
           </div>
           <p class="glossary-caveat">
-            ⚠️ 기관·외국인도 틀릴 때가 있고, 하루짜리 수급만으로 주가의 방향이
+            <span class="gi gi-alert" aria-hidden="true"></span>기관·외국인도 틀릴 때가 있고, 하루짜리 수급만으로 주가의 방향이
             결정되지는 않아요. <strong>여러 날에 걸친 누적 순매수·순매도 추이를
             함께 봐야 신뢰도가 높아져요.</strong>
           </p>
@@ -1094,7 +1140,7 @@
   <section id="page-shortflow" class="page">
     <h2 class="page-title">공매도 TOP 30</h2>
     <p class="page-sub" id="shortflow-sub">당일 거래량 대비 공매도 비중 기준</p>
-    <div class="info-note">⏰ 공매도 데이터는 <span class="asof-ref" data-metric="short">-</span> 기준이에요</div>
+    <div class="info-note"><span class="gi gi-clock" aria-hidden="true"></span>공매도 데이터는 <span class="asof-ref" data-metric="short">-</span> 기준이에요</div>
     <div class="market-toggle-row">
       <button class="market-toggle-btn active" data-market-category="short" data-market="all" onclick="setMarketView('short','all')">전체</button>
       <button class="market-toggle-btn" data-market-category="short" data-market="kospi" onclick="setMarketView('short','kospi')">코스피</button>
@@ -1119,7 +1165,7 @@
   <section id="page-creditflow" class="page">
     <h2 class="page-title">신용잔고 TOP 30</h2>
     <p class="page-sub" id="creditflow-sub">융자 잔고 비율 기준</p>
-    <div class="info-note">⏰ 신용잔고는 실시간이 아니라 하루 한 번 갱신되는 데이터예요</div>
+    <div class="info-note"><span class="gi gi-clock" aria-hidden="true"></span>신용잔고는 실시간이 아니라 하루 한 번 갱신되는 데이터예요</div>
     <div class="market-toggle-row">
       <button class="market-toggle-btn active" data-market-category="credit" data-market="all" onclick="setMarketView('credit','all')">전체</button>
       <button class="market-toggle-btn" data-market-category="credit" data-market="kospi" onclick="setMarketView('credit','kospi')">코스피</button>
@@ -1431,7 +1477,7 @@ function setTheme(isDark){
   if (toggle){
     toggle.setAttribute('aria-checked', String(isDark));
     const thumb = toggle.querySelector('.switch-thumb');
-    if (thumb) thumb.textContent = isDark ? '🌙' : '☀️';
+    if (thumb) thumb.innerHTML = isDark ? '<span class="gi gi-moon" aria-hidden="true"></span>' : '<span class="gi gi-sun" aria-hidden="true"></span>';
   }
   try { localStorage.setItem('antdata-theme', isDark ? 'dark' : 'light'); } catch(e) {}
   // 공매도비중/신용잔고비율 배지 색상이 테마에 따라 달라지므로, 데이터가 이미 로드되어 있으면 즉시 다시 그림
@@ -1446,7 +1492,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (toggle){
     toggle.setAttribute('aria-checked', String(isDark));
     const thumb = toggle.querySelector('.switch-thumb');
-    if (thumb) thumb.textContent = isDark ? '🌙' : '☀️';
+    if (thumb) thumb.innerHTML = isDark ? '<span class="gi gi-moon" aria-hidden="true"></span>' : '<span class="gi gi-sun" aria-hidden="true"></span>';
   }
 });
 
@@ -1456,7 +1502,7 @@ async function loadAntData(){
   if (loading) return;
   loading = true;
   const bar = document.getElementById('status-bar');
-  bar.textContent = '⏳ 데이터 불러오는 중...';
+  bar.textContent = '데이터 불러오는 중...';
   try {
     const json = await fetchJsonWithFallback(ANT_DATA_URLS);
     lastAntData = json.data;
@@ -1467,7 +1513,7 @@ async function loadAntData(){
     bar.textContent = '● 데이터 기준일 · ' + updated;
   } catch (err) {
     console.error(err);
-    bar.textContent = '⚠ 데이터를 불러오지 못했어요: ' + err.message;
+    bar.textContent = '데이터를 불러오지 못했어요: ' + err.message;
   } finally {
     loading = false;
   }
@@ -1501,7 +1547,7 @@ async function loadCreditTrend(){
   } catch (err) {
     console.error('신용잔고 추이 로드 실패:', err);
     const loadingEl = document.getElementById('credit-trend-loading');
-    if (loadingEl) loadingEl.textContent = '⚠ 추이 데이터를 불러오지 못했어요.';
+    if (loadingEl) loadingEl.textContent = '추이 데이터를 불러오지 못했어요.';
   }
 }
 
@@ -1532,15 +1578,15 @@ function renderCreditTrendCharts(){
   drawTrendLine('credit-trend-unsettled-svg', points, 'unsettledAmt', '#E5484D');
 
   const last = points[points.length - 1];
-  setLatestLabel('credit-trend-credit-latest', last?.creditLoanBalance);
-  setLatestLabel('credit-trend-deposit-latest', last?.custDeposit);
-  setLatestLabel('credit-trend-unsettled-latest', last?.unsettledAmt);
+  setLatestLabel('credit-trend-credit-latest', last?.creditLoanBalance, last?.date);
+  setLatestLabel('credit-trend-deposit-latest', last?.custDeposit, last?.date);
+  setLatestLabel('credit-trend-unsettled-latest', last?.unsettledAmt, last?.date);
 }
 
-function setLatestLabel(elId, eokVal){
+function setLatestLabel(elId, eokVal, ymd){
   const el = document.getElementById(elId);
   if (!el) return;
-  el.textContent = eokVal == null ? '' : `${fmtEokToJo(eokVal)} (현재 기준)`;
+  el.textContent = eokVal == null ? '' : `${fmtEokToJo(eokVal)} (${ymd ? ymd.slice(4,6)+'/'+ymd.slice(6,8) : '최근'} 기준)`;
 }
 
 function fmtTrendDateShort(ymd){ // 'YYYYMMDD' -> 'YY.MM.DD'
@@ -1670,10 +1716,10 @@ function render(data){
     // 보통 주말을 끼면 최대 3일 정도 차이는 정상 범위(예: 월요일에 금요일자 표시)라, 4일 이상 벌어지면
     // KIS 쪽 발표 자체가 지연되고 있다는 뜻으로 보고 눈에 띄게 경고 문구를 붙여줌
     if (staleDays !== null && staleDays > 3) {
-      asofEl.innerHTML = `⚠️ ${fmtBsopDate(mc.date)} · 발표 지연 중 (실시간 아님, ${staleDays}일 전 데이터)`;
+      asofEl.innerHTML = `<span class="gi gi-alert" aria-hidden="true"></span>${fmtBsopDate(mc.date)} · 발표 지연 중 (실시간 아님, ${staleDays}일 전 데이터)`;
       asofEl.classList.add('credit-asof-stale');
     } else {
-      asofEl.textContent = `⏰ ${fmtBsopDate(mc.date)} · 실시간 아님 (하루 1회 갱신)`;
+      asofEl.innerHTML = `<span class="gi gi-clock" aria-hidden="true"></span>${fmtBsopDate(mc.date)} · 실시간 아님 (하루 1회 갱신)`;
       asofEl.classList.remove('credit-asof-stale');
     }
     const el = document.getElementById('market-credit-change');
@@ -1814,8 +1860,8 @@ function renderFlowRows(tbodyId, rows){
 
 function renderInstForeignFlowRows(tbodyId, rows, amountField){
   const emptyMessage = amountField === 'institutionNetBuyAmount'
-    ? '⏰ 기관 매매 데이터는 오늘 10:00 이후부터 순차적으로 집계돼요 (하루 4회 입력, 실시간 아님)'
-    : '⏰ 외국인 매매 데이터는 오늘 09:30 이후부터 순차적으로 집계돼요 (하루 4회 입력, 실시간 아님)';
+    ? '<span class="gi gi-clock" aria-hidden="true"></span>기관 매매 데이터는 오늘 10:00 이후부터 순차적으로 집계돼요 (하루 4회 입력, 실시간 아님)'
+    : '<span class="gi gi-clock" aria-hidden="true"></span>외국인 매매 데이터는 오늘 09:30 이후부터 순차적으로 집계돼요 (하루 4회 입력, 실시간 아님)';
   renderRows(tbodyId, rows, (r, i) => `
     <tr><td class="rank-cell">${i+1}</td><td class="name-cell">${r.name}</td>
     ${priceCell(r)}
@@ -1845,8 +1891,8 @@ function renderMatchedFlow(rows, isTooEarly){
     tbody.innerHTML = '';
     if (moreBtn) moreBtn.style.display = 'none';
     if (emptyNote) {
-      emptyNote.textContent = isTooEarly
-        ? '⏰ 기관·외국인 매매 데이터가 아직 집계 전이에요 (외국인 09:30, 기관 10:00 이후부터 순차 반영) — 그 이후에 다시 확인해보세요.'
+      emptyNote.innerHTML = isTooEarly
+        ? '<span class="gi gi-clock" aria-hidden="true"></span>기관·외국인 매매 데이터가 아직 집계 전이에요 (외국인 09:30, 기관 10:00 이후부터 순차 반영) — 그 이후에 다시 확인해보세요.'
         : '오늘은 기관·외국인이 같은 방향으로 동시에 매매한 종목이 없어요.';
       emptyNote.style.display = 'block';
     }
@@ -1975,5 +2021,9 @@ window.addEventListener('resize', () => {
   creditTrendResizeTimer = setTimeout(() => { if (creditTrendSeries && creditTrendSeries.length) renderCreditTrendCharts(); }, 200);
 });
 </script>
+<script>/* gd-fix-20261206 */(function(){
+var n=document.querySelector('.tab-nav-inner'),a=n&&n.querySelector('.tab-link.active');
+if(a&&n.scrollWidth>n.clientWidth){var x=a.getBoundingClientRect().left-n.getBoundingClientRect().left+n.scrollLeft;n.scrollLeft=Math.max(0,x-n.clientWidth/2+a.offsetWidth/2);}
+})();</script>
 </body>
 </html>
