@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Fri, 04 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 17:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>증안펀드·외국인 4.6조에 5682까지, 오픈AI 쇼크에 5241…코스피 한 주 +6.63%, 12월 첫째 주 수급 결산</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-05-weekly.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-05-weekly.html</guid>
+    <pubDate>Sat, 05 Dec 2026 17:00:00 +0900</pubDate>
+    <description>코스피가 한 주 동안 6.63% 올라 5,241.55로 마감했어요. 증안펀드 가동과 외국인 4조6천억 원 순매수, 한 달 만의 5500 회복과 오픈AI 쇼크, 교차 26건 중 21건 엇갈림, SK하이닉스 공매도, 신용잔고 11거래일 연속 감소를 주간 단위로 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 5.01% 급락 5241…오픈AI 쇼크에 5682에서 455포인트 추락, 7거래일 만에 하락</title>
