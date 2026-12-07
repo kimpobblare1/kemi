@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Sat, 05 Dec 2026 17:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 마감 5,223 -0.34%…1.9% 갭상승 다 내주고 외국인 SK하이닉스 5천억 매도</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-07.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-07.html</guid>
+    <pubDate>Mon, 07 Dec 2026 18:00:00 +0900</pubDate>
+    <description>코스피가 갭상승분을 반납하고 0.34% 내린 5,223.94로 마감했어요. 엔비디아 보고서 지연과 오픈AI 우려, LG에너지솔루션 사이버 공격, 외국인·기관 동조 매도를 정리했어요.</description>
+  </item>
 
   <item>
     <title>증안펀드·외국인 4.6조에 5682까지, 오픈AI 쇼크에 5241…코스피 한 주 +6.63%, 12월 첫째 주 수급 결산</title>
