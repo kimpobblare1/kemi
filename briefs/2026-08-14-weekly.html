@@ -39,8 +39,8 @@
 <style>
   :root{
     --bg:#FFFFFF; --surface:#F6F7F9; --border:#E8EAED;
-    --text:#16181C; --text-soft:#8A8F98; --accent:#0F9B8E; --accent-soft:#E4F6F3;
-    --up:#E5484D; --down:#3B82F6;
+    --text:#16181C; --text-soft:#646A73; --accent:#0A7A70; --accent-soft:#E4F6F3;
+    --up:#D42A36; --down:#2563EB;
   }
   *{box-sizing:border-box;}
   body{
@@ -107,6 +107,41 @@
     .topbar-inner{ padding:12px 14px 10px; }
     .tab-nav-inner{ padding:0 14px; gap:16px; }
   }
+
+  /* gd-fix-20261206 : 디자인 리뷰 반영 */
+  .new-badge{position:static!important;display:inline-block;margin-left:3px;vertical-align:2px;background:#C8323A!important;color:#fff;font-size:9px;font-weight:800;padding:1px 4px!important;line-height:1.3;border-radius:5px}
+  .tab-nav{position:relative}
+  @media (max-width:1040px){.tab-nav::after{content:"";position:absolute;top:0;right:0;bottom:1px;width:36px;pointer-events:none;background:linear-gradient(to right,transparent,var(--surface) 80%)}}
+  .table-scroll{background:linear-gradient(to right,var(--surface) 30%,transparent) left center/24px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right center/24px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.14),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.14),transparent) right center/10px 100% no-repeat scroll}
+  .gd-summary{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:0 0 24px}
+  .gd-summary-title{font-size:13px;font-weight:800;color:var(--accent);margin:0 0 8px;display:flex;align-items:center}
+  .gd-summary ul{margin:0;padding-left:18px}
+  .gd-summary li{font-size:14.5px;line-height:1.65;margin:2px 0;color:var(--text)}
+  .gd-more-btn{display:block;width:100%;margin:6px 0 24px;padding:13px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--accent);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+  .gd-more-btn:hover{border-color:var(--accent)}
+  .post-card.gd-hidden{display:none}
+  .gi{display:inline-block;width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:5px;background:currentColor;flex-shrink:0;-webkit-mask:var(--gi) center/contain no-repeat;mask:var(--gi) center/contain no-repeat}
+.gi-bulb{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 22h4'/%3E%3Cpath d='M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z'/%3E%3C/svg%3E")}
+.gi-clock{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E")}
+.gi-alert{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 17h.01'/%3E%3C/svg%3E")}
+.gi-chart{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M8 16v-5M13 16V8M18 16v-3'/%3E%3C/svg%3E")}
+.gi-pen{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z'/%3E%3C/svg%3E")}
+.gi-eye{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E")}
+.gi-pin{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 17v5'/%3E%3Cpath d='M9 3h6l-1 6 3 3v2H7v-2l3-3z'/%3E%3C/svg%3E")}
+.gi-news{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Cpath d='M7 8h10M7 12h10M7 16h6'/%3E%3C/svg%3E")}
+.gi-book{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z'/%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'/%3E%3C/svg%3E")}
+.gi-mega{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z'/%3E%3Cpath d='M16 9a4 4 0 0 1 0 6'/%3E%3C/svg%3E")}
+.gi-cal{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E")}
+.gi-up{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l6-6 4 4 8-8'/%3E%3Cpath d='M15 7h6v6'/%3E%3C/svg%3E")}
+.gi-down{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7l6 6 4-4 8 8'/%3E%3Cpath d='M15 17h6v-6'/%3E%3C/svg%3E")}
+.gi-chat{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/%3E%3C/svg%3E")}
+.gi-share{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12v8h16v-8'/%3E%3Cpath d='M12 3v13M7 8l5-5 5 5'/%3E%3C/svg%3E")}
+.gi-hand{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-2a2 2 0 0 0-4 0'/%3E%3C/svg%3E")}
+.gi-sun{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
+.gi-moon{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'/%3E%3C/svg%3E")}
+.gi-check{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
+
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
 </head>
@@ -168,6 +203,9 @@
     </div>
   </div>
 
+  <div class="gd-summary"><p class="gd-summary-title"><span class="gi gi-check" aria-hidden="true"></span>한눈에 보기</p><ul><li>이번 주(8/10~8/14) 코스피는 5거래일 내내 상승하며 8/7 종가 대비 +11.49%, 코스닥은 +8.24% 올랐어요.</li><li>신용융자잔고 증가와 대형주 쏠림이 시장에 어떤 의미인지, 다음 주 관전 포인트까지 정리했어요.</li></ul></div>
+
+
   <p>개미데이터가 정리하는 한 주간 코스피·코스닥 시황입니다. 이번 주(8/10~8/14)는 코스피가 5거래일 내내 단 하루도 밀리지 않고 상승하며, 한 주 만에 11%대 넘게 오른 보기 드문 강세장이었어요. 지난주(8/3~8/7)가 급등과 급락을 하루걸러 오간 롤러코스터 장세였다면, 이번 주는 정반대로 방향성이 뚜렷했던 한 주였어요. 기관·외국인 종목별 매매 TOP5는 별도 주간결산 글에서 다루고 있어, 이 글에서는 지수·수급·공매도·신용잔고 데이터를 바탕으로 이번 주 흐름을 좀 더 깊이 들여다보고, 이 데이터가 시장에 어떤 의미를 갖는지, 다음 주에는 무엇을 지켜보면 좋을지까지 함께 정리했어요.</p>
 
   <h2>지수 흐름 — 매일 조금씩 힘을 더한 코스피</h2>
@@ -205,26 +243,26 @@
   <p>신용잔고 TOP5 구성을 좀 더 살펴보면, 파마리서치·알테오젠·OCI홀딩스·에코프로·NAVER가 한 주 내내 상위권을 지켰어요. 이 중 파마리서치·알테오젠·에코프로는 신용잔고비율이 2%를 넘는 종목들로, 상장주식 수 대비 빚내서 매수한 주식의 비중이 상대적으로 높게 유지되고 있는 편이에요. 이런 종목들은 주가가 상승할 땐 레버리지 효과로 수익률이 커질 수 있지만, 반대로 조정을 받을 땐 신용 매물이 한꺼번에 나올 위험도 같이 커진다는 점을 함께 기억해두면 좋을 것 같아요. 공매도 쪽에서는 한국항공우주·LG에너지솔루션처럼 공매도비중이 20%를 넘나드는 종목들이 한 주 내내 상위권에 이름을 올렸는데, 이런 종목들은 주가 방향에 대한 시장의 의견이 그만큼 첨예하게 갈리고 있다는 신호로 볼 수 있어요.</p>
 
   <div class="insight">
-    <h2>💡 이 데이터가 의미하는 것</h2>
+    <h2><span class="gi gi-bulb" aria-hidden="true"></span>이 데이터가 의미하는 것</h2>
     <p>지수가 5일 내내 오르는 동안 신용융자잔고도 같이 계속 늘었다는 게 눈여겨볼 대목이에요. 신용융자는 투자자가 증권사에서 돈을 빌려 주식을 사는 거라, 잔고가 늘어난다는 건 그만큼 빚을 내서 주식을 산 금액이 늘었다는 뜻이에요. 상승장에서는 이게 자연스러운 현상이긴 하지만, 문제는 속도예요. 지난주에도 이미 급락(8/6, -4.58%)이 있었던 날 오히려 신용잔고가 늘었던 걸 짚었었는데, 이번 주에도 그 증가세가 꺾이지 않고 계속됐어요. 레버리지가 쌓인 상태에서 지수가 조정을 받으면, 반대매매(대출금 상환을 위한 강제 매도)가 한꺼번에 터져나오면서 하락폭을 키우는 경우가 있어요. 지금 당장 문제라는 뜻은 아니지만, 상승장이 계속될수록 이 부분의 민감도는 같이 올라간다고 볼 수 있어요.</p>
     <p>또 하나는, 공매도 상위 종목과 신용잔고 상위 종목이 삼성전자·SK하이닉스처럼 시가총액 최상위 대형주에 몰려 있다는 점이에요. 이건 이번 상승장이 특정 소수 대형주에 매수·매도 관심이 동시에 집중된 결과로 볼 수 있는데, 그만큼 이 두 종목의 향방이 코스피 전체 흐름에 미치는 영향력도 커졌다는 뜻이에요.</p>
   </div>
 
   <div class="outlook">
-    <h2>🔭 다음 주 관전 포인트</h2>
+    <h2><span class="gi gi-eye" aria-hidden="true"></span>다음 주 관전 포인트</h2>
     <p>다음 주 관전 포인트를 정리하면, 첫째는 코스피가 6,977선에서 7,000선을 넘어설 수 있을지예요. 심리적 저항선으로 여겨질 수 있는 구간이라, 이 근처에서 상승 탄력이 유지되는지 아니면 잠시 쉬어가는지가 다음 주 초반 흐름을 가늠하는 힌트가 될 수 있어요. 둘째는 외국인 순매수가 계속 이어지는지예요. 확인된 이틀(8/12, 8/14) 모두 외국인이 조 단위로 사들였는데, 이 흐름이 다음 주에도 이어지는지 아니면 차익실현성 매도로 전환되는지 지켜볼 만해요. 셋째는 신용융자잔고 증가 속도예요. 30조 원대에서 계속 늘어나고 있는데, 이 속도가 유지되는지 둔화되는지에 따라 시장의 위험 관리 부담이 달라질 수 있어요. 넷째로는 코스닥 쪽도 함께 지켜볼 필요가 있어요. 이번 주 코스닥은 월요일 하루의 급등(+6.97%) 이후 나머지 나흘은 상승폭이 0.1~0.4%대로 크게 줄었는데, 코스피만큼 뚜렷한 방향성을 보여주지 못한 셈이에요. 코스피의 상승 흐름이 코스닥으로도 옮겨붙는지, 아니면 지금처럼 온도차가 계속되는지도 다음 주를 가늠하는 포인트가 될 수 있어요. 이 모든 건 어디까지나 그동안의 데이터 흐름을 바탕으로 한 관찰이지, 다음 주 실제 방향을 예단하는 건 아니라는 점은 분명히 해두고 싶어요.</p>
   </div>
 
   <div class="caution">
-    ⚠️ 이 글은 개미데이터가 수집한 공개 시장 데이터를 바탕으로 한 분석과 관찰이며, 특정 종목이나 매매를 추천하는 내용이 아니에요. "다음 주 관전 포인트"는 데이터 흐름에 대한 가설적 관찰일 뿐 투자 조언이 아니며, 실제 시장은 예상과 다르게 움직일 수 있어요. 데이터에 근거하지 않은 추측이나 소문에 휩쓸리기보다는, 매일 업데이트되는 공개 데이터를 직접 확인하며 스스로 판단하시는 게 가장 안전한 방법이라고 생각해요. 모든 투자 판단과 책임은 투자자 본인에게 있습니다.
+    <span class="gi gi-alert" aria-hidden="true"></span>이 글은 개미데이터가 수집한 공개 시장 데이터를 바탕으로 한 분석과 관찰이며, 특정 종목이나 매매를 추천하는 내용이 아니에요. "다음 주 관전 포인트"는 데이터 흐름에 대한 가설적 관찰일 뿐 투자 조언이 아니며, 실제 시장은 예상과 다르게 움직일 수 있어요. 데이터에 근거하지 않은 추측이나 소문에 휩쓸리기보다는, 매일 업데이트되는 공개 데이터를 직접 확인하며 스스로 판단하시는 게 가장 안전한 방법이라고 생각해요. 모든 투자 판단과 책임은 투자자 본인에게 있습니다.
   </div>
 
   <div class="disclaimer">
-    📊 이 글은 8/10~8/14 데이터를 기준으로 작성했고, 8/10·8/11·8/13은 투자자별 수급 데이터를 확보하지 못해 해당 부분만 제외했어요. 매일자 상세 데이터는 개미데이터 홈 화면과 시황분석 목록에서 확인하실 수 있어요.
+    <span class="gi gi-chart" aria-hidden="true"></span>이 글은 8/10~8/14 데이터를 기준으로 작성했고, 8/10·8/11·8/13은 투자자별 수급 데이터를 확보하지 못해 해당 부분만 제외했어요. 매일자 상세 데이터는 개미데이터 홈 화면과 시황분석 목록에서 확인하실 수 있어요.
   </div>
 
   <div class="disclaimer">
-    📝 이 글을 요약한 버전을 <a href="https://blog.naver.com/qrator_bin/224380506052" target="_blank" rel="noopener noreferrer">네이버 블로그</a>에서도 보실 수 있어요.
+    <span class="gi gi-pen" aria-hidden="true"></span>이 글을 요약한 버전을 <a href="https://blog.naver.com/qrator_bin/224380506052" target="_blank" rel="noopener noreferrer">네이버 블로그</a>에서도 보실 수 있어요.
   </div>
 
   <div class="post-nav">
@@ -239,5 +277,9 @@
     <a href="/flows.html">기관외국인분석</a>
   </div>
 </div>
+<script>/* gd-fix-20261206 */(function(){
+var n=document.querySelector('.tab-nav-inner'),a=n&&n.querySelector('.tab-link.active');
+if(a&&n.scrollWidth>n.clientWidth){var x=a.getBoundingClientRect().left-n.getBoundingClientRect().left+n.scrollLeft;n.scrollLeft=Math.max(0,x-n.clientWidth/2+a.offsetWidth/2);}
+})();</script>
 </body>
 </html>

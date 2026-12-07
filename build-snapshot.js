@@ -183,7 +183,7 @@ function fillIndexHtml(html, data) {
   if (data.marketCredit) {
     const mc = data.marketCredit;
     html = replaceById(html, 'market-credit-value', 'div', `<div class="index-value" id="market-credit-value">${fmtEokToJo(mc.creditLoanBalance)}</div>`);
-    html = replaceById(html, 'market-credit-asof', 'div', `<div class="credit-asof" id="market-credit-asof">⏰ ${fmtBsopDate(mc.date)} · 실시간 아님 (하루 1회 갱신)</div>`);
+    html = replaceById(html, 'market-credit-asof', 'div', `<div class="credit-asof" id="market-credit-asof"><span class="gi gi-clock" aria-hidden="true"></span>${fmtBsopDate(mc.date)} · 실시간 아님 (하루 1회 갱신)</div>`);
     let changeInner, changeCls;
     if (mc.change === null || mc.change === undefined) {
       changeInner = '전일 대비 데이터 없음';
