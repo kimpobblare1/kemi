@@ -387,6 +387,11 @@ h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
 
   /* gd-chip: 비율 칩 글자 대비 (테두리 진하기로 크기 표현은 유지) */
   :root:not(.dark) .ratio-chip{color:#8A4B06!important}
+
+  /* gd-welcome */
+  .gd-welcome{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 16px;margin:0 0 16px;font-size:13.5px;line-height:1.7;color:var(--text)}
+  .gd-welcome summary{font-weight:800;cursor:pointer;color:var(--accent);font-size:14px}
+  .gd-welcome p{margin:8px 0 6px} .gd-welcome ul{margin:0;padding-left:18px} .gd-welcome a{color:var(--accent);font-weight:700}
 </style>
 <script type="application/ld+json">
 {
@@ -482,6 +487,15 @@ h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
   <section id="page-home" class="page active">
     <h1 class="page-title">오늘의 코스피 수급·공매도·신용잔고</h1>
     <p class="page-sub">개미데이터가 매일 정리해요 · 코스피·코스닥 수급 현황과 공매도·신용잔고 TOP10 (ETF 제외)</p>
+    <details class="gd-welcome" open>
+      <summary>처음 오셨나요? 개미데이터 200% 활용법</summary>
+      <p>개미데이터는 코스피·코스닥에서 <strong>누가 사고 팔았는지(기관·외국인·개인 수급)</strong>, <strong>하락에 베팅한 돈(공매도)</strong>, <strong>빚을 내 산 돈(신용잔고)</strong>이 어디에 몰렸는지를 매일 정리하는 곳이에요. 아래 표로 오늘 숫자를 보고, 매일 저녁 올라오는 <a href="/market-brief.html">마감 시황</a>에서 그 숫자가 무슨 뜻인지 확인해 보세요.</p>
+      <ul>
+        <li><a href="/guide.html">용어 가이드</a> — 공매도 비중·신용잔고 비율이 뭔지 모르겠다면</li>
+        <li><a href="/investing-guide.html">투자 가이드</a> — 수급 데이터를 어떻게 참고하면 좋은지</li>
+        <li><a href="/data-policy.html">데이터 출처와 작성 원칙</a> — 숫자가 어디서 오고 몇 시 기준인지</li>
+      </ul>
+    </details>
 
 
     <div class="index-grid">
@@ -1273,6 +1287,7 @@ h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
       <a href="/guide.html">용어 가이드</a>
       <a href="/investing-guide.html">투자 가이드</a>
       <a href="/faq.html">FAQ</a>
+      <a href="/data-policy.html">데이터 출처</a>
       <a href="/privacy.html">개인정보처리방침</a>
       <a href="/contact.html">문의하기</a>
     </div>
