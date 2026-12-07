@@ -22,7 +22,11 @@
 const fs = require('fs');
 const path = require('path');
 
-const ANT_API_URL = 'https://kemidata-813625362143.asia-northeast3.run.app';
+// 2026-12-07: 옛 Cloud Run API가 10월 데이터에서 멈춰 있어 GitHub 수집 데이터(data 브랜치)를 먼저 읽어요.
+const DATA_URLS = [
+  'https://raw.githubusercontent.com/kimpobblare1/gemidata-data/data/antdata.json',
+  'https://kemidata-813625362143.asia-northeast3.run.app',
+];
 const INDEX_PATH = path.join(__dirname, 'index.html'); // 경로 다르면 수정
 
 // ---------- index.html의 클라이언트 JS 포맷 함수와 동일하게 맞춘 헬퍼 ----------
@@ -219,15 +223,17 @@ function fillIndexHtml(html, data) {
 
 async function main() {
   let data = null;
-  try {
-    const res = await fetch(ANT_API_URL);
-    const json = await res.json();
-    if (json.ok) data = json.data;
-    else console.error('API 응답 실패:', json.error);
-  } catch (err) {
-    console.error('API 호출 실패:', err.message);
-    process.exit(0); // 실패 시 기존 index.html 그대로 유지, 에러로 워크플로 죽이지 않음
+  for (const url of (process.env.SNAPSHOT_JSON ? [] : DATA_URLS)) {
+    try {
+      const res = await fetch(url + (url.endsWith('.json') ? '?t=' + Date.now() : ''));
+      const json = await res.json();
+      if (json.ok && json.data) { data = json.data; console.log('데이터 출처:', url); break; }
+      console.error('응답 실패:', url, json.error);
+    } catch (err) {
+      console.error('호출 실패:', url, err.message);
+    }
   }
+  if (process.env.SNAPSHOT_JSON) data = JSON.parse(fs.readFileSync(process.env.SNAPSHOT_JSON, 'utf8')).data; // 로컬 테스트용
   if (!data) { console.log('데이터 없음 — index.html 변경 없이 종료'); return; }
 
   const original = fs.readFileSync(INDEX_PATH, 'utf8');
