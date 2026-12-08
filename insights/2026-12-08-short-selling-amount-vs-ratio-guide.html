@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="alternate" type="application/rss+xml" title="개미데이터 경제인사이트 RSS" href="https://www.gemidata.co.kr/insights-rss.xml">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2064%2064%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cg%20stroke%3D%22%230F9B8E%22%20stroke-width%3D%224.2%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M24%2027%20Q13%2025%208%2018%22/%3E%3Cpath%20d%3D%22M22%2032%20Q9%2032%205%2032%22/%3E%3Cpath%20d%3D%22M24%2037%20Q13%2041%209%2048%22/%3E%3Cpath%20d%3D%22M40%2027%20Q51%2025%2056%2018%22/%3E%3Cpath%20d%3D%22M42%2032%20Q55%2032%2059%2032%22/%3E%3Cpath%20d%3D%22M40%2037%20Q51%2041%2055%2048%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%230F9B8E%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M27%2011%20Q22%204%2019%202%22/%3E%3Cpath%20d%3D%22M37%2011%20Q42%204%2045%202%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%222%22%20r%3D%222.6%22%20fill%3D%22%230F9B8E%22/%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%222%22%20r%3D%222.6%22%20fill%3D%22%230F9B8E%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2248.5%22%20rx%3D%2213.2%22%20ry%3D%2212.6%22%20fill%3D%22%230F9B8E%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2231%22%20r%3D%228.4%22%20fill%3D%22%230F9B8E%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2215%22%20r%3D%228.8%22%20fill%3D%22%230F9B8E%22/%3E%3C/svg%3E">
+
+<title>공매도 금액 1위와 비중 1위는 왜 다를까? 대형주·소형주 공매도 다르게 읽는 법 | 개미데이터</title>
+<link rel="canonical" href="https://www.gemidata.co.kr/insights/2026-12-08-short-selling-amount-vs-ratio-guide.html">
+<meta name="description" content="공매도 비중은 거래대금 중 공매도 비율, 공매도 금액은 실제로 판 돈이에요. 12월 4일 비중 1위는 8억 원, 금액 1위 SK하이닉스는 3,867억 원이었어요. 두 순위를 함께 보는 법과 공매도 과열종목 제도를 개미데이터 데이터로 정리했어요.">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="공매도 금액 1위와 비중 1위는 왜 다를까? 대형주·소형주 공매도 다르게 읽는 법 | 개미데이터">
+<meta property="og:description" content="공매도 비중 1위와 금액 1위가 다른 이유, 대형주·소형주 공매도를 다르게 읽는 법을 실제 데이터로 정리했어요.">
+<meta property="og:url" content="https://www.gemidata.co.kr/insights/2026-12-08-short-selling-amount-vs-ratio-guide.html">
+<meta property="og:image" content="https://www.gemidata.co.kr/og-image.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<style>
+  :root{
+    --bg:#FFFFFF; --surface:#F6F7F9; --border:#E8EAED;
+    --text:#16181C; --text-soft:#646A73; --accent:#0A7A70; --accent-soft:#E4F6F3;
+    --up:#D42A36; --down:#2563EB;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:'Pretendard', -apple-system, sans-serif; line-height:1.85; font-size:15.5px;
+  }
+  .wrap{ max-width:700px; margin:0 auto; padding:32px 20px 80px; }
+  .back{ display:inline-flex; align-items:center; gap:6px; color:var(--text-soft); text-decoration:none; font-size:13px; font-weight:600; margin-bottom:24px; }
+  .back:hover{ color:var(--accent); }
+  .meta{ font-size:12.5px; color:var(--text-soft); margin-bottom:10px; display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+  .meta .tag{ background:var(--accent-soft); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; }
+  .meta .cat{ background:var(--accent-soft); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; }
+  h1{ font-size:25px; font-weight:800; margin:0 0 20px; line-height:1.4; }
+  h2{ font-size:19px; font-weight:800; margin:34px 0 12px; }
+  h3{ font-size:16px; font-weight:700; margin:22px 0 10px; color:var(--accent); }
+  p{ margin:0 0 18px; }
+  strong{ font-weight:700; }
+  ul, ol{ margin:0 0 18px; padding-left:22px; }
+  li{ margin-bottom:8px; }
+  .up{ color:var(--up); font-weight:700; }
+  .down{ color:var(--down); font-weight:700; }
+  table{ width:100%; border-collapse:collapse; margin:16px 0 24px; font-size:14px; }
+  th, td{ padding:9px 10px; text-align:left; border-bottom:1px solid var(--border); }
+  th{ font-size:12px; color:var(--text-soft); font-weight:700; }
+  .example{ background:var(--surface); border-left:3px solid var(--accent); border-radius:8px; padding:14px 18px; font-size:14px; color:var(--text); margin:16px 0; }
+  .example b{ color: var(--accent); }
+  .caution{ background:#FDECEC; border-left:3px solid var(--up); border-radius:8px; padding:14px 18px; font-size:14px; margin:16px 0; }
+  .insight-box{ background:var(--accent-soft); border-radius:12px; padding:20px 22px; margin:20px 0; }
+  .insight-box h2, .insight-box h3{ margin-top:0; }
+  .disclaimer{ font-size:12.5px; color:var(--text-soft); background:var(--surface); border-radius:8px; padding:12px 16px; margin:28px 0 0; }
+  a{ color:var(--accent); }
+  .footer-nav{ margin-top:48px; padding-top:20px; border-top:1px solid var(--border); font-size:12.5px; color:var(--text-soft); display:flex; gap:16px; flex-wrap:wrap; }
+  .footer-nav a{ color:var(--text-soft); text-decoration:none; }
+  .footer-nav a:hover{ color:var(--accent); }
+  .post-nav{ display:flex; justify-content:space-between; gap:12px; margin-top:32px; padding-top:20px; border-top:1px solid var(--border); font-size:13.5px; }
+  .post-nav a{ color:var(--accent); text-decoration:none; }
+  .topbar{ position:sticky; top:0; z-index:50; background:var(--surface); border-bottom:1px solid var(--border); }
+  .topbar-inner{ max-width:1000px; margin:0 auto; padding:14px 20px 12px; display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .brand{ display:flex; align-items:center; gap:8px; }
+  .brand-mark{ width:22px; height:22px; flex-shrink:0; display:block; }
+  .brand-name{ font-weight:800; font-size:16px; color:var(--text); letter-spacing:-0.01em; }
+  .brand-tag{ font-size:11.5px; color:var(--text-soft); }
+  .tab-nav{ background:var(--surface); border-bottom:1px solid var(--border); }
+  .tab-nav-inner{ max-width:1000px; margin:0 auto; padding:0 20px; display:flex; gap:22px; overflow-x:auto; scrollbar-width:none; }
+  .tab-nav-inner::-webkit-scrollbar{ display:none; }
+  .tab-link{
+    background:none; border:none; white-space:nowrap; flex-shrink:0;
+    padding:12px 2px; font-size:13.5px; font-weight:600; color:var(--text-soft);
+    border-bottom:2px solid transparent; margin-bottom:-1px; transition:color .12s, border-color .12s;
+    text-decoration:none; display:inline-block; position:relative;
+  }
+  .new-badge{
+    position:absolute; top:2px; right:-22px; background:var(--up); color:#fff;
+    font-size:9px; font-weight:800; padding:1.5px 4px; border-radius:6px; letter-spacing:.02em; line-height:1.4;
+  }
+  .tab-link:hover{ color:var(--text); }
+  .tab-link.active{ color:var(--text); border-bottom-color:var(--text); font-weight:700; }
+  @media (max-width:640px){
+    .topbar-inner{ padding:12px 14px 10px; }
+    .tab-nav-inner{ padding:0 14px; gap:16px; }
+  }
+  table.num th, table.num td{ white-space:nowrap; }
+  .bars{ margin:8px 0 22px; }
+  .bar-row{ display:flex; align-items:center; gap:10px; margin-bottom:6px; font-size:13px; }
+  .bar-label{ width:44px; color:var(--text-soft); font-weight:600; flex-shrink:0; }
+  .bar-track{ flex:1; background:var(--surface); border-radius:4px; height:16px; overflow:hidden; }
+  .bar{ display:block; height:100%; background:var(--down); border-radius:4px; }
+  .bar-val{ width:62px; text-align:right; font-weight:700; color:var(--down); flex-shrink:0; }
+  table:not(.num) td:first-child, table:not(.num) th:first-child{ min-width:84px; }
+  .dbars{ margin:8px 0 6px; }
+  .dbar-row{ display:flex; align-items:center; gap:6px; margin-bottom:5px; font-size:12.5px; }
+  .dbar-label{ width:74px; color:var(--text-soft); font-weight:600; flex-shrink:0; }
+  .dbar-neg, .dbar-pos{ flex:1; height:14px; display:flex; background:var(--surface); }
+  .dbar-neg{ justify-content:flex-end; border-radius:4px 0 0 4px; border-right:1px solid var(--text-soft); }
+  .dbar-pos{ border-radius:0 4px 4px 0; }
+  .dbar-neg .bar, .dbar-pos .bar{ display:block; height:100%; }
+  .bar.up{ background:var(--up); } .bar.down{ background:var(--down); }
+  .dbar-val{ width:56px; text-align:right; font-weight:700; flex-shrink:0; }
+  .dbar-sep{ font-size:12px; font-weight:700; color:var(--accent); margin:10px 0 6px; }
+
+  /* gd-fix-20261206 : 디자인 리뷰 반영 */
+  .new-badge{position:static!important;display:inline-block;margin-left:3px;vertical-align:2px;background:#C8323A!important;color:#fff;font-size:9px;font-weight:800;padding:1px 4px!important;line-height:1.3;border-radius:5px}
+  .tab-nav{position:relative}
+  @media (max-width:1040px){.tab-nav::after{content:"";position:absolute;top:0;right:0;bottom:1px;width:36px;pointer-events:none;background:linear-gradient(to right,transparent,var(--surface) 80%)}}
+  .table-scroll{background:linear-gradient(to right,var(--surface) 30%,transparent) left center/24px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right center/24px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.14),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.14),transparent) right center/10px 100% no-repeat scroll}
+  .gd-summary{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:0 0 24px}
+  .gd-summary-title{font-size:13px;font-weight:800;color:var(--accent);margin:0 0 8px;display:flex;align-items:center}
+  .gd-summary ul{margin:0;padding-left:18px}
+  .gd-summary li{font-size:14.5px;line-height:1.65;margin:2px 0;color:var(--text)}
+  .gd-more-btn{display:block;width:100%;margin:6px 0 24px;padding:13px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--accent);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+  .gd-more-btn:hover{border-color:var(--accent)}
+  .post-card.gd-hidden{display:none}
+  .gi{display:inline-block;width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:5px;background:currentColor;flex-shrink:0;-webkit-mask:var(--gi) center/contain no-repeat;mask:var(--gi) center/contain no-repeat}
+.gi-bulb{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 22h4'/%3E%3Cpath d='M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z'/%3E%3C/svg%3E")}
+.gi-clock{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E")}
+.gi-alert{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 17h.01'/%3E%3C/svg%3E")}
+.gi-chart{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M8 16v-5M13 16V8M18 16v-3'/%3E%3C/svg%3E")}
+.gi-pen{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z'/%3E%3C/svg%3E")}
+.gi-eye{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E")}
+.gi-pin{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 17v5'/%3E%3Cpath d='M9 3h6l-1 6 3 3v2H7v-2l3-3z'/%3E%3C/svg%3E")}
+.gi-news{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Cpath d='M7 8h10M7 12h10M7 16h6'/%3E%3C/svg%3E")}
+.gi-book{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z'/%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'/%3E%3C/svg%3E")}
+.gi-mega{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z'/%3E%3Cpath d='M16 9a4 4 0 0 1 0 6'/%3E%3C/svg%3E")}
+.gi-cal{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E")}
+.gi-up{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l6-6 4 4 8-8'/%3E%3Cpath d='M15 7h6v6'/%3E%3C/svg%3E")}
+.gi-down{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7l6 6 4-4 8 8'/%3E%3Cpath d='M15 17h6v-6'/%3E%3C/svg%3E")}
+.gi-chat{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/%3E%3C/svg%3E")}
+.gi-share{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12v8h16v-8'/%3E%3Cpath d='M12 3v13M7 8l5-5 5 5'/%3E%3C/svg%3E")}
+.gi-hand{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-2a2 2 0 0 0-4 0'/%3E%3C/svg%3E")}
+.gi-sun{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
+.gi-moon{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'/%3E%3C/svg%3E")}
+.gi-check{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
+
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "공매도 금액 1위와 비중 1위는 왜 다를까? 대형주·소형주 공매도 다르게 읽는 법",
+  "description": "공매도 비중은 거래대금 중 공매도 비율, 공매도 금액은 실제로 판 돈이에요. 12월 4일 비중 1위는 8억 원, 금액 1위 SK하이닉스는 3,867억 원이었어요. 두 순위를 함께 보는 법과 공매도 과열종목 제도를 개미데이터 데이터로 정리했어요.",
+  "datePublished": "2026-12-08T12:30:00+09:00",
+  "dateModified": "2026-12-08T12:30:00+09:00",
+  "author": { "@type": "Organization", "name": "개미데이터" },
+  "publisher": {
+    "@type": "Organization", "name": "개미데이터",
+    "logo": { "@type": "ImageObject", "url": "https://www.gemidata.co.kr/og-image.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.gemidata.co.kr/insights/2026-12-08-short-selling-amount-vs-ratio-guide.html" },
+  "image": "https://www.gemidata.co.kr/og-image.png"
+}
+</script>
+<meta property="article:published_time" content="2026-12-08T12:30:00+09:00">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="/" style="text-decoration:none;"><div class="brand"><span class="brand-mark"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" width="22" height="22">
+  <g stroke="#0F9B8E" stroke-width="4.2" stroke-linecap="round" fill="none">
+    <path d="M24 27 Q13 25 8 18"/>
+    <path d="M22 32 Q9 32 5 32"/>
+    <path d="M24 37 Q13 41 9 48"/>
+    <path d="M40 27 Q51 25 56 18"/>
+    <path d="M42 32 Q55 32 59 32"/>
+    <path d="M40 37 Q51 41 55 48"/>
+  </g>
+  <g stroke="#0F9B8E" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M27 11 Q22 4 19 2"/>
+    <path d="M37 11 Q42 4 45 2"/>
+  </g>
+  <circle cx="19" cy="2" r="2.6" fill="#0F9B8E"/>
+  <circle cx="45" cy="2" r="2.6" fill="#0F9B8E"/>
+  <ellipse cx="32" cy="48.5" rx="13.2" ry="12.6" fill="#0F9B8E"/>
+  <circle cx="32" cy="31" r="8.4" fill="#0F9B8E"/>
+  <circle cx="32" cy="15" r="8.8" fill="#0F9B8E"/>
+</svg></span><span class="brand-name">개미데이터</span></div></a>
+    <span class="brand-tag">데일리 코스피 공매도 순위·신용잔고 보는 사이트</span>
+  </div>
+  <nav class="tab-nav">
+    <div class="tab-nav-inner">
+      <a class="tab-link" href="/">홈</a>
+      <a class="tab-link" href="/#shortflow">공매도</a>
+      <a class="tab-link" href="/#creditflow">신용잔고</a>
+      <a class="tab-link" href="/#cap">시가총액</a>
+      <a class="tab-link" href="/#volume">거래량</a>
+      <a class="tab-link" href="/#fluctuation">등락률</a>
+      <a class="tab-link" href="/#instflow">기관매매</a>
+      <a class="tab-link" href="/#foreignflow">외국인매매</a>
+      <a class="tab-link" href="/market-brief.html">시황분석<span class="new-badge">NEW</span></a>
+      <a class="tab-link" href="/flow-archive.html">TOP5 조회</a>
+      <a class="tab-link" href="/guru-portfolio.html">13F 보고서<span class="new-badge">NEW</span></a>
+      <a class="tab-link active" href="/insights.html">경제인사이트<span class="new-badge">NEW</span></a>
+    </div>
+  </nav>
+</header>
+<div class="wrap">
+  <a class="back" href="/insights.html">← 인사이트 목록으로</a>
+  <div class="meta"><span class="cat">투자 가이드</span>2026.12.08</div>
+
+  <h1>공매도 금액 1위와 비중 1위는 왜 다를까? 대형주·소형주 공매도 다르게 읽는 법</h1>
+
+  <div class="insight-box" style="margin-top:0;">
+    <h3 style="margin-bottom:12px;"><span class="gi gi-pin" aria-hidden="true"></span>3줄 요약</h3>
+    <ol style="margin:0; padding-left:20px;">
+      <li style="margin-bottom:10px;"><strong>공매도 비중</strong>은 그날 거래대금 중 공매도가 차지한 비율, <strong>공매도 금액</strong>은 실제로 공매도로 판 돈이에요. 한국거래소는 비중을 "공매도 거래대금 ÷ 거래대금 × 100"으로 계산해요.</li>
+      <li style="margin-bottom:10px;">12월 4일 비중 1위 시노펙스(27.45%)의 공매도 금액은 약 8억 원, 금액 1위 SK하이닉스(3,867억 원)의 비중은 3.27%였어요. <strong>같은 "공매도 1위"라도 뜻이 전혀 달라요.</strong></li>
+      <li style="margin-bottom:0;">소형주는 비중으로 쏠림을, 대형주는 금액과 며칠간의 추이로 압력을 보는 게 좋아요. 과열종목 지정 여부와 주가 흐름까지 함께 봐야 해요.</li>
+    </ol>
+  </div>
+
+  <p>개미데이터 홈 화면과 매일 저녁 올라오는 <a href="/market-brief.html">마감 시황</a>에는 공매도 표가 두 가지 있어요. 하나는 <strong>공매도 비중 순위</strong>, 다른 하나는 <strong>공매도 금액 순위</strong>예요. 두 표의 1위가 거의 매일 다르다 보니 "그래서 공매도가 제일 많은 종목이 뭐냐"는 질문을 자주 받아요. 이 글에서는 두 숫자가 각각 무엇을 말해주는지, 그리고 어떤 종목에 어떤 숫자를 먼저 봐야 하는지를 실제 데이터로 정리해 볼게요.</p>
+
+  <h2>1. 공매도 비중과 공매도 금액, 정의부터</h2>
+  <div style="overflow-x:auto;">
+  <table style="white-space:normal">
+    <thead><tr><th>지표</th><th>계산</th><th>알려주는 것</th></tr></thead>
+    <tbody>
+      <tr><td>공매도 비중</td><td>공매도 거래대금 ÷ 그날 전체 거래대금 × 100</td><td>그 종목 거래 중 하락 베팅이 얼마나 많았나(쏠림)</td></tr>
+      <tr><td>공매도 금액</td><td>그날 공매도로 판 금액(원)</td><td>실제로 시장에 나온 공매도 물량의 크기(압력)</td></tr>
+      <tr><td>공매도 거래대금 증가배율</td><td>당일 공매도 거래대금 ÷ 직전 40거래일 평균</td><td>평소보다 갑자기 늘었나(이상 신호)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>한국거래소 공매도 통계는 공매도 비중을 공매도 거래대금을 거래대금으로 나눠 계산하고, 2025년 3월 4일부터는 한국거래소(KRX)와 넥스트레이드(NXT) 거래를 합산해서 집계해요. 개미데이터 표도 이 통계를 바탕으로 해요.</p>
+
+  <h2>2. 실제 데이터: 12월 4일 두 순위 비교</h2>
+  <p>코스피가 5.01% 급락한 12월 4일의 공매도 순위예요. 왼쪽은 비중 순, 오른쪽은 금액 순이에요.</p>
+  <div style="overflow-x:auto;">
+  <table class="num">
+    <thead><tr><th>비중 순위</th><th>공매도 비중</th><th>공매도 금액</th></tr></thead>
+    <tbody>
+      <tr><td>1 시노펙스</td><td>27.45%</td><td>약 8억 원</td></tr>
+      <tr><td>2 기업은행</td><td>27.31%</td><td>약 71억 원</td></tr>
+      <tr><td>3 HLB테라퓨틱스</td><td>20.65%</td><td>약 2억 원</td></tr>
+      <tr><td>4 NH투자증권</td><td>19.66%</td><td>약 33억 원</td></tr>
+      <tr><td>5 팬오션</td><td>18.91%</td><td>약 16억 원</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div style="overflow-x:auto;">
+  <table class="num">
+    <thead><tr><th>금액 순위</th><th>공매도 금액</th><th>공매도 비중</th></tr></thead>
+    <tbody>
+      <tr><td>1 SK하이닉스</td><td>3,867억 원</td><td>3.27%</td></tr>
+      <tr><td>2 삼성전자</td><td>1,158억 원</td><td>1.42%</td></tr>
+      <tr><td>3 HD현대일렉트릭</td><td>723억 원</td><td>18.84%</td></tr>
+      <tr><td>4 LS ELECTRIC</td><td>467억 원</td><td>10.71%</td></tr>
+      <tr><td>5 두산에너빌리티</td><td>419억 원</td><td>7.45%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>비중 1위 시노펙스의 공매도 금액은 약 8억 원으로, 금액 1위 SK하이닉스(3,867억 원)의 <strong>500분의 1</strong> 수준이에요. 반대로 SK하이닉스의 공매도 비중은 3.27%로 비중 순위에서는 한참 아래예요. 하루 거래대금이 수조 원에 이르는 대형주는 공매도가 수천억 원이어도 비중이 낮게 나오고, 거래가 적은 종목은 몇억 원만 공매도가 나와도 비중이 20%를 넘을 수 있기 때문이에요.</p>
+
+  <h2>3. 두 순위에 함께 오른 종목이 더 중요해요</h2>
+  <p>같은 날 <strong>HD현대일렉트릭</strong>은 공매도 금액 723억 원(3위)에 비중도 18.84%로, 두 순위 모두 상위권이었어요. 전날 20% 넘게 급등한 뒤 하루 만에 공매도가 몰렸고, 이날 주가는 7%대 하락했어요. 금액도 크고 비중도 높다는 건 <strong>"큰돈이, 그 종목 거래의 큰 몫을 차지하며" 하락에 베팅했다</strong>는 뜻이라 단기 변동성이 커질 수 있는 신호로 봐요.</p>
+  <p>반대로 SK하이닉스처럼 금액만 큰 대형주는 하루치보다 <strong>며칠간의 추이</strong>가 더 중요해요. 11월 마지막 주 SK하이닉스 공매도 금액은 다음처럼 움직였어요.</p>
+  <div style="overflow-x:auto;">
+  <table class="num">
+    <thead><tr><th>날짜</th><th>SK하이닉스 공매도 금액</th><th>그날 주가</th></tr></thead>
+    <tbody>
+      <tr><td>11/26</td><td>178억 원</td><td>+2.23%</td></tr>
+      <tr><td>11/30</td><td>3,778억 원</td><td>+11.44%</td></tr>
+      <tr><td>12/1</td><td>2,542억 원</td><td>+1.86%</td></tr>
+      <tr><td>12/2</td><td>2,978억 원</td><td>+2.46%</td></tr>
+      <tr><td>12/3</td><td>2,706억 원</td><td>+3.56%</td></tr>
+      <tr><td>12/4</td><td>3,867억 원</td><td>-6.28%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>주가가 나흘 연속 오르는 동안에도 공매도 금액은 매일 2,500억 원을 넘었어요. 주가 상승에 맞서 하락에 베팅하는 물량이 꾸준히 들어왔다는 뜻이고, 결국 12월 4일 급락한 날 공매도 금액이 한 주 최고치를 찍었어요. 하루치 숫자만 봤다면 놓치기 쉬운 흐름이에요.</p>
+
+  <h2>4. 종목 크기별로 이렇게 읽어 보세요</h2>
+  <div style="overflow-x:auto;">
+  <table style="white-space:normal">
+    <thead><tr><th>구분</th><th>먼저 볼 숫자</th><th>같이 볼 것</th></tr></thead>
+    <tbody>
+      <tr><td>대형주(시가총액 상위)</td><td>공매도 금액과 며칠간 추이</td><td>외국인 순매도와 같은 날 겹치는지</td></tr>
+      <tr><td>중소형주</td><td>공매도 비중</td><td>거래대금이 평소보다 적은 날인지(비중 착시)</td></tr>
+      <tr><td>급등 직후 종목</td><td>금액·비중 둘 다</td><td>공매도 과열종목 지정 여부, 다음 날 주가</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li><strong>비중 착시 주의:</strong> 거래가 거의 없는 날에는 공매도 몇억 원만으로도 비중이 크게 튀어요. 비중 상위 종목은 공매도 금액도 함께 확인하세요.</li>
+    <li><strong>공매도 = 하락 확정이 아니에요:</strong> 공매도에는 하락 베팅뿐 아니라 헤지·차익거래 물량도 섞여 있어요. 위 SK하이닉스 사례처럼 공매도가 많은 날에도 주가가 오르는 경우가 흔해요.</li>
+    <li><strong>공매도 과열종목:</strong> 한국거래소는 당일 공매도 비중, 주가 하락률, 공매도 거래대금 증가배율 등을 기준으로 과열종목을 지정하고, 지정되면 다음 거래일 공매도가 제한돼요. 비중 기준은 분기마다 조정되니 거래소 공매도 통계에서 확인하는 게 정확해요.</li>
+  </ul>
+
+  <h2>5. 개미데이터에서 확인하는 순서</h2>
+  <ol>
+    <li>홈 화면 <strong>공매도 탭</strong>에서 비중 TOP10을 보고, 낯선 종목이 갑자기 올라왔는지 확인해요.</li>
+    <li>마감 시황의 <strong>공매도 금액 TOP5</strong>에서 대형주에 얼마나 큰돈이 몰렸는지 봐요.</li>
+    <li>같은 종목이 <strong>외국인 순매도 TOP5</strong>에도 있다면, 현물 매도와 공매도가 겹친 날이라 압력이 더 커요.</li>
+    <li>며칠 뒤 같은 종목의 공매도 금액이 줄었는지, 주가가 어떻게 움직였는지 <a href="/market-brief.html">지난 시황</a>으로 다시 확인해요.</li>
+  </ol>
+  <p>공매도 비중의 기본 해석은 <a href="/column-short-sale-ratio.html">공매도 비중이 높은 종목, 어떻게 해석해야 할까?</a>에서, 용어 풀이는 <a href="/guide.html">용어 가이드</a>에서 함께 볼 수 있어요.</p>
+  <h2>자주 묻는 질문</h2>
+  <h3>Q. 공매도 비중이 20%를 넘으면 위험한 종목인가요?</h3>
+  <p>꼭 그렇지는 않아요. 거래대금이 적은 날에는 적은 공매도로도 비중이 크게 나와요. 12월 4일 비중 1위 시노펙스도 공매도 금액은 8억 원 정도였어요. 비중이 높은 날이 며칠 이어지는지, 공매도 금액이 평소의 몇 배인지, 주가가 함께 빠지고 있는지를 같이 봐야 의미 있는 신호가 돼요.</p>
+  <h3>Q. 대형주 공매도 수천억 원은 주가에 얼마나 영향을 주나요?</h3>
+  <p>SK하이닉스처럼 하루 거래대금이 수조 원인 종목은 공매도 수천억 원이 전체 거래의 몇 % 수준이에요. 하루치만으로 주가 방향을 말하기는 어렵고, 며칠 연속 금액이 늘어나는지, 외국인 현물 매도와 겹치는지를 함께 봐야 해요. 12월 첫째 주처럼 주가가 오르는 동안에도 공매도가 꾸준히 들어오면, 하락 전환 때 낙폭이 커질 수 있다는 점은 기억해 두세요.</p>
+  <h3>Q. 공매도 데이터는 언제 나오나요?</h3>
+  <p>한국거래소 공매도 통계는 장이 끝난 뒤에 나와요. 그래서 개미데이터 홈 화면의 공매도 표는 장중에는 전 거래일 기준이고, 마감 시황에는 표마다 기준일을 따로 적어요. 자세한 갱신 시각은 데이터 출처 페이지에 정리해 뒀어요.</p>
+
+  <div class="disclaimer">
+    <span class="gi gi-alert" aria-hidden="true"></span>이 글은 지난 데이터와 공개된 제도를 정리한 투자 참고 자료이며, 특정 종목이나 지수의 매수·매도를 권유하지 않아요. 투자 판단과 책임은 투자자 본인에게 있어요. 데이터 기준은 <a href="/data-policy.html">데이터 출처와 작성 원칙</a>에서 확인할 수 있어요.
+  </div>
+
+  <div class="footer-nav">
+    <a href="/">홈</a>
+    <a href="/insights.html">인사이트 목록</a>
+    <a href="/market-brief.html">시황분석 목록</a>
+    <a href="/guide.html">용어 가이드</a>
+    <a href="/about.html">소개</a>
+    <a href="/data-policy.html">데이터 출처</a>
+    <a href="/privacy.html">개인정보처리방침</a>
+    <a href="/contact.html">문의하기</a>
+  </div>
+</div>
+</body></html>

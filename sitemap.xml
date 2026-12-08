@@ -728,9 +728,15 @@
   </url>
   <url>
     <loc>https://www.gemidata.co.kr/insights.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.gemidata.co.kr/insights/2026-12-08-short-selling-amount-vs-ratio-guide.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.gemidata.co.kr/insights/2026-11-17-13f-q3-guru-portfolio-moves.html</loc>
