@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Tue, 08 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 마감 5,260 -1.27%…'슈퍼 목요일' 앞두고 외국인 9천억 매도, 현대모비스만 9% 질주</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-09.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-09.html</guid>
+    <pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
+    <description>코스피가 1.27% 내려 5,260.88로 마감했어요. 슈퍼 목요일을 앞둔 관망세, 외국인 9,234억·기관 3,722억 동반 매도, 현대모비스 동조 매수, 신용융자잔고 2,346억 증가를 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 마감 5,328 +2.00%…2% 빠진 채 시작해 V자 반등, 외국인 1조 팔 때 기관·기타법인 1.2조 받쳐</title>
