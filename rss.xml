@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Wed, 09 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 마감 5,351 +1.71%…FOMC 넘고 3% 급등 출발, 외국인 5일째 매도에 절반 반납</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-10.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-10.html</guid>
+    <pubDate>Thu, 10 Dec 2026 18:00:00 +0900</pubDate>
+    <description>코스피가 1.71% 올라 5,351.09로 마감했어요. FOMC·브로드컴·동시 만기를 넘긴 장중 흐름, 외국인 5일째 순매도 속 반도체 대장주 매수, 한미반도체 공매도 비중 1위를 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 마감 5,260 -1.27%…'슈퍼 목요일' 앞두고 외국인 9천억 매도, 현대모비스만 9% 질주</title>
