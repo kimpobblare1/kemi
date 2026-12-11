@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Thu, 10 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 마감 5,064 -5.36%…외국인 2.7조 투매에 또 검은 금요일, 매도 사이드카까지</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-11.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-11.html</guid>
+    <pubDate>Fri, 11 Dec 2026 18:00:00 +0900</pubDate>
+    <description>코스피가 5.36% 내려 5,064.32로 마감했어요. 2주 연속 금요일 5%대 급락의 배경(엔스케일 데이터센터 중단·미국 CPI), 외국인 2.7조 매도와 반도체 쏠림, 한미반도체 공매도 비중 36%를 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 마감 5,351 +1.71%…FOMC 넘고 3% 급등 출발, 외국인 5일째 매도에 절반 반납</title>
