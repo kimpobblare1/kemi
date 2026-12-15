@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Mon, 14 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 마감 5,010 -2.36%…외국인 2.8조 매도에 장중 4,900 붕괴, 은행주 7%대 급락</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-15.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-15.html</guid>
+    <pubDate>Tue, 15 Dec 2026 18:00:00 +0900</pubDate>
+    <description>코스피가 2.36% 내린 5,010.04로 마감하며 5000선을 간신히 지켰어요. 외국인 2.8조 원 매도, SK하이닉스 동조 매도, 은행주 급락 이유, 환율 22원 급등과 공매도·신용잔고 순위를 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 마감 5,131 +1.32%…외국인 삼성전자 1조 매도에도 반등, 코스닥은 3.71% 급등</title>
