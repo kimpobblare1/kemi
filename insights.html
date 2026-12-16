@@ -162,6 +162,14 @@ h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
 
   <!-- ⬇⬇⬇ 새 글은 이 자리(목록 최상단)에 카드를 추가하세요 ⬇⬇⬇ -->
 
+  <a class="post-card" href="/insights/2026-12-16-customer-deposit-vs-kospi-data.html">
+    <div class="post-meta">
+      <span class="cat">투자 가이드</span>2026.12.16
+    </div>
+    <p class="post-title">고객예탁금이 늘면 주가는 오를까? 5년 데이터와 최근 45거래일로 확인했어요</p>
+    <p class="post-excerpt">고객예탁금은 2023년 1월 43.7조 원에서 2026년 6월 139.7조 원까지 늘었다가 12월 초 91.7조 원으로 줄었어요. 단기로는 오히려 급락한 날 예탁금이 늘었어요.</p>
+  </a>
+
   <a class="post-card" href="/insights/2026-12-14-cross-stocks-sync-buy-sell-divergence-data.html">
     <div class="post-meta">
       <span class="cat">투자 가이드</span>2026.12.14
@@ -335,6 +343,14 @@ h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
 <script>/* gd-fix-20261206 */(function(){
 var n=document.querySelector('.tab-nav-inner'),a=n&&n.querySelector('.tab-link.active');
 if(a&&n.scrollWidth>n.clientWidth){var x=a.getBoundingClientRect().left-n.getBoundingClientRect().left+n.scrollLeft;n.scrollLeft=Math.max(0,x-n.clientWidth/2+a.offsetWidth/2);}
+})();</script>
+<script>/* gd-fix-20261206-more */(function(){
+var cards=[].slice.call(document.querySelectorAll('.post-card'));var STEP=20;if(cards.length<=STEP)return;
+var shown=STEP;cards.forEach(function(c,i){if(i>=shown)c.classList.add('gd-hidden');});
+var b=document.createElement('button');b.type='button';b.className='gd-more-btn';
+function label(){b.textContent='이전 글 더보기 ('+(cards.length-shown)+'개 남음)';}label();
+cards[cards.length-1].parentNode.insertBefore(b,cards[cards.length-1].nextSibling);
+b.addEventListener('click',function(){var to=Math.min(cards.length,shown+STEP);for(var i=shown;i<to;i++)cards[i].classList.remove('gd-hidden');shown=to;if(shown>=cards.length)b.remove();else label();});
 })();</script>
 </body>
 </html>

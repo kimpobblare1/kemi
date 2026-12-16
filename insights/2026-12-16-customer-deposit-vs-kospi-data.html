@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="alternate" type="application/rss+xml" title="개미데이터 경제인사이트 RSS" href="https://www.gemidata.co.kr/insights-rss.xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<title>고객예탁금이 늘면 주가는 오를까? 5년 데이터와 최근 45거래일로 확인했어요 | 개미데이터</title>
+<link rel="canonical" href="https://www.gemidata.co.kr/insights/2026-12-16-customer-deposit-vs-kospi-data.html">
+<meta name="description" content="증시 대기자금으로 불리는 고객예탁금과 코스피의 관계를 개미데이터가 모은 5년치 예탁금 데이터와 최근 45거래일 시황 데이터로 확인했어요. 단기로는 급락한 날 예탁금이 늘고 급등한 날 줄어드는 경우가 많았어요.">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="고객예탁금이 늘면 주가는 오를까? 5년 데이터와 최근 45거래일로 확인했어요 | 개미데이터">
+<meta property="og:description" content="고객예탁금 5년 추이와 최근 45거래일 코스피 데이터로 "예탁금이 늘면 오른다"는 말이 맞는지 확인했어요.">
+<meta property="og:url" content="https://www.gemidata.co.kr/insights/2026-12-16-customer-deposit-vs-kospi-data.html">
+<meta property="og:image" content="https://www.gemidata.co.kr/og-image.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<style>
+  :root{
+    --bg:#FFFFFF; --surface:#F6F7F9; --border:#E8EAED;
+    --text:#16181C; --text-soft:#646A73; --accent:#0A7A70; --accent-soft:#E4F6F3;
+    --up:#D42A36; --down:#2563EB;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:'Pretendard', -apple-system, sans-serif; line-height:1.85; font-size:15.5px;
+  }
+  .wrap{ max-width:700px; margin:0 auto; padding:32px 20px 80px; }
+  .back{ display:inline-flex; align-items:center; gap:6px; color:var(--text-soft); text-decoration:none; font-size:13px; font-weight:600; margin-bottom:24px; }
+  .back:hover{ color:var(--accent); }
+  .meta{ font-size:12.5px; color:var(--text-soft); margin-bottom:10px; display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+  .meta .tag{ background:var(--accent-soft); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; }
+  .meta .cat{ background:var(--accent-soft); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; }
+  h1{ font-size:25px; font-weight:800; margin:0 0 20px; line-height:1.4; }
+  h2{ font-size:19px; font-weight:800; margin:34px 0 12px; }
+  h3{ font-size:16px; font-weight:700; margin:22px 0 10px; color:var(--accent); }
+  p{ margin:0 0 18px; }
+  strong{ font-weight:700; }
+  ul, ol{ margin:0 0 18px; padding-left:22px; }
+  li{ margin-bottom:8px; }
+  .up{ color:var(--up); font-weight:700; }
+  .down{ color:var(--down); font-weight:700; }
+  table{ width:100%; border-collapse:collapse; margin:16px 0 24px; font-size:14px; }
+  th, td{ padding:9px 10px; text-align:left; border-bottom:1px solid var(--border); }
+  th{ font-size:12px; color:var(--text-soft); font-weight:700; }
+  .example{ background:var(--surface); border-left:3px solid var(--accent); border-radius:8px; padding:14px 18px; font-size:14px; color:var(--text); margin:16px 0; }
+  .example b{ color: var(--accent); }
+  .caution{ background:#FDECEC; border-left:3px solid var(--up); border-radius:8px; padding:14px 18px; font-size:14px; margin:16px 0; }
+  .insight-box{ background:var(--accent-soft); border-radius:12px; padding:20px 22px; margin:20px 0; }
+  .insight-box h2, .insight-box h3{ margin-top:0; }
+  .disclaimer{ font-size:12.5px; color:var(--text-soft); background:var(--surface); border-radius:8px; padding:12px 16px; margin:28px 0 0; }
+  a{ color:var(--accent); }
+  .footer-nav{ margin-top:48px; padding-top:20px; border-top:1px solid var(--border); font-size:12.5px; color:var(--text-soft); display:flex; gap:16px; flex-wrap:wrap; }
+  .footer-nav a{ color:var(--text-soft); text-decoration:none; }
+  .footer-nav a:hover{ color:var(--accent); }
+  .post-nav{ display:flex; justify-content:space-between; gap:12px; margin-top:32px; padding-top:20px; border-top:1px solid var(--border); font-size:13.5px; }
+  .post-nav a{ color:var(--accent); text-decoration:none; }
+  .topbar{ position:sticky; top:0; z-index:50; background:var(--surface); border-bottom:1px solid var(--border); }
+  .topbar-inner{ max-width:1000px; margin:0 auto; padding:14px 20px 12px; display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .brand{ display:flex; align-items:center; gap:8px; }
+  .brand-mark{ width:22px; height:22px; flex-shrink:0; display:block; }
+  .brand-name{ font-weight:800; font-size:16px; color:var(--text); letter-spacing:-0.01em; }
+  .brand-tag{ font-size:11.5px; color:var(--text-soft); }
+  .tab-nav{ background:var(--surface); border-bottom:1px solid var(--border); }
+  .tab-nav-inner{ max-width:1000px; margin:0 auto; padding:0 20px; display:flex; gap:22px; overflow-x:auto; scrollbar-width:none; }
+  .tab-nav-inner::-webkit-scrollbar{ display:none; }
+  .tab-link{
+    background:none; border:none; white-space:nowrap; flex-shrink:0;
+    padding:12px 2px; font-size:13.5px; font-weight:600; color:var(--text-soft);
+    border-bottom:2px solid transparent; margin-bottom:-1px; transition:color .12s, border-color .12s;
+    text-decoration:none; display:inline-block; position:relative;
+  }
+  .new-badge{
+    position:absolute; top:2px; right:-22px; background:var(--up); color:#fff;
+    font-size:9px; font-weight:800; padding:1.5px 4px; border-radius:6px; letter-spacing:.02em; line-height:1.4;
+  }
+  .tab-link:hover{ color:var(--text); }
+  .tab-link.active{ color:var(--text); border-bottom-color:var(--text); font-weight:700; }
+  @media (max-width:640px){
+    .topbar-inner{ padding:12px 14px 10px; }
+    .tab-nav-inner{ padding:0 14px; gap:16px; }
+  }
+  table.num th, table.num td{ white-space:nowrap; }
+  .bars{ margin:8px 0 22px; }
+  .bar-row{ display:flex; align-items:center; gap:10px; margin-bottom:6px; font-size:13px; }
+  .bar-label{ width:44px; color:var(--text-soft); font-weight:600; flex-shrink:0; }
+  .bar-track{ flex:1; background:var(--surface); border-radius:4px; height:16px; overflow:hidden; }
+  .bar{ display:block; height:100%; background:var(--down); border-radius:4px; }
+  .bar-val{ width:62px; text-align:right; font-weight:700; color:var(--down); flex-shrink:0; }
+  table:not(.num) td:first-child, table:not(.num) th:first-child{ min-width:84px; }
+  .dbars{ margin:8px 0 6px; }
+  .dbar-row{ display:flex; align-items:center; gap:6px; margin-bottom:5px; font-size:12.5px; }
+  .dbar-label{ width:74px; color:var(--text-soft); font-weight:600; flex-shrink:0; }
+  .dbar-neg, .dbar-pos{ flex:1; height:14px; display:flex; background:var(--surface); }
+  .dbar-neg{ justify-content:flex-end; border-radius:4px 0 0 4px; border-right:1px solid var(--text-soft); }
+  .dbar-pos{ border-radius:0 4px 4px 0; }
+  .dbar-neg .bar, .dbar-pos .bar{ display:block; height:100%; }
+  .bar.up{ background:var(--up); } .bar.down{ background:var(--down); }
+  .dbar-val{ width:56px; text-align:right; font-weight:700; flex-shrink:0; }
+  .dbar-sep{ font-size:12px; font-weight:700; color:var(--accent); margin:10px 0 6px; }
+
+  /* gd-fix-20261206 : 디자인 리뷰 반영 */
+  .new-badge{position:static!important;display:inline-block;margin-left:3px;vertical-align:2px;background:#C8323A!important;color:#fff;font-size:9px;font-weight:800;padding:1px 4px!important;line-height:1.3;border-radius:5px}
+  .tab-nav{position:relative}
+  @media (max-width:1040px){.tab-nav::after{content:"";position:absolute;top:0;right:0;bottom:1px;width:36px;pointer-events:none;background:linear-gradient(to right,transparent,var(--surface) 80%)}}
+  .table-scroll{background:linear-gradient(to right,var(--surface) 30%,transparent) left center/24px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right center/24px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.14),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.14),transparent) right center/10px 100% no-repeat scroll}
+  .gd-summary{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:0 0 24px}
+  .gd-summary-title{font-size:13px;font-weight:800;color:var(--accent);margin:0 0 8px;display:flex;align-items:center}
+  .gd-summary ul{margin:0;padding-left:18px}
+  .gd-summary li{font-size:14.5px;line-height:1.65;margin:2px 0;color:var(--text)}
+  .gd-more-btn{display:block;width:100%;margin:6px 0 24px;padding:13px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--accent);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+  .gd-more-btn:hover{border-color:var(--accent)}
+  .post-card.gd-hidden{display:none}
+  .gi{display:inline-block;width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:5px;background:currentColor;flex-shrink:0;-webkit-mask:var(--gi) center/contain no-repeat;mask:var(--gi) center/contain no-repeat}
+.gi-bulb{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 22h4'/%3E%3Cpath d='M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z'/%3E%3C/svg%3E")}
+.gi-clock{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E")}
+.gi-alert{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 17h.01'/%3E%3C/svg%3E")}
+.gi-chart{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M8 16v-5M13 16V8M18 16v-3'/%3E%3C/svg%3E")}
+.gi-pen{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z'/%3E%3C/svg%3E")}
+.gi-eye{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E")}
+.gi-pin{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 17v5'/%3E%3Cpath d='M9 3h6l-1 6 3 3v2H7v-2l3-3z'/%3E%3C/svg%3E")}
+.gi-news{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Cpath d='M7 8h10M7 12h10M7 16h6'/%3E%3C/svg%3E")}
+.gi-book{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z'/%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'/%3E%3C/svg%3E")}
+.gi-mega{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z'/%3E%3Cpath d='M16 9a4 4 0 0 1 0 6'/%3E%3C/svg%3E")}
+.gi-cal{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E")}
+.gi-up{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l6-6 4 4 8-8'/%3E%3Cpath d='M15 7h6v6'/%3E%3C/svg%3E")}
+.gi-down{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7l6 6 4-4 8 8'/%3E%3Cpath d='M15 17h6v-6'/%3E%3C/svg%3E")}
+.gi-chat{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/%3E%3C/svg%3E")}
+.gi-share{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12v8h16v-8'/%3E%3Cpath d='M12 3v13M7 8l5-5 5 5'/%3E%3C/svg%3E")}
+.gi-hand{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-2a2 2 0 0 0-4 0'/%3E%3C/svg%3E")}
+.gi-sun{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
+.gi-moon{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'/%3E%3C/svg%3E")}
+.gi-check{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
+
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "고객예탁금이 늘면 주가는 오를까? 5년 데이터와 최근 45거래일로 확인했어요",
+  "description": "증시 대기자금으로 불리는 고객예탁금과 코스피의 관계를 개미데이터가 모은 5년치 예탁금 데이터와 최근 45거래일 시황 데이터로 확인했어요. 단기로는 급락한 날 예탁금이 늘고 급등한 날 줄어드는 경우가 많았어요.",
+  "datePublished": "2026-12-16T12:30:00+09:00",
+  "dateModified": "2026-12-16T12:30:00+09:00",
+  "author": { "@type": "Organization", "name": "개미데이터" },
+  "publisher": {
+    "@type": "Organization", "name": "개미데이터",
+    "logo": { "@type": "ImageObject", "url": "https://www.gemidata.co.kr/og-image.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.gemidata.co.kr/insights/2026-12-16-customer-deposit-vs-kospi-data.html" },
+  "image": "https://www.gemidata.co.kr/og-image.png"
+}
+</script>
+<meta property="article:published_time" content="2026-12-16T12:30:00+09:00">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="/" style="text-decoration:none;"><div class="brand"><span class="brand-mark"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" width="22" height="22">
+  <g stroke="#0F9B8E" stroke-width="4.2" stroke-linecap="round" fill="none">
+    <path d="M24 27 Q13 25 8 18"/>
+    <path d="M22 32 Q9 32 5 32"/>
+    <path d="M24 37 Q13 41 9 48"/>
+    <path d="M40 27 Q51 25 56 18"/>
+    <path d="M42 32 Q55 32 59 32"/>
+    <path d="M40 37 Q51 41 55 48"/>
+  </g>
+  <g stroke="#0F9B8E" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M27 11 Q22 4 19 2"/>
+    <path d="M37 11 Q42 4 45 2"/>
+  </g>
+  <circle cx="19" cy="2" r="2.6" fill="#0F9B8E"/>
+  <circle cx="45" cy="2" r="2.6" fill="#0F9B8E"/>
+  <ellipse cx="32" cy="48.5" rx="13.2" ry="12.6" fill="#0F9B8E"/>
+  <circle cx="32" cy="31" r="8.4" fill="#0F9B8E"/>
+  <circle cx="32" cy="15" r="8.8" fill="#0F9B8E"/>
+</svg></span><span class="brand-name">개미데이터</span></div></a>
+    <span class="brand-tag">데일리 코스피 공매도 순위·신용잔고 보는 사이트</span>
+  </div>
+  <nav class="tab-nav">
+    <div class="tab-nav-inner">
+      <a class="tab-link" href="/">홈</a>
+      <a class="tab-link" href="/#shortflow">공매도</a>
+      <a class="tab-link" href="/#creditflow">신용잔고</a>
+      <a class="tab-link" href="/#cap">시가총액</a>
+      <a class="tab-link" href="/#volume">거래량</a>
+      <a class="tab-link" href="/#fluctuation">등락률</a>
+      <a class="tab-link" href="/#instflow">기관매매</a>
+      <a class="tab-link" href="/#foreignflow">외국인매매</a>
+      <a class="tab-link" href="/market-brief.html">시황분석<span class="new-badge">NEW</span></a>
+      <a class="tab-link" href="/flow-archive.html">TOP5 조회</a>
+      <a class="tab-link" href="/guru-portfolio.html">13F 보고서<span class="new-badge">NEW</span></a>
+      <a class="tab-link active" href="/insights.html">경제인사이트<span class="new-badge">NEW</span></a>
+    </div>
+  </nav>
+</header>
+<div class="wrap">
+  <a class="back" href="/insights.html">← 인사이트 목록으로</a>
+  <div class="meta"><span class="cat">투자 가이드</span>2026.12.16</div>
+
+  <h1>고객예탁금이 늘면 주가는 오를까? 5년 데이터와 최근 45거래일로 확인했어요</h1>
+
+  <div class="insight-box" style="margin-top:0;">
+    <h3 style="margin-bottom:12px;"><span class="gi gi-pin" aria-hidden="true"></span>3줄 요약</h3>
+    <ol style="margin:0; padding-left:20px;">
+      <li style="margin-bottom:10px;">고객예탁금은 <strong>2023년 1월 43.7조 원</strong>(수집 기간 최저)에서 <strong>2026년 6월 4일 139.7조 원</strong>(수집 기간 최고)까지 늘었다가 12월 2일 91.7조 원으로 줄었어요.</li>
+      <li style="margin-bottom:10px;">최근 45거래일을 보면 코스피가 6% 넘게 급락한 날 예탁금이 1.8~2.0% <strong>늘고</strong>, 6% 넘게 급등한 날엔 2~3.9% <strong>줄어든</strong> 경우가 많았어요.</li>
+      <li style="margin-bottom:0;">예탁금은 "앞으로 오를 신호"라기보다 <strong>매매 결과가 계좌에 남은 흔적</strong>에 가까워요. 몇 달 단위 추세로 보는 게 맞아요.</li>
+    </ol>
+  </div>
+
+  <p>뉴스에서 "증시 대기자금인 고객예탁금이 늘었다"는 말을 자주 들어요. 주식을 사려고 증권 계좌에 넣어 둔 돈이니, 늘면 곧 주식을 살 돈이 많아져 주가가 오를 거라는 기대가 담긴 표현이에요. 정말 그럴까요? 개미데이터는 매일 시장 전체 고객예탁금을 모으고 있어서, <strong>5년치 예탁금 데이터</strong>와 <strong>최근 45거래일 마감 시황</strong>을 맞대 보면 직접 확인할 수 있어요.</p>
+
+  <h2>1. 고객예탁금이란</h2>
+  <p>고객예탁금은 투자자가 주식을 사기 위해 증권사 계좌에 맡겨 둔 현금이에요. 주식을 팔고 받은 돈도 다시 출금하기 전까지는 예탁금으로 잡혀요. 금융투자협회가 하루 늦게 공표하고, 개미데이터 홈 화면 신용잔고 카드 아래에 매일 표시돼요. 신용융자·미수금과의 차이는 <a href="/insights/2026-11-13-credit-balance-debt-investing-plunge.html">신용잔고·미수금 흐름 분석</a>에서 함께 볼 수 있어요.</p>
+
+  <h2>2. 5년 동안 예탁금은 어떻게 움직였나</h2>
+  <div style="overflow-x:auto;">
+  <table class="num">
+    <thead><tr><th>시점</th><th>고객예탁금</th><th>비고</th></tr></thead>
+    <tbody>
+      <tr><td>2021년 7월 20일</td><td>67.8조 원</td><td>개미데이터 수집 시작 시점</td></tr>
+      <tr><td>2023년 1월 10일</td><td>43.7조 원</td><td>수집 기간 최저</td></tr>
+      <tr><td>2026년 1월 2일</td><td>89.5조 원</td><td></td></tr>
+      <tr><td>2026년 3월 30일</td><td>111.1조 원</td><td></td></tr>
+      <tr><td>2026년 6월 4일</td><td>139.7조 원</td><td>수집 기간 최고</td></tr>
+      <tr><td>2026년 9월 30일</td><td>104.7조 원</td><td></td></tr>
+      <tr><td>2026년 10월 30일</td><td>90.2조 원</td><td></td></tr>
+      <tr><td>2026년 11월 27일</td><td>86.2조 원</td><td></td></tr>
+      <tr><td>2026년 12월 2일</td><td>91.7조 원</td><td>3거래일 만에 5.5조 원 증가</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>몇 년 단위로 보면 예탁금은 주식시장 분위기와 함께 움직여요. 2023년 초 침체기에 바닥을 찍었고, 2026년 상반기 강세장에서 사상 최대로 불어났다가, 하반기 조정과 함께 30% 넘게 줄었어요. <strong>긴 흐름에서는 "시장 관심이 커지면 예탁금도 커진다"</strong>는 말이 대체로 맞아요.</p>
+
+  <h2>3. 그런데 하루하루로 보면 반대였어요</h2>
+  <p>9월 28일~12월 4일 중 예탁금 데이터가 있는 45거래일을 골라, 코스피 등락률과 같은 날 예탁금 변화율을 비교했어요.</p>
+  <div style="overflow-x:auto;">
+  <table class="num">
+    <thead><tr><th>날짜</th><th>코스피</th><th>예탁금 변화</th><th>신용융자 변화</th></tr></thead>
+    <tbody>
+      <tr><td>11/25</td><td>-6.16%</td><td>+1.78%</td><td>-1.80%</td></tr>
+      <tr><td>11/6</td><td>-6.02%</td><td>+2.03%</td><td>-1.34%</td></tr>
+      <tr><td>10/15</td><td>-7.57%</td><td>-0.53%</td><td>-2.84%</td></tr>
+      <tr><td>11/24</td><td>+6.32%</td><td>-3.85%</td><td>-0.25%</td></tr>
+      <tr><td>10/28</td><td>+6.63%</td><td>-2.00%</td><td>-1.04%</td></tr>
+      <tr><td>11/10</td><td>+4.39%</td><td>-3.44%</td><td>-5.42%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>6% 넘게 급락한 날 예탁금이 오히려 늘고, 6% 넘게 급등한 날엔 줄어든 경우가 많았어요. 45거래일 전체로 계산한 상관계수도 <strong>-0.21</strong>로, 약하지만 "지수와 반대 방향"이었어요. 예탁금 변화와 <strong>다음 날</strong> 코스피의 상관계수는 0.22로, 예탁금이 늘었다고 다음 날 오른다고 말하기엔 너무 약한 관계였어요.</p>
+
+  <h2>4. 왜 반대로 움직일까</h2>
+  <ul>
+    <li><strong>판 돈이 계좌에 남아요:</strong> 급락한 날 주식을 판 투자자의 돈은 바로 출금되지 않고 예탁금으로 잡혀요. 그래서 매도가 많은 날 예탁금이 늘어 보일 수 있어요.</li>
+    <li><strong>저가 매수 대기 자금:</strong> 급락 뒤 "싸게 사겠다"며 새로 입금하는 돈도 예탁금을 키워요.</li>
+    <li><strong>급등한 날은 돈이 주식으로:</strong> 오르는 날 대기하던 돈이 주식을 사는 데 쓰이면 예탁금은 줄어요.</li>
+    <li><strong>빚 상환:</strong> 위 표처럼 신용융자가 크게 줄어든 날은 예탁금 일부가 빚을 갚는 데 쓰였을 수도 있어요.</li>
+  </ul>
+
+  <h2>5. 예탁금은 이렇게 보세요</h2>
+  <div style="overflow-x:auto;">
+  <table style="white-space:normal">
+    <thead><tr><th>보는 기간</th><th>해석</th></tr></thead>
+    <tbody>
+      <tr><td>하루</td><td>매매 결과의 흔적. 방향 예측에는 거의 쓸모가 없어요</td></tr>
+      <tr><td>1~2주</td><td>급락 뒤 예탁금이 계속 늘면 저가 매수 대기 자금이 쌓이는 중일 수 있어요</td></tr>
+      <tr><td>몇 달</td><td>시장 관심과 투자 열기의 온도계. 강세장에서 늘고 침체기에 줄어요</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>11월 27일 86.2조 원이던 예탁금이 12월 2일 91.7조 원으로 사흘 만에 5.5조 원 늘어난 것도, 같은 사흘 동안 개인이 코스피에서 4조8,778억 원을 판 것과 함께 봐야 해요. "새 돈이 들어왔다"보다 "판 돈이 계좌에 머물러 있다"는 해석이 더 가까울 수 있어요. 예탁금은 신용융자·미수금과 함께, 그리고 몇 주 이상의 추세로 보는 게 가장 안전해요.</p>
+  <p class="note" style="font-size:13px;color:var(--text-soft)">분석 기준: 고객예탁금·신용융자잔고는 금융투자협회 공표값(개미데이터 수집), 코스피 등락률은 개미데이터 마감 시황의 정규장 종가 기준이에요. 상관계수는 일별 변화율로 계산했어요.</p>
+  <h2>개미데이터에서 예탁금 흐름을 확인하는 법</h2>
+  <ol>
+    <li>홈 화면 <strong>신용잔고·예탁금·미수금 추이</strong> 차트에서 기간을 30일로 놓고, 최근 2~3주 동안 예탁금 선이 오르는지 내리는지 봐요.</li>
+    <li>같은 기간 <strong>신용융자잔고</strong> 선도 함께 봐요. 예탁금은 늘고 신용은 줄면 "빚은 갚고 현금은 쌓는 중", 둘 다 늘면 "빚까지 내서 살 준비"에 가까워요.</li>
+    <li>기간을 1년·5년으로 늘려 지금 예탁금이 긴 흐름에서 어느 위치인지 확인해요. 12월 초 91.7조 원은 6월 최고치보다는 한참 낮지만, 2026년 1월 수준과는 비슷해요.</li>
+    <li>마지막으로 <a href="/market-brief.html">마감 시황</a>에서 같은 기간 개인 순매수·순매도를 확인해요. 개인이 크게 판 기간의 예탁금 증가는 "판 돈"일 가능성이 커요.</li>
+  </ol>
+  <h2>자주 묻는 질문</h2>
+  <h3>Q. 고객예탁금이 사상 최대면 상승장이 계속되나요?</h3>
+  <p>예탁금이 사상 최대였던 2026년 6월 이후 하반기에는 예탁금과 지수가 함께 크게 줄었어요. 예탁금이 많다는 건 시장에 관심과 돈이 몰려 있다는 뜻이지만, 그 돈이 계속 주식으로 들어온다는 보장은 아니에요. 최고치 자체보다 몇 주 동안 늘고 있는지 줄고 있는지 방향을 보는 게 더 쓸모 있어요.</p>
+  <h3>Q. 예탁금과 신용융자가 함께 줄면 무슨 뜻인가요?</h3>
+  <p>시장에서 돈이 빠져나가는 동시에 빚으로 산 주식도 정리되고 있다는 뜻이에요. 10월 중순~11월 말이 그랬어요. 빚이 줄면 반대매매로 나올 매물은 줄어들지만, 새로 들어올 매수 자금도 약해진 상태라 반등 힘이 약할 수 있어요.</p>
+  <h3>Q. 예탁금 데이터는 어디서 매일 볼 수 있나요?</h3>
+  <p>개미데이터 홈 화면 신용잔고 카드 아래와 신용잔고·예탁금·미수금 추이 차트에서 30일, 6개월, 1년, 5년 단위로 볼 수 있어요. 금융투자협회 공표가 하루 늦어서, 차트 제목 옆의 기준일을 함께 확인해 주세요.</p>
+
+  <div class="disclaimer">
+    <span class="gi gi-alert" aria-hidden="true"></span>이 글은 지난 데이터와 공개된 제도를 정리한 투자 참고 자료이며, 특정 종목이나 지수의 매수·매도를 권유하지 않아요. 투자 판단과 책임은 투자자 본인에게 있어요. 데이터 기준은 <a href="/data-policy.html">데이터 출처와 작성 원칙</a>에서 확인할 수 있어요.
+  </div>
+
+  <div class="footer-nav">
+    <a href="/">홈</a>
+    <a href="/insights.html">인사이트 목록</a>
+    <a href="/market-brief.html">시황분석 목록</a>
+    <a href="/guide.html">용어 가이드</a>
+    <a href="/about.html">소개</a>
+    <a href="/data-policy.html">데이터 출처</a>
+    <a href="/privacy.html">개인정보처리방침</a>
+    <a href="/contact.html">문의하기</a>
+  </div>
+</div>
+</body></html>
