@@ -5,10 +5,130 @@
   <link>https://www.gemidata.co.kr/insights.html</link>
   <description>개미데이터가 정리하는 경제 개념, 산업·기업 분석, 재테크 실전 팁 모음입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Thu, 17 Sep 2026 20:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/insights-rss.xml" rel="self" type="application/rss+xml" />
 
   <!-- ⬇⬇⬇ 새 글 발행시 이 자리(최상단)에 <item> 블록 추가 ⬇⬇⬇ -->
+
+  <item>
+    <title>카카오페이 교환사채 공시 쉽게 풀기: 공매도 비중 41%와 이틀 15% 하락, 무슨 일이었나</title>
+    <link>https://www.gemidata.co.kr/insights/2026-12-17-kakaopay-alipay-exchangeable-bond-disclosure.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-12-17-kakaopay-alipay-exchangeable-bond-disclosure.html</guid>
+    <pubDate>Thu, 17 Dec 2026 18:00:00 +0900</pubDate>
+    <description>12월 16일 카카오페이 거래대금 10원 중 4원은 공매도였어요. 배경은 전날 알리페이가 낸 공시에 적혀 있었어요. 교환사채가 무엇인지부터 앞으로 볼 날짜까지 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>고객예탁금이 늘면 주가는 오를까? 5년 데이터와 최근 45거래일로 확인했어요</title>
+    <link>https://www.gemidata.co.kr/insights/2026-12-16-customer-deposit-vs-kospi-data.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-12-16-customer-deposit-vs-kospi-data.html</guid>
+    <pubDate>Wed, 16 Dec 2026 12:30:00 +0900</pubDate>
+    <description>고객예탁금은 2023년 1월 43.7조 원에서 2026년 6월 139.7조 원까지 늘었다가 12월 초 91.7조 원으로 줄었어요. 단기로는 오히려 급락한 날 예탁금이 늘었어요.</description>
+  </item>
+
+  <item>
+    <title>동조 매수·동조 매도·엇갈림, 47거래일 데이터로 확인한 교차 종목의 의미</title>
+    <link>https://www.gemidata.co.kr/insights/2026-12-14-cross-stocks-sync-buy-sell-divergence-data.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-12-14-cross-stocks-sync-buy-sell-divergence-data.html</guid>
+    <pubDate>Mon, 14 Dec 2026 12:30:00 +0900</pubDate>
+    <description>47거래일 동안 교차 종목은 223건, 그중 엇갈림이 108건으로 가장 많았어요. 동조 매도가 2건 이상 나온 18일 중 16일은 코스피가 내렸어요. 다만 다음 날까지 이어진다고 보긴 어려웠어요.</description>
+  </item>
+
+  <item>
+    <title>기관·외국인 순매수 TOP5 표, 이렇게 읽으면 수급 흐름이 보여요</title>
+    <link>https://www.gemidata.co.kr/insights/2026-12-10-institution-foreign-top5-flow-reading-guide.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-12-10-institution-foreign-top5-flow-reading-guide.html</guid>
+    <pubDate>Thu, 10 Dec 2026 12:30:00 +0900</pubDate>
+    <description>TOP5 표는 하루치만 보면 숫자 나열이지만, 금액 크기·연속성·교차 종목을 함께 보면 수급 흐름이 보여요. 12월 첫째 주 SK하이닉스 사례로 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>공매도 금액 1위와 비중 1위는 왜 다를까? 대형주·소형주 공매도 다르게 읽는 법</title>
+    <link>https://www.gemidata.co.kr/insights/2026-12-08-short-selling-amount-vs-ratio-guide.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-12-08-short-selling-amount-vs-ratio-guide.html</guid>
+    <pubDate>Tue, 08 Dec 2026 12:30:00 +0900</pubDate>
+    <description>12월 4일 공매도 비중 1위 종목의 공매도 금액은 8억 원, 금액 1위 SK하이닉스는 3,867억 원이었어요. 두 순위가 왜 다른지, 어떻게 함께 읽어야 하는지 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>3분기 13F로 본 투자 대가 6인의 판단…버크셔는 레나·델타, 드러켄밀러는 TSMC 대신 금광주</title>
+    <link>https://www.gemidata.co.kr/insights/2026-11-17-13f-q3-guru-portfolio-moves.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-11-17-13f-q3-guru-portfolio-moves.html</guid>
+    <pubDate>Tue, 17 Nov 2026 13:00:00 +0900</pubDate>
+    <description>버크셔는 레나를 2배, 델타를 12% 늘렸고, 애크먼은 마이크로소프트를 35% 줄이고 ICE·알콘을 샀어요. AI와 항공주를 두고 정반대로 움직인 대가 6인의 3분기 판단을 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>신용잔고 34조→25.9조, 한 달 새 빚투 8.4조가 사라졌다…개미데이터로 본 신용융자·반대매매·미수금 흐름</title>
+    <link>https://www.gemidata.co.kr/insights/2026-11-13-credit-balance-debt-investing-plunge.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-11-13-credit-balance-debt-investing-plunge.html</guid>
+    <pubDate>Fri, 13 Nov 2026 09:00:00 +0900</pubDate>
+    <description>신용융자잔고가 10/12 34.3조 원에서 11/11 25.9조 원으로 한 달 새 8.4조 원 줄었어요. 급락한 날엔 버티고 반등한 날 1.5조 원을 갚은 패턴, 올해 8월과의 비교, 1조 원대 미수금까지 개미데이터 수집 데이터로 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>큐리언트36R 매매 일정·청약일·이론가 총정리: 신주인수권 팔까 청약할까</title>
+    <link>https://www.gemidata.co.kr/insights/2026-11-03-qurient-36r-rights-offering.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-11-03-qurient-36r-rights-offering.html</guid>
+    <pubDate>Tue, 03 Nov 2026 12:00:00 +0900</pubDate>
+    <description>큐리언트36R은 1주당 0.187장 배정된 신주인수권증서예요. 11/10~16 매매, 11/25~26 청약, 1차 발행가 14,900원(확정 11/23 공고), 주식이 없을 때 참여법과 관리종목 위험까지 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>SK하이닉스 3분기 실적 발표: 영업이익 83.3조 어닝 서프라이즈, 주주환원 100조·배당 주당 2만 원 총정리</title>
+    <link>https://www.gemidata.co.kr/insights/2026-10-28-sk-hynix-q3-earnings-result-dividend-buyback.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-10-28-sk-hynix-q3-earnings-result-dividend-buyback.html</guid>
+    <pubDate>Wed, 28 Oct 2026 11:30:00 +0900</pubDate>
+    <description>SK하이닉스 3분기 매출 104.6조·영업이익 83.3조로 컨센서스 약 8% 상회. 주주환원 100조 원, 배당 주당 2만 원(기준일 11/30), 자사주 20조 매입(10조 소각), 4분기 D램 출하 20%대 중반 증가 전망까지 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>삼전닉스 3분기 실적발표일·컨센서스·예상실적 총정리: SK하이닉스 10/28, 삼성전자 10/29…4분기 컨센서스와 코스피 시나리오까지</title>
+    <link>https://www.gemidata.co.kr/insights/2026-10-26-samsung-skhynix-q3-earnings-consensus-kospi.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-10-26-samsung-skhynix-q3-earnings-consensus-kospi.html</guid>
+    <pubDate>Mon, 26 Oct 2026 09:30:00 +0900</pubDate>
+    <description>SK하이닉스 10/28, 삼성전자 10/29 실적발표일과 3·4분기 컨센서스, 삼성전자 106~108조·SK하이닉스 75~81조 예상 범위, 한 달 새 14조 낮아진 눈높이, 코스피 5,100~6,000 시나리오를 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>SK하이닉스 3분기 실적 발표(10/28) 전에 꼭 볼 것: 영업이익 77조 컨센서스·솔리다임 상장 철회·외국인 5.7조 매도 데이터</title>
+    <link>https://www.gemidata.co.kr/insights/2026-10-25-sk-hynix-q3-earnings-preview-solidigm.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-10-25-sk-hynix-q3-earnings-preview-solidigm.html</guid>
+    <pubDate>Sun, 25 Oct 2026 18:00:00 +0900</pubDate>
+    <description>10/28 SK하이닉스 3분기 실적, 영업이익 77조 컨센서스와 솔리다임 상장 철회의 의미, 외국인 열흘 중 아흐레 매도·공매도 사흘 연속 증가 데이터, 실적 날 시나리오와 체크리스트를 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>삼성바이오로직스5R이 뭐길래? 신주인수권 팔까 청약할까, 매매 일정·유상증자 참여 방법 총정리</title>
+    <link>https://www.gemidata.co.kr/insights/2026-10-19-samsung-biologics-5r-rights-offering.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-10-19-samsung-biologics-5r-rights-offering.html</guid>
+    <pubDate>Mon, 19 Oct 2026 09:00:00 +0900</pubDate>
+    <description>계좌에 들어온 삼성바이오로직스5R, 팔아야 할까 청약해야 할까요? 5R 매매 기간과 이론가, 11/9~10 청약 방법, 주식이 없어도 참여하는 세 가지 방법을 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>코스피 서킷브레이커 16번의 기록: 발동 다음 날과 한 달 뒤 시장은 어떻게 움직였고, 이번엔 어디로 갈까</title>
+    <link>https://www.gemidata.co.kr/insights/2026-10-15-kospi-circuit-breaker-history-outlook.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-10-15-kospi-circuit-breaker-history-outlook.html</guid>
+    <pubDate>Thu, 15 Oct 2026 23:00:00 +0900</pubDate>
+    <description>2024년까지 6번, 올해만 10번. 과거엔 다음 날 반등·한 달 뒤 회복이 공식이었지만 올해는 서킷브레이커가 묶음으로 왔어요. 역대 기록과 수급 데이터로 이번 하락의 시나리오를 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>코스피 10월 -13.8%, 왜 떨어지고 언제 반등할까? 외국인·신용잔고·공매도 데이터로 본 하락 이유와 5가지 반등 신호</title>
+    <link>https://www.gemidata.co.kr/insights/2026-10-14-kospi-october-selloff-rebound-signals.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-10-14-kospi-october-selloff-rebound-signals.html</guid>
+    <pubDate>Wed, 14 Oct 2026 12:00:00 +0900</pubDate>
+    <description>외국인 매도의 77%가 반도체 투톱에 몰렸고, 공매도는 낮은데 빚은 늘었어요. 개미데이터 수급 데이터로 하락 이유와 반등 신호, 상황별 포지션 점검법을 정리했어요.</description>
+  </item>
+
+  <item>
+    <title>버핏은 왜 알파벳을 83% 더 샀을까? 2분기 13F로 본 버크셔 포트폴리오 변화</title>
+    <link>https://www.gemidata.co.kr/insights/2026-10-07-buffett-alphabet-bank-of-america.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-10-07-buffett-alphabet-bank-of-america.html</guid>
+    <pubDate>Wed, 07 Oct 2026 21:00:00 +0900</pubDate>
+    <description>버크셔가 2분기에 알파벳을 83% 늘려 3대 보유종목으로 올리고, 뱅크오브아메리카는 계속 줄였어요. 13F 데이터로 매수 배경과 13F 읽는 법까지 정리했어요.</description>
+  </item>
 
   <item>
     <title>에코프로비엠18R이 뭐길래? 보유·매도 판단부터 유상증자 일정까지 총정리</title>
