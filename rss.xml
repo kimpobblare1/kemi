@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Wed, 16 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 마감 5,153 +2.26%…SK하이닉스 자사주 끝난 첫날, 기관 8,367억이 빈자리 채워</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-17.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-17.html</guid>
+    <pubDate>Thu, 17 Dec 2026 18:00:00 +0900</pubDate>
+    <description>코스피가 2.26% 올라 5,153.66으로 마감했어요. 자사주 매입 종료 첫날 기관 매수, 외국인의 삼성전자 7,219억 원 매도, 보험주·안랩 급등과 펄어비스 급락을 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 마감 5,039 +0.59%…장중 4,862 딛고 5000선 회복, 외국인은 삼성전자 3,578억 매도</title>
