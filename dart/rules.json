@@ -1,0 +1,423 @@
+{
+  "_설명": [
+    "공시 제목(report_nm)에서 공백을 모두 지운 뒤 include 정규식 중 하나라도 맞고 exclude는 하나도 안 맞으면 그 카테고리로 분류해요.",
+    "위에서부터 차례로 보고 처음 맞는 카테고리 하나만 붙여요. 그래서 '유무상증자'를 '무상증자'보다 위에 둬요.",
+    "apis: 제목이 match에 맞으면 DART 주요사항보고서 API(endpoint)에서 항목별 값도 받아와요. 없으면 원문만 받아요.",
+    "새 공시 유형은 카테고리를 하나 더 추가하면 돼요. id는 영문 소문자와 _ 로 적어 주세요(실행 입력값 categories에서 써요).",
+    "scope: all = 전체 상장사에서 찾아요(증자·CB·위험 공시처럼 중소형주에 많은 것). targets = 대상 종목(시총 상위 + 수급 TOP5)만 봐요."
+  ],
+  "categories": [
+    {
+      "id": "delisting_risk",
+      "name": "거래정지·관리종목·상장폐지",
+      "scope": "all",
+      "include": [
+        "매매거래정지",
+        "관리종목지정",
+        "상장폐지",
+        "상장적격성실질심사"
+      ],
+      "exclude": [
+        "거래정지해제",
+        "매매거래정지해제",
+        "관리종목지정해제",
+        "신주인수권증권",
+        "ETN",
+        "ELW",
+        "수익증권"
+      ]
+    },
+    {
+      "id": "default_rehab",
+      "name": "부도·회생·파산",
+      "scope": "all",
+      "include": [
+        "부도발생",
+        "회생절차",
+        "파산신청",
+        "해산사유발생"
+      ],
+      "apis": [
+        {
+          "match": "부도발생",
+          "endpoint": "dfOcr"
+        },
+        {
+          "match": "회생절차개시신청",
+          "endpoint": "ctrcvsBgrq"
+        },
+        {
+          "match": "해산사유발생",
+          "endpoint": "dsRsOcr"
+        }
+      ]
+    },
+    {
+      "id": "embezzlement",
+      "name": "횡령·배임",
+      "scope": "all",
+      "include": [
+        "횡령.{0,2}배임"
+      ]
+    },
+    {
+      "id": "business_suspension",
+      "name": "영업정지·생산중단",
+      "scope": "all",
+      "include": [
+        "영업정지",
+        "생산중단"
+      ],
+      "apis": [
+        {
+          "match": "영업정지",
+          "endpoint": "bsnSp"
+        }
+      ]
+    },
+    {
+      "id": "unfaithful",
+      "name": "불성실공시법인",
+      "scope": "all",
+      "include": [
+        "불성실공시법인지정"
+      ]
+    },
+    {
+      "id": "bonus_rights_issue",
+      "name": "유무상증자 결정",
+      "scope": "all",
+      "include": [
+        "유무상증자결정"
+      ],
+      "apis": [
+        {
+          "match": "유무상증자결정",
+          "endpoint": "pifricDecsn"
+        }
+      ]
+    },
+    {
+      "id": "rights_issue",
+      "name": "유상증자 결정",
+      "scope": "all",
+      "include": [
+        "유상증자결정",
+        "유상증자최종발행가액확정"
+      ],
+      "apis": [
+        {
+          "match": "유상증자결정",
+          "endpoint": "piicDecsn"
+        }
+      ]
+    },
+    {
+      "id": "bonus_issue",
+      "name": "무상증자 결정",
+      "scope": "all",
+      "include": [
+        "무상증자결정"
+      ],
+      "apis": [
+        {
+          "match": "무상증자결정",
+          "endpoint": "fricDecsn"
+        }
+      ]
+    },
+    {
+      "id": "cb_buyback",
+      "name": "CB·BW 만기 전 되사기",
+      "scope": "all",
+      "include": [
+        "만기전사채취득"
+      ]
+    },
+    {
+      "id": "refixing",
+      "name": "전환가액·행사가액 조정 (리픽싱)",
+      "scope": "all",
+      "include": [
+        "전환가액의?조정",
+        "행사가액의?조정",
+        "교환가액의?조정"
+      ]
+    },
+    {
+      "id": "conversion",
+      "name": "전환청구권·신주인수권 행사",
+      "scope": "all",
+      "include": [
+        "전환청구권행사",
+        "신주인수권행사",
+        "교환청구권행사"
+      ],
+      "exclude": [
+        "조정"
+      ]
+    },
+    {
+      "id": "cocobond",
+      "name": "조건부자본증권 (코코본드)",
+      "scope": "all",
+      "include": [
+        "조건부자본증권"
+      ],
+      "apis": [
+        {
+          "match": "상각형조건부자본증권",
+          "endpoint": "wdCocobdIsDecsn"
+        }
+      ]
+    },
+    {
+      "id": "cb_issue",
+      "name": "전환사채(CB) 발행",
+      "scope": "all",
+      "include": [
+        "전환사채권발행결정"
+      ],
+      "apis": [
+        {
+          "match": "전환사채권발행결정",
+          "endpoint": "cvbdIsDecsn"
+        }
+      ]
+    },
+    {
+      "id": "bw_issue",
+      "name": "신주인수권부사채(BW) 발행",
+      "scope": "all",
+      "include": [
+        "신주인수권부사채권발행결정"
+      ],
+      "apis": [
+        {
+          "match": "신주인수권부사채권발행결정",
+          "endpoint": "bdwtIsDecsn"
+        }
+      ]
+    },
+    {
+      "id": "eb_issue",
+      "name": "교환사채(EB) 발행",
+      "scope": "all",
+      "include": [
+        "교환사채권발행결정"
+      ],
+      "apis": [
+        {
+          "match": "교환사채권발행결정",
+          "endpoint": "exbdIsDecsn"
+        }
+      ]
+    },
+    {
+      "id": "capital_reduction",
+      "name": "감자 결정",
+      "scope": "all",
+      "include": [
+        "감자결정"
+      ],
+      "apis": [
+        {
+          "match": "감자결정",
+          "endpoint": "crDecsn"
+        }
+      ]
+    },
+    {
+      "id": "stock_cancellation",
+      "name": "주식 소각 결정",
+      "scope": "all",
+      "include": [
+        "주식소각결정",
+        "이익소각"
+      ]
+    },
+    {
+      "id": "treasury_stock",
+      "name": "자기주식 취득·처분",
+      "scope": "all",
+      "include": [
+        "자기주식"
+      ],
+      "apis": [
+        {
+          "match": "자기주식취득신탁계약체결결정",
+          "endpoint": "tsstkAqTrctrCnsDecsn"
+        },
+        {
+          "match": "자기주식취득신탁계약해지결정",
+          "endpoint": "tsstkAqTrctrCcDecsn"
+        },
+        {
+          "match": "자기주식취득결정",
+          "endpoint": "tsstkAqDecsn"
+        },
+        {
+          "match": "자기주식처분결정",
+          "endpoint": "tsstkDpDecsn"
+        }
+      ]
+    },
+    {
+      "id": "split_merge",
+      "name": "주식분할·병합",
+      "scope": "all",
+      "include": [
+        "주식분할결정",
+        "주식병합결정"
+      ]
+    },
+    {
+      "id": "owner_change",
+      "name": "최대주주 변경",
+      "scope": "all",
+      "include": [
+        "최대주주변경"
+      ]
+    },
+    {
+      "id": "mna",
+      "name": "합병·분할·인수",
+      "scope": "targets",
+      "include": [
+        "회사합병결정",
+        "회사분할결정",
+        "회사분할합병결정",
+        "주식교환",
+        "주식이전결정",
+        "타법인주식및출자증권",
+        "영업양수결정",
+        "영업양도결정",
+        "유형자산양수결정",
+        "유형자산양도결정",
+        "자산양수도",
+        "기업결합"
+      ],
+      "apis": [
+        {
+          "match": "회사분할합병결정",
+          "endpoint": "cmpDvmgDecsn"
+        },
+        {
+          "match": "회사합병결정",
+          "endpoint": "cmpMgDecsn"
+        },
+        {
+          "match": "회사분할결정",
+          "endpoint": "cmpDvDecsn"
+        },
+        {
+          "match": "주식교환",
+          "endpoint": "stkExtrDecsn"
+        },
+        {
+          "match": "타법인주식및출자증권양수결정",
+          "endpoint": "otcprStkInvscrInhDecsn"
+        },
+        {
+          "match": "타법인주식및출자증권양도결정",
+          "endpoint": "otcprStkInvscrTrfDecsn"
+        },
+        {
+          "match": "영업양수결정",
+          "endpoint": "bsnInhDecsn"
+        },
+        {
+          "match": "영업양도결정",
+          "endpoint": "bsnTrfDecsn"
+        },
+        {
+          "match": "유형자산양수결정",
+          "endpoint": "tgastInhDecsn"
+        },
+        {
+          "match": "유형자산양도결정",
+          "endpoint": "tgastTrfDecsn"
+        }
+      ]
+    },
+    {
+      "id": "contract",
+      "name": "공급계약 체결",
+      "scope": "targets",
+      "include": [
+        "단일판매.?공급계약"
+      ]
+    },
+    {
+      "id": "clinical",
+      "name": "임상·기술이전 (바이오)",
+      "scope": "targets",
+      "include": [
+        "임상",
+        "품목허가",
+        "기술이전",
+        "기술도입"
+      ]
+    },
+    {
+      "id": "dividend",
+      "name": "배당 관련 결정",
+      "scope": "targets",
+      "include": [
+        "배당결정",
+        "배당기준일"
+      ],
+      "exclude": []
+    },
+    {
+      "id": "earnings",
+      "name": "실적 발표",
+      "scope": "targets",
+      "include": [
+        "영업\\(잠정\\)실적",
+        "매출액또는손익구조",
+        "결산실적공시예고"
+      ]
+    },
+    {
+      "id": "lawsuit",
+      "name": "소송",
+      "scope": "targets",
+      "include": [
+        "소송등의제기",
+        "소송등의판결"
+      ],
+      "apis": [
+        {
+          "match": "소송등의제기",
+          "endpoint": "lwstLg"
+        }
+      ]
+    },
+    {
+      "id": "rumor_reply",
+      "name": "풍문·보도 해명",
+      "scope": "targets",
+      "include": [
+        "풍문또는보도에대한해명",
+        "조회공시요구"
+      ]
+    },
+    {
+      "id": "big_holder",
+      "name": "5% 대량보유 보고",
+      "scope": "targets",
+      "include": [
+        "대량보유상황보고서"
+      ]
+    },
+    {
+      "id": "insider_plan",
+      "name": "임원·주요주주 거래계획",
+      "scope": "targets",
+      "include": [
+        "거래계획보고서"
+      ]
+    }
+  ]
+}
