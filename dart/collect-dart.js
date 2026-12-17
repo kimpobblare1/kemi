@@ -41,6 +41,7 @@ const KV_LIMIT = 400;           // 공시 1건당 "항목: 값" 최대 개수
 const CALL_GAP_MS = 150;        // DART 호출 간격
 const PER_CORP_QUERY_MAX = 40;  // 대상 종목이 이 수 이하면 종목별로 조회, 넘으면 전체 조회 후 거름
 const PROCESSED_KEEP_DAYS = 120;
+const CORP_CACHE_DAYS = 30;     // 회사 고유번호 목록은 해외 서버에서 받는 데 몇 분 걸려서 30일에 한 번만
 const DAILY_KEEP_DAYS = 120;    // daily/*.json 보관 일수 (저장소가 계속 커지지 않게)
 const ANT_DATA_URL = 'https://raw.githubusercontent.com/kimpobblare1/gemidata-data/data/antdata.json';
 
@@ -93,7 +94,7 @@ function parseDartErrorText(text) {
 }
 
 /** DART API 호출. URL에는 인증키가 들어가므로 로그·에러 메시지에 URL을 절대 남기지 않음. */
-async function dartFetch(endpoint, params, { binary = false } = {}) {
+async function dartFetch(endpoint, params, { binary = false, timeout = 30000 } = {}) {
   const key = process.env.DART_API_KEY || '';
   const url = `${API}/${endpoint}?${new URLSearchParams({ crtfc_key: key, ...params })}`;
   const MAX_TRY = 4;
@@ -103,7 +104,7 @@ async function dartFetch(endpoint, params, { binary = false } = {}) {
     lastCallAt = Date.now();
     apiCalls++;
     try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(30000) });
+      const res = await fetch(url, { signal: AbortSignal.timeout(timeout) });
       if (!res.ok) throw new Error(`HTTP ${res.status} (${endpoint})`);
       const buf = Buffer.from(await res.arrayBuffer());
       if (binary && buf[0] === 0x50 && buf[1] === 0x4b) return buf; // ZIP 정상 응답
@@ -117,7 +118,9 @@ async function dartFetch(endpoint, params, { binary = false } = {}) {
       }
       throw new DartError(status, json.message || '');
     } catch (err) {
-      if (err instanceof DartError || attempt === MAX_TRY) throw err;
+      if (err instanceof DartError) throw err;
+      if (attempt === MAX_TRY) throw new Error(`${endpoint} 응답 실패: ${err.message}`);
+      console.warn(`  ${endpoint} ${attempt}번째 시도 실패 (${err.name}) → 다시 시도`);
       await sleep(1500 * attempt);
     }
   }
@@ -319,8 +322,8 @@ async function loadCorpIndex() {
   const cacheFile = path.join(OUT_DIR, 'state', 'corpcode.json');
   const today = kstYmd();
   let cache = readJson(cacheFile, null);
-  if (!cache || cache.fetched !== today || !Array.isArray(cache.corps) || !cache.corps.length) {
-    const zip = await dartFetch('corpCode.xml', {}, { binary: true });
+  if (!cache || cache.fetched < kstYmd(CORP_CACHE_DAYS) || !Array.isArray(cache.corps) || !cache.corps.length) {
+    const zip = await dartFetch('corpCode.xml', {}, { binary: true, timeout: 420000 });
     const xmlFile = unzip(zip).find((f) => /\.xml$/i.test(f.name));
     if (!xmlFile) throw new Error('corpCode.xml 압축 안에 XML이 없음');
     const xml = decodeText(xmlFile.data);
@@ -391,6 +394,18 @@ async function loadAutoCodes(capTop) {
     console.warn(`시총 상위 종목을 자동으로 못 가져왔어요 (${e.message}) → targets.json의 stocks만 써요`);
     return [];
   }
+}
+
+/** 종목코드·종목명 목록 → 공시 목록 1건이 대상인지 확인하는 함수 (우선주 코드는 보통주로 봄). 맞으면 입력값, 아니면 null */
+function makeTargetMatcher(tokens) {
+  const map = new Map();
+  for (const raw of tokens) {
+    const t = raw.trim();
+    const code = t.replace(/^A(?=[0-9A-Z]{6}$)/i, '').toUpperCase();
+    const key = /^\d{5}[0-9A-Z]$/.test(code) ? code.slice(0, 5) + '0' : t.replace(/\s+/g, '').toLowerCase();
+    if (!map.has(key)) map.set(key, t);
+  }
+  return (it) => map.get(String(it.stock_code || '').trim()) || map.get(String(it.corp_name || '').replace(/\s+/g, '').toLowerCase()) || null;
 }
 
 /** 대상 종목·카테고리·기간 결정. 우선순위: 실행 입력값 → 오늘 지정 종목(state/today-targets.json) → dart/targets.json */
@@ -587,8 +602,11 @@ async function main() {
   }
   const wide = !spec.picked && rules.some((r) => r.scope === 'all' && (!allowIds || allowIds.has(r.id)));
 
-  const idx = await loadCorpIndex();
-  const { resolved, unresolved } = spec.mode === 'all' ? { resolved: [], unresolved: [] } : resolveStocks(spec.stocks, idx);
+  // 전체 상장사를 훑는 실행은 공시 목록에 든 종목코드로 바로 비교해요 (느린 고유번호 목록이 필요 없음)
+  let resolved = [];
+  let unresolved = [];
+  if (spec.mode !== 'all' && !wide) ({ resolved, unresolved } = resolveStocks(spec.stocks, await loadCorpIndex()));
+  const wideTargets = wide ? makeTargetMatcher(spec.stocks) : null;
 
   if (spec.keepToday) {
     writeJson('state/today-targets.json', {
@@ -601,7 +619,7 @@ async function main() {
 
   const bgn = kstYmd(spec.days - 1);
   const end = kstYmd();
-  console.log(`대상: ${spec.mode === 'all' ? '전체 상장사' : resolved.map((c) => c.corp_name).join(', ') || '(없음)'} | 출처: ${spec.source}`);
+  console.log(`대상: ${spec.mode === 'all' ? '전체 상장사' : wide ? `위험·증자·CB 등은 전체 상장사, 나머지는 ${spec.stocks.length}종목` : resolved.map((c) => c.corp_name).join(', ') || '(없음)'} | 출처: ${spec.source}`);
   console.log(`기간: ${bgn} ~ ${end} | 카테고리: ${spec.categories.join(',') || '전체'}`);
   if (unresolved.length) console.warn(`찾지 못한 종목: ${unresolved.join(', ')}`);
 
@@ -641,16 +659,17 @@ async function main() {
       const cat = matchCategory(it.report_nm, rules, allowIds);
       if (!cat) continue;
       const everyone = spec.mode === 'all' || (wide && cat.scope === 'all');
-      if (!everyone && !targetCodes.has(it.corp_code)) continue;
+      const asked = wideTargets ? wideTargets(it) : targetCodes.get(it.corp_code) || null;
+      if (!everyone && !asked) continue;
       if (!spec.force && processed[it.rcept_no]) { summary.skipped_already_collected++; continue; }
-      matched.push({ it, cat });
+      matched.push({ it, cat, asked });
     }
     summary.matched = matched.length + summary.skipped_already_collected;
     console.log(`공시 ${list.length}건 중 규칙에 맞는 새 공시 ${matched.length}건 수집 시작`);
 
-    for (const { it, cat } of matched) {
+    for (const { it, cat, asked } of matched) {
       try {
-        const rec = await buildRecord(it, cat, targetCodes.get(it.corp_code));
+        const rec = await buildRecord(it, cat, asked);
         const ymd = it.rcept_dt;
         if (!newByDay.has(ymd)) newByDay.set(ymd, []);
         newByDay.get(ymd).push(rec);
@@ -704,7 +723,7 @@ async function main() {
   console.log(`완료: 새로 수집 ${summary.collected}건, 이미 수집 ${summary.skipped_already_collected}건, 오류 ${summary.errors.length}건, API 호출 ${apiCalls}회`);
 }
 
-module.exports = { unzip, decodeText, parseDocument, parseTable, rowsToKv, parseTitle, compileRules, matchCategory, resolveStocks, normTitle, pickAutoCodes };
+module.exports = { unzip, decodeText, parseDocument, parseTable, rowsToKv, parseTitle, compileRules, matchCategory, resolveStocks, normTitle, pickAutoCodes, makeTargetMatcher };
 
 if (require.main === module) {
   main().catch((e) => {

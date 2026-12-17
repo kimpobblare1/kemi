@@ -1,7 +1,7 @@
 'use strict';
 // 실행: node dart/test.js  (인증키 없이 분류·해설 규칙만 점검해요)
 const assert = require('assert');
-const { compileRules, matchCategory, pickAutoCodes, resolveStocks } = require('./collect-dart');
+const { compileRules, matchCategory, pickAutoCodes, resolveStocks, makeTargetMatcher } = require('./collect-dart');
 const { explainItem, won, guide } = require('./explain');
 const raw = require('./rules.json');
 const rules = compileRules(raw);
@@ -29,4 +29,6 @@ assert.strictEqual(explainItem(mk('contract', { document: doc, is_correction: tr
 assert.deepStrictEqual(pickAutoCodes({ marketCapTop: [{ code: '005930' }, { code: '005935' }], foreignBuyTop: [{ code: '005930' }, { code: '009150' }] }, 50), ['005930', '005935', '009150']);
 const corp = { corp_code: '1', corp_name: '삼성전자', stock_code: '005930' };
 assert.strictEqual(resolveStocks(['005935'], { byStock: new Map([['005930', corp]]), byName: new Map() }).resolved.length, 1);
+const mt = makeTargetMatcher(['005935', 'SK 하이닉스']);
+assert.strictEqual(mt({ stock_code: '005930', corp_name: '삼성전자' }), '005935'); assert.strictEqual(mt({ stock_code: '000660', corp_name: 'SK하이닉스' }), 'SK 하이닉스'); assert.strictEqual(mt({ stock_code: '1', corp_name: 'x' }), null);
 console.log('모든 점검 통과:', Object.keys(T).length, '개 제목,', raw.categories.length, '개 유형');
