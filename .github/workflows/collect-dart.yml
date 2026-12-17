@@ -72,7 +72,17 @@ jobs:
           INPUT_CATEGORIES: ${{ github.event.inputs.categories }}
           INPUT_KEEP_TODAY: ${{ github.event.inputs.keep_today }}
           INPUT_FORCE: ${{ github.event.inputs.force }}
-        run: node dart/collect-dart.js
+        run: |
+          # DART 서버가 잠깐 느려서 실패하면 90초 쉬고 한 번 더 해요 (인증키 문제(종료코드 2)는 다시 해도 안 되니 바로 멈춤)
+          code=0
+          node dart/collect-dart.js || code=$?
+          if [ "$code" -eq 1 ]; then
+            echo "::warning::첫 수집이 실패해서 90초 뒤 한 번 더 시도해요"
+            sleep 90
+            node dart/collect-dart.js
+          elif [ "$code" -ne 0 ]; then
+            exit "$code"
+          fi
 
       - name: dart-data 브랜치에 올리기 (기록은 항상 1개만 유지)
         run: |

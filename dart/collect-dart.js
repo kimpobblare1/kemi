@@ -94,10 +94,11 @@ function parseDartErrorText(text) {
 }
 
 /** DART API 호출. URL에는 인증키가 들어가므로 로그·에러 메시지에 URL을 절대 남기지 않음. */
-async function dartFetch(endpoint, params, { binary = false, timeout = 30000 } = {}) {
+async function dartFetch(endpoint, params, { binary = false, timeout = 30000, tries = 4 } = {}) {
   const key = process.env.DART_API_KEY || '';
   const url = `${API}/${endpoint}?${new URLSearchParams({ crtfc_key: key, ...params })}`;
-  const MAX_TRY = 4;
+  const MAX_TRY = tries;
+  const NET_WAIT_MS = [5000, 15000, 30000]; // 응답이 늦을 때 기다렸다 다시 시도하는 간격
   for (let attempt = 1; attempt <= MAX_TRY; attempt++) {
     const wait = lastCallAt + CALL_GAP_MS - Date.now();
     if (wait > 0) await sleep(wait);
@@ -120,8 +121,9 @@ async function dartFetch(endpoint, params, { binary = false, timeout = 30000 } =
     } catch (err) {
       if (err instanceof DartError) throw err;
       if (attempt === MAX_TRY) throw new Error(`${endpoint} 응답 실패: ${err.message}`);
-      console.warn(`  ${endpoint} ${attempt}번째 시도 실패 (${err.name}) → 다시 시도`);
-      await sleep(1500 * attempt);
+      const w = NET_WAIT_MS[Math.min(attempt, NET_WAIT_MS.length) - 1];
+      console.warn(`  ${endpoint} ${attempt}번째 시도 실패 (${err.name}) → ${w / 1000}초 뒤 다시 시도`);
+      await sleep(w);
     }
   }
   throw new Error('unreachable');
@@ -325,7 +327,7 @@ async function loadCorpIndex() {
   const today = kstYmd();
   let cache = readJson(cacheFile, null);
   if (!cache || cache.fetched < kstYmd(CORP_CACHE_DAYS) || !Array.isArray(cache.corps) || !cache.corps.length) {
-    const zip = await dartFetch('corpCode.xml', {}, { binary: true, timeout: 420000 });
+    const zip = await dartFetch('corpCode.xml', {}, { binary: true, timeout: 420000, tries: 2 }) // 7분×2번이라 작업 제한 30분 안에 끝남;
     const xmlFile = unzip(zip).find((f) => /\.xml$/i.test(f.name));
     if (!xmlFile) throw new Error('corpCode.xml 압축 안에 XML이 없음');
     const xml = decodeText(xmlFile.data);
@@ -588,7 +590,7 @@ async function main() {
   const startedAt = kstIsoNow();
   if (!process.env.DART_API_KEY) {
     console.error('DART_API_KEY가 없어요. GitHub 저장소 Settings → Secrets and variables → Actions에 등록해 주세요.');
-    process.exit(1);
+    process.exit(2);
   }
   fs.mkdirSync(OUT_DIR, { recursive: true });
 
@@ -731,6 +733,6 @@ if (require.main === module) {
   main().catch((e) => {
     console.error('수집 실패:', e.message);
     if (e.fatal) console.error('인증키 문제예요. DART_API_KEY가 맞는지, 키 상태가 정상인지 확인해 주세요.');
-    process.exit(1);
+    process.exit(e.fatal ? 2 : 1); // 2 = 다시 해도 안 되는 문제(인증키), 1 = 일시적일 수 있는 문제
   });
 }
