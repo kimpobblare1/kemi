@@ -97,7 +97,7 @@ function notes(it) {
   if (it.is_withdrawal) out.push('계획을 취소하거나 거둬들인다는 공시예요. 아래 설명과 방향이 반대일 수 있어요.');
   if (/해지/.test(t)) out.push('계약을 끝낸다는 공시예요. 왜 끝났는지 원문을 꼭 확인하세요.');
   if (it.is_correction) out.push('먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요.');
-  if (/자회사/.test(t)) out.push('이 회사가 아니라 자회사 이야기예요.');
+  if (/자회사|종속회사/.test(t)) out.push('이 회사가 아니라 자회사 이야기예요.');
   return out;
 }
 const clip = (s) => (s.length > 120 ? `${s.slice(0, 119)}…` : s);
@@ -106,7 +106,7 @@ function explainItem(it) {
   const g = guide[it.category.id];
   if (!g) return null;
   let facts = [];
-  const sub = /자회사/.test(it.title);
+  const sub = /자회사|종속회사/.test(it.title);
   if (it.api && it.api.fields && BY_ENDPOINT[it.api.endpoint]) facts = BY_ENDPOINT[it.api.endpoint](it.api.fields);
   else if (!it.is_correction && !it.is_withdrawal && !sub && !/해지/.test(it.title) && BY_DOC[it.category.id]) facts = BY_DOC[it.category.id](it.document);
   return {
