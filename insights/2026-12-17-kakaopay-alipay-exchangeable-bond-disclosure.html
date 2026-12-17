@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="alternate" type="application/rss+xml" title="개미데이터 경제인사이트 RSS" href="https://www.gemidata.co.kr/insights-rss.xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<title>카카오페이 교환사채 공시 쉽게 풀기: 공매도 비중 41%와 이틀 15% 하락, 무슨 일이었나 | 개미데이터</title>
+<link rel="canonical" href="https://www.gemidata.co.kr/insights/2026-12-17-kakaopay-alipay-exchangeable-bond-disclosure.html">
+<meta name="description" content="2대주주 알리페이가 낸 카카오페이 교환사채(EB) 공시를 쉬운 말로 풀었어요. 교환가액 30,500원의 뜻, 12월 16일 공매도 비중이 41.32%까지 오른 배경, 앞으로 확인할 날짜를 정리했어요.">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="카카오페이 교환사채 공시 쉽게 풀기: 공매도 비중 41%와 이틀 15% 하락, 무슨 일이었나 | 개미데이터">
+<meta property="og:description" content="알리페이의 카카오페이 교환사채 공시와 공매도 비중 41%의 관계를 공시 원문과 데이터로 쉽게 풀었어요.">
+<meta property="og:url" content="https://www.gemidata.co.kr/insights/2026-12-17-kakaopay-alipay-exchangeable-bond-disclosure.html">
+<meta property="og:image" content="https://www.gemidata.co.kr/og-image.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<style>
+  :root{
+    --bg:#FFFFFF; --surface:#F6F7F9; --border:#E8EAED;
+    --text:#16181C; --text-soft:#646A73; --accent:#0A7A70; --accent-soft:#E4F6F3;
+    --up:#D42A36; --down:#2563EB;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:'Pretendard', -apple-system, sans-serif; line-height:1.85; font-size:15.5px;
+  }
+  .wrap{ max-width:700px; margin:0 auto; padding:32px 20px 80px; }
+  .back{ display:inline-flex; align-items:center; gap:6px; color:var(--text-soft); text-decoration:none; font-size:13px; font-weight:600; margin-bottom:24px; }
+  .back:hover{ color:var(--accent); }
+  .meta{ font-size:12.5px; color:var(--text-soft); margin-bottom:10px; display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+  .meta .tag{ background:var(--accent-soft); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; }
+  .meta .cat{ background:var(--accent-soft); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; }
+  h1{ font-size:25px; font-weight:800; margin:0 0 20px; line-height:1.4; }
+  h2{ font-size:19px; font-weight:800; margin:34px 0 12px; }
+  h3{ font-size:16px; font-weight:700; margin:22px 0 10px; color:var(--accent); }
+  p{ margin:0 0 18px; }
+  strong{ font-weight:700; }
+  ul, ol{ margin:0 0 18px; padding-left:22px; }
+  li{ margin-bottom:8px; }
+  .up{ color:var(--up); font-weight:700; }
+  .down{ color:var(--down); font-weight:700; }
+  table{ width:100%; border-collapse:collapse; margin:16px 0 24px; font-size:14px; }
+  th, td{ padding:9px 10px; text-align:left; border-bottom:1px solid var(--border); }
+  th{ font-size:12px; color:var(--text-soft); font-weight:700; }
+  .example{ background:var(--surface); border-left:3px solid var(--accent); border-radius:8px; padding:14px 18px; font-size:14px; color:var(--text); margin:16px 0; }
+  .example b{ color: var(--accent); }
+  .caution{ background:#FDECEC; border-left:3px solid var(--up); border-radius:8px; padding:14px 18px; font-size:14px; margin:16px 0; }
+  .insight-box{ background:var(--accent-soft); border-radius:12px; padding:20px 22px; margin:20px 0; }
+  .insight-box h2, .insight-box h3{ margin-top:0; }
+  .disclaimer{ font-size:12.5px; color:var(--text-soft); background:var(--surface); border-radius:8px; padding:12px 16px; margin:28px 0 0; }
+  a{ color:var(--accent); }
+  .footer-nav{ margin-top:48px; padding-top:20px; border-top:1px solid var(--border); font-size:12.5px; color:var(--text-soft); display:flex; gap:16px; flex-wrap:wrap; }
+  .footer-nav a{ color:var(--text-soft); text-decoration:none; }
+  .footer-nav a:hover{ color:var(--accent); }
+  .post-nav{ display:flex; justify-content:space-between; gap:12px; margin-top:32px; padding-top:20px; border-top:1px solid var(--border); font-size:13.5px; }
+  .post-nav a{ color:var(--accent); text-decoration:none; }
+  .topbar{ position:sticky; top:0; z-index:50; background:var(--surface); border-bottom:1px solid var(--border); }
+  .topbar-inner{ max-width:1000px; margin:0 auto; padding:14px 20px 12px; display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .brand{ display:flex; align-items:center; gap:8px; }
+  .brand-mark{ width:22px; height:22px; flex-shrink:0; display:block; }
+  .brand-name{ font-weight:800; font-size:16px; color:var(--text); letter-spacing:-0.01em; }
+  .brand-tag{ font-size:11.5px; color:var(--text-soft); }
+  .tab-nav{ background:var(--surface); border-bottom:1px solid var(--border); }
+  .tab-nav-inner{ max-width:1000px; margin:0 auto; padding:0 20px; display:flex; gap:22px; overflow-x:auto; scrollbar-width:none; }
+  .tab-nav-inner::-webkit-scrollbar{ display:none; }
+  .tab-link{
+    background:none; border:none; white-space:nowrap; flex-shrink:0;
+    padding:12px 2px; font-size:13.5px; font-weight:600; color:var(--text-soft);
+    border-bottom:2px solid transparent; margin-bottom:-1px; transition:color .12s, border-color .12s;
+    text-decoration:none; display:inline-block; position:relative;
+  }
+  .new-badge{
+    position:absolute; top:2px; right:-22px; background:var(--up); color:#fff;
+    font-size:9px; font-weight:800; padding:1.5px 4px; border-radius:6px; letter-spacing:.02em; line-height:1.4;
+  }
+  .tab-link:hover{ color:var(--text); }
+  .tab-link.active{ color:var(--text); border-bottom-color:var(--text); font-weight:700; }
+  @media (max-width:640px){
+    .topbar-inner{ padding:12px 14px 10px; }
+    .tab-nav-inner{ padding:0 14px; gap:16px; }
+  }
+  table.num th, table.num td{ white-space:nowrap; }
+  .bars{ margin:8px 0 22px; }
+  .bar-row{ display:flex; align-items:center; gap:10px; margin-bottom:6px; font-size:13px; }
+  .bar-label{ width:44px; color:var(--text-soft); font-weight:600; flex-shrink:0; }
+  .bar-track{ flex:1; background:var(--surface); border-radius:4px; height:16px; overflow:hidden; }
+  .bar{ display:block; height:100%; background:var(--down); border-radius:4px; }
+  .bar-val{ width:62px; text-align:right; font-weight:700; color:var(--down); flex-shrink:0; }
+  table:not(.num) td:first-child, table:not(.num) th:first-child{ min-width:84px; }
+  .dbars{ margin:8px 0 6px; }
+  .dbar-row{ display:flex; align-items:center; gap:6px; margin-bottom:5px; font-size:12.5px; }
+  .dbar-label{ width:74px; color:var(--text-soft); font-weight:600; flex-shrink:0; }
+  .dbar-neg, .dbar-pos{ flex:1; height:14px; display:flex; background:var(--surface); }
+  .dbar-neg{ justify-content:flex-end; border-radius:4px 0 0 4px; border-right:1px solid var(--text-soft); }
+  .dbar-pos{ border-radius:0 4px 4px 0; }
+  .dbar-neg .bar, .dbar-pos .bar{ display:block; height:100%; }
+  .bar.up{ background:var(--up); } .bar.down{ background:var(--down); }
+  .dbar-val{ width:56px; text-align:right; font-weight:700; flex-shrink:0; }
+  .dbar-sep{ font-size:12px; font-weight:700; color:var(--accent); margin:10px 0 6px; }
+
+  /* gd-fix-20261206 : 디자인 리뷰 반영 */
+  .new-badge{position:static!important;display:inline-block;margin-left:3px;vertical-align:2px;background:#C8323A!important;color:#fff;font-size:9px;font-weight:800;padding:1px 4px!important;line-height:1.3;border-radius:5px}
+  .tab-nav{position:relative}
+  @media (max-width:1040px){.tab-nav::after{content:"";position:absolute;top:0;right:0;bottom:1px;width:36px;pointer-events:none;background:linear-gradient(to right,transparent,var(--surface) 80%)}}
+  .table-scroll{background:linear-gradient(to right,var(--surface) 30%,transparent) left center/24px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right center/24px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.14),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.14),transparent) right center/10px 100% no-repeat scroll}
+  .gd-summary{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:0 0 24px}
+  .gd-summary-title{font-size:13px;font-weight:800;color:var(--accent);margin:0 0 8px;display:flex;align-items:center}
+  .gd-summary ul{margin:0;padding-left:18px}
+  .gd-summary li{font-size:14.5px;line-height:1.65;margin:2px 0;color:var(--text)}
+  .gd-more-btn{display:block;width:100%;margin:6px 0 24px;padding:13px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--accent);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+  .gd-more-btn:hover{border-color:var(--accent)}
+  .post-card.gd-hidden{display:none}
+  .gi{display:inline-block;width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:5px;background:currentColor;flex-shrink:0;-webkit-mask:var(--gi) center/contain no-repeat;mask:var(--gi) center/contain no-repeat}
+.gi-bulb{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 22h4'/%3E%3Cpath d='M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z'/%3E%3C/svg%3E")}
+.gi-clock{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E")}
+.gi-alert{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 17h.01'/%3E%3C/svg%3E")}
+.gi-chart{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M8 16v-5M13 16V8M18 16v-3'/%3E%3C/svg%3E")}
+.gi-pen{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z'/%3E%3C/svg%3E")}
+.gi-eye{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E")}
+.gi-pin{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 17v5'/%3E%3Cpath d='M9 3h6l-1 6 3 3v2H7v-2l3-3z'/%3E%3C/svg%3E")}
+.gi-news{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Cpath d='M7 8h10M7 12h10M7 16h6'/%3E%3C/svg%3E")}
+.gi-book{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z'/%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'/%3E%3C/svg%3E")}
+.gi-mega{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z'/%3E%3Cpath d='M16 9a4 4 0 0 1 0 6'/%3E%3C/svg%3E")}
+.gi-cal{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E")}
+.gi-up{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l6-6 4 4 8-8'/%3E%3Cpath d='M15 7h6v6'/%3E%3C/svg%3E")}
+.gi-down{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7l6 6 4-4 8 8'/%3E%3Cpath d='M15 17h6v-6'/%3E%3C/svg%3E")}
+.gi-chat{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/%3E%3C/svg%3E")}
+.gi-share{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12v8h16v-8'/%3E%3Cpath d='M12 3v13M7 8l5-5 5 5'/%3E%3C/svg%3E")}
+.gi-hand{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-2a2 2 0 0 0-4 0'/%3E%3C/svg%3E")}
+.gi-sun{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
+.gi-moon{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'/%3E%3C/svg%3E")}
+.gi-check{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
+
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "카카오페이 교환사채 공시 쉽게 풀기: 공매도 비중 41%와 이틀 15% 하락, 무슨 일이었나",
+  "description": "2대주주 알리페이가 낸 카카오페이 교환사채(EB) 공시를 쉬운 말로 풀었어요. 교환가액 30,500원의 뜻, 12월 16일 공매도 비중이 41.32%까지 오른 배경, 앞으로 확인할 날짜를 정리했어요.",
+  "datePublished": "2026-12-17T18:00:00+09:00",
+  "dateModified": "2026-12-17T18:00:00+09:00",
+  "author": { "@type": "Organization", "name": "개미데이터" },
+  "publisher": {
+    "@type": "Organization", "name": "개미데이터",
+    "logo": { "@type": "ImageObject", "url": "https://www.gemidata.co.kr/og-image.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.gemidata.co.kr/insights/2026-12-17-kakaopay-alipay-exchangeable-bond-disclosure.html" },
+  "image": "https://www.gemidata.co.kr/og-image.png"
+}
+</script>
+<meta property="article:published_time" content="2026-12-17T18:00:00+09:00">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="/" style="text-decoration:none;"><div class="brand"><span class="brand-mark"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" width="22" height="22">
+  <g stroke="#0F9B8E" stroke-width="4.2" stroke-linecap="round" fill="none">
+    <path d="M24 27 Q13 25 8 18"/>
+    <path d="M22 32 Q9 32 5 32"/>
+    <path d="M24 37 Q13 41 9 48"/>
+    <path d="M40 27 Q51 25 56 18"/>
+    <path d="M42 32 Q55 32 59 32"/>
+    <path d="M40 37 Q51 41 55 48"/>
+  </g>
+  <g stroke="#0F9B8E" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M27 11 Q22 4 19 2"/>
+    <path d="M37 11 Q42 4 45 2"/>
+  </g>
+  <circle cx="19" cy="2" r="2.6" fill="#0F9B8E"/>
+  <circle cx="45" cy="2" r="2.6" fill="#0F9B8E"/>
+  <ellipse cx="32" cy="48.5" rx="13.2" ry="12.6" fill="#0F9B8E"/>
+  <circle cx="32" cy="31" r="8.4" fill="#0F9B8E"/>
+  <circle cx="32" cy="15" r="8.8" fill="#0F9B8E"/>
+</svg></span><span class="brand-name">개미데이터</span></div></a>
+    <span class="brand-tag">데일리 코스피 공매도 순위·신용잔고 보는 사이트</span>
+  </div>
+  <nav class="tab-nav">
+    <div class="tab-nav-inner">
+      <a class="tab-link" href="/">홈</a>
+      <a class="tab-link" href="/#shortflow">공매도</a>
+      <a class="tab-link" href="/#creditflow">신용잔고</a>
+      <a class="tab-link" href="/#cap">시가총액</a>
+      <a class="tab-link" href="/#volume">거래량</a>
+      <a class="tab-link" href="/#fluctuation">등락률</a>
+      <a class="tab-link" href="/#instflow">기관매매</a>
+      <a class="tab-link" href="/#foreignflow">외국인매매</a>
+      <a class="tab-link" href="/market-brief.html">시황분석<span class="new-badge">NEW</span></a>
+      <a class="tab-link" href="/flow-archive.html">TOP5 조회</a>
+      <a class="tab-link" href="/guru-portfolio.html">13F 보고서<span class="new-badge">NEW</span></a>
+      <a class="tab-link active" href="/insights.html">경제인사이트<span class="new-badge">NEW</span></a>
+    </div>
+  </nav>
+</header>
+<div class="wrap">
+  <a class="back" href="/insights.html">← 인사이트 목록으로</a>
+  <div class="meta"><span class="cat">공시 해설</span>2026.12.17</div>
+
+  <h1>카카오페이 교환사채 공시 쉽게 풀기: 공매도 비중 41%와 이틀 15% 하락, 무슨 일이었나</h1>
+
+  <div class="insight-box" style="margin-top:0;">
+    <h3 style="margin-bottom:12px;"><span class="gi gi-pin" aria-hidden="true"></span>3줄 요약</h3>
+    <ol style="margin:0; padding-left:20px;">
+      <li style="margin-bottom:10px;">카카오페이 2대주주 알리페이가 갖고 있던 주식 <strong>약 347만 주(2.56%)</strong>를 넘기기로 하고 <strong>1,058억 원</strong>을 조달해요. 방식은 교환사채(EB)예요.</li>
+      <li style="margin-bottom:10px;">기준이 된 가격은 1주당 <strong>30,500원</strong>으로, 공시한 날 종가 39,050원보다 약 22% 낮아요.</li>
+      <li style="margin-bottom:0;">새 주식을 찍는 게 아니라서 <strong>전체 주식 수는 그대로</strong>예요. 다만 이 과정에서 빌린 주식을 시장에 파는 거래가 함께 일어나요.</li>
+    </ol>
+  </div>
+
+  <p>12월 16일 개미데이터 공매도 순위 1위는 카카오페이였어요. 공매도 비중이 <strong>41.32%</strong>였으니, 그날 거래대금 10원 중 4원이 공매도였던 셈이에요. 공매도 금액도 1,208억 원으로 SK하이닉스(1,741억 원) 다음이었어요. 회사 크기를 생각하면 아주 이례적인 숫자예요. 그 배경은 전날 올라온 공시 한 건에서 찾을 수 있어요. 공시 원문이 길고 어려워서, 꼭 필요한 부분만 쉬운 말로 풀어볼게요.</p>
+
+  <h2>1. 누가 무엇을 하겠다는 공시인가요?</h2>
+  <p>공시를 낸 곳은 카카오페이가 아니라 주주인 <strong>알리페이 싱가포르 홀딩</strong>이에요. 카카오페이 주식을 27.03% 갖고 있는 2대주주예요. 상장사 주식을 10% 이상 가진 큰 주주는 일정 규모가 넘는 거래를 하려면 30일 전에 미리 알려야 해요. 그래서 12월 15일에 '임원ㆍ주요주주 특정증권등 거래계획보고서'라는 긴 이름의 공시를 냈고, 16일과 17일에 숫자를 다듬은 정정 공시를 냈어요.</p>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>항목</th><th>내용 (16일 정정 공시 기준)</th></tr></thead>
+    <tbody>
+      <tr><td>무엇을 발행하나</td><td>카카오페이 주식으로 바꿔주는 교환사채</td></tr>
+      <tr><td>대상 주식</td><td>3,469,889주 (전체의 2.56%)</td></tr>
+      <tr><td>주식으로 바꾸는 가격</td><td>1주당 30,500원</td></tr>
+      <tr><td>금액</td><td>약 1,058억 원 (7,880만 달러)</td></tr>
+      <tr><td>목적</td><td>알리페이의 운영자금 마련</td></tr>
+      <tr><td>이자</td><td>없음</td></tr>
+      <tr><td>만기에 받는 것</td><td>현금이 아니라 카카오페이 주식</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>1,058억 원은 <strong>알리페이가 받는 돈</strong>이에요. 카카오페이 회사 통장에는 들어오지 않아요. 유상증자처럼 회사가 투자할 돈을 모으는 일과는 다르다는 점을 먼저 기억해 두면 좋아요.</p>
+
+  <h2>2. 교환사채(EB)가 뭔가요?</h2>
+  <p>교환사채는 <strong>"돈을 빌려주면, 내가 갖고 있는 주식으로 갚을게요"</strong>라는 약속이에요. 새 주식을 만들어 주는 전환사채(CB)와 달리, 이미 있는 주식의 주인만 바뀌어요.</p>
+  <div class="example">
+    <b><span class="gi gi-bulb" aria-hidden="true"></span>비유로 이해하기</b><br>
+    피자 8조각 중 2조각을 가진 친구가 있어요. 이 친구가 "지금 돈을 주면 나중에 내 조각을 줄게"라고 약속한 게 교환사채예요. 피자는 여전히 8조각이라 내 조각 크기는 그대로예요. 전환사채는 피자를 9조각, 10조각으로 더 잘게 나누는 쪽이에요.
+  </div>
+  <p>이번 교환사채에는 특이한 점이 있어요. 보통 교환사채는 주식으로 바꿀지, 돈으로 돌려받을지 투자자가 고를 수 있어요. 그런데 이번 건은 <strong>만기가 되면 무조건 주식으로 바뀌어요.</strong> 이자도 없고, 발행(1월 14일)부터 만기(3월 29일)까지 74일뿐이에요. 이름은 빚이지만, 실제 모습은 주식을 미리 정한 가격에 넘기는 거래와 닮았어요. 인베스트조선도 실제로는 시간외 대량매매에 가깝다고 평가했어요.</p>
+
+  <h2>3. 공매도는 왜 41%까지 늘었을까요?</h2>
+  <p>열쇠는 공시 아래쪽 작은 글씨에 있어요. 교환사채를 파는 일과 함께 <strong>주식을 빌려주는 계약</strong>이 들어 있거든요. 순서대로 보면 이래요.</p>
+  <ol>
+    <li>알리페이가 카카오페이 주식 최대 <strong>3,558,861주</strong>를 삼성증권에 빌려줘요.</li>
+    <li>삼성증권은 그 주식을 골드만삭스에 다시 빌려줘요.</li>
+    <li>골드만삭스 쪽이 빌린 주식을 <strong>시장에 팔아요.</strong> 공시에도 빌린 카카오페이 주식을 주식 시장에 파는 것이 포함된다고 적혀 있어요.</li>
+    <li>이때 판 가격이 교환사채의 기준가격이 돼요.</li>
+  </ol>
+  <p>주식을 빌려서 파는 것, 그게 바로 공매도예요. 교환사채를 산 투자자는 나중에 주식을 받는데, 그 사이 주가가 내려가면 손해를 봐요. 그래서 미리 같은 주식을 빌려 팔아 두면 주가가 내려도 손해가 줄어들어요. 이런 방법을 <strong>헤지(위험 줄이기)</strong>라고 불러요. 카카오페이가 나빠질 거라고 예상해서 하는 공매도와는 이유가 달라요.</p>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>비교</th><th>금액</th></tr></thead>
+    <tbody>
+      <tr><td>빌려준 주식 3,558,861주 × 30,500원</td><td>약 1,085억 원</td></tr>
+      <tr><td>12월 16일 카카오페이 공매도 금액 (개미데이터)</td><td>1,208억 원</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>두 금액이 비슷해서, 16일 공매도의 상당 부분이 이 거래에서 나왔을 가능성이 커 보여요. 다만 <strong>공매도 자료에는 누가 팔았는지가 나오지 않아요.</strong> 공시에도 정확히 언제 팔았는지는 없어요. 그래서 이 연결은 개미데이터의 추정이에요.</p>
+
+  <h2>4. 주가는 어떻게 움직였나요?</h2>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>날짜</th><th>있었던 일</th><th>주가</th></tr></thead>
+    <tbody>
+      <tr><td>12/15(화)</td><td>알리페이 첫 공시</td><td>39,050원</td></tr>
+      <tr><td>12/16(수)</td><td>공매도 비중 41.32%</td><td class="down">3만 5천 원대 (약 8% 하락)</td></tr>
+      <tr><td>12/17(목)</td><td>공매도 과열종목 지정</td><td class="down">33,100원 (-7.67%)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>이틀 동안 약 <strong>15%</strong> 내렸어요. 눈에 띄는 건 17일이에요. 과열종목으로 지정되면 그날은 공매도가 제한돼요. 그런데도 주가는 7% 넘게 더 내렸어요. <strong>공매도만으로 하락을 설명하기는 어렵다</strong>는 뜻이에요. 큰 주주가 지금 주가보다 훨씬 낮은 30,500원에 주식을 넘긴다는 사실 자체가 투자자의 눈높이를 낮췄을 수 있어요. 16일에는 네이버와 카카오도 5% 안팎 내려서, 인터넷 업종 분위기도 함께 나빴고요.</p>
+
+  <h2>5. 이번이 처음이 아니에요</h2>
+  <p>알리페이는 2025년 7월과 9월에도 비슷한 방식으로 교환사채를 발행했어요. 그때 숫자를 이번과 나란히 놓으면 규모를 가늠하기 쉬워요.</p>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>시기</th><th>규모</th><th>공시 다음 날 주가</th></tr></thead>
+    <tbody>
+      <tr><td>2025년 7월</td><td>약 2,800억 원</td><td class="down">-14.26%</td></tr>
+      <tr><td>2025년 9월</td><td>약 6,300억 원</td><td class="down">약 -10%</td></tr>
+      <tr><td>2026년 12월 (이번)</td><td>약 1,058억 원</td><td class="down">약 -8%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>이번 규모가 가장 작지만, 세 번 모두 다음 날 주가가 크게 내렸어요. 사례가 세 번뿐이라 "항상 이렇다"고 말할 수는 없어요. 그래도 알리페이에는 교환이 끝난 뒤에도 <strong>약 3,311만 주(24.46%)</strong>가 남아요. 시장에서는 이렇게 언젠가 나올 수 있는 큰 물량을 '오버행'이라고 부르고, 부담으로 여겨요.</p>
+
+  <h2>6. 그래서 내 주식에는 어떤 영향이 있나요?</h2>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>구분</th><th>이번 공시의 영향</th></tr></thead>
+    <tbody>
+      <tr><td>내 지분이 줄어드나</td><td>아니요. 새 주식이 생기지 않아요</td></tr>
+      <tr><td>회사 실적이 바뀌나</td><td>이 거래만으로는 바뀌지 않아요. 주주끼리의 거래예요</td></tr>
+      <tr><td>주가에 부담이 되나</td><td>단기에는 부담이에요. 시장에 풀리는 주식이 늘어나요</td></tr>
+      <tr><td>공매도가 많으니 곧 되사나</td><td>단정하기 어려워요. 교환으로 받은 주식으로 갚으면 시장에서 사지 않아도 돼요</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>마지막 줄은 놓치기 쉬워요. "공매도가 많으면 언젠가 되사야 하니 주가가 오른다"는 말이 있지만, 이번처럼 <strong>갚을 주식을 받을 예정인 공매도</strong>에는 그대로 들어맞지 않을 수 있어요. 공매도 숫자를 볼 때 비중만 보지 말고 이유를 함께 찾아야 하는 까닭이에요.</p>
+
+  <h2>7. 앞으로 확인할 날짜</h2>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>날짜</th><th>일정</th><th>볼 것</th></tr></thead>
+    <tbody>
+      <tr><td>2027년 1월 14일</td><td>교환사채 발행, 교환 신청 시작</td><td>계획대로 발행됐는지</td></tr>
+      <tr><td>2027년 3월 15일</td><td>교환 신청 마감</td><td>알리페이 지분 변동 공시</td></tr>
+      <tr><td>2027년 3월 29일</td><td>만기, 남은 물량은 주식으로 교환</td><td>알리페이 지분이 24%대로 내려갔는지</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>그 사이에는 카카오페이 공매도 비중이 평소 수준으로 돌아오는지도 살펴보세요. 개미데이터 홈의 <a href="/#shortflow">공매도 탭</a>에서 매일 볼 수 있어요.</p>
+
+  <div class="insight-box">
+    <h3><span class="gi gi-bulb" aria-hidden="true"></span>핵심 정리</h3>
+    <p>이번 공시는 카카오페이가 돈을 모으는 일이 아니라, <strong>2대주주가 주식 일부를 현금으로 바꾸는 일</strong>이에요. 전체 주식 수는 늘지 않지만 낮은 기준가격과 큰 물량이 단기 부담이 됐어요. 공매도 41%는 회사가 나빠질 거라는 예측보다, 교환사채에 딸린 위험 줄이기 거래의 영향이 커 보여요.</p>
+  </div>
+
+  <h2>함께 보면 좋은 글</h2>
+  <p>공매도 순위를 볼 때 금액과 비중이 왜 다른지는 <a href="/insights/2026-12-08-short-selling-amount-vs-ratio-guide.html">공매도 금액과 비중 읽는 법</a>에서 설명했어요. 공매도가 몰렸던 날의 시장 전체 흐름은 <a href="/briefs/2026-12-16.html">12/16 코스피 마감 시황</a>에서 볼 수 있어요.</p>
+
+  <div class="disclaimer">
+    <span class="gi gi-chart" aria-hidden="true"></span>출처: 전자공시시스템(DART) 알리페이 싱가포르 홀딩의 거래계획보고서 <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000365" target="_blank" rel="noopener noreferrer">12월 15일 최초</a>·<a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000002" target="_blank" rel="noopener noreferrer">16일 정정</a>·<a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000397" target="_blank" rel="noopener noreferrer">17일 정정</a>, <a href="https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780034.html" target="_blank" rel="noopener noreferrer">인베스트조선(2026.12.17)</a>, <a href="https://www.industrynews.co.kr/news/articleView.html?idxno=71128" target="_blank" rel="noopener noreferrer">인더스트리뉴스(2025년 9월)</a>, 개미데이터 공매도 집계.
+  </div>
+
+  <div class="caution">
+    <span class="gi gi-alert" aria-hidden="true"></span>이 글은 2026년 12월 17일 장 마감 뒤까지 확인된 자료로 작성했어요. 교환가액과 주식 수는 공시에 적힌 조건에 따라 바뀔 수 있어요. 공매도 비중은 넥스트레이드를 포함한 개미데이터 집계이고, 한국거래소 거래만 보면 62.54%예요. 특정 종목을 사거나 팔라는 뜻이 아니며, 투자 판단과 책임은 본인에게 있어요.
+  </div>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+   {"@type":"Question","name":"알리페이의 교환사채로 카카오페이 주식 수가 늘어나나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 알리페이가 이미 갖고 있는 주식을 넘기는 방식이라 전체 주식 수는 그대로예요."}},
+   {"@type":"Question","name":"12월 16일 카카오페이 공매도 비중은 왜 높았나요?","acceptedAnswer":{"@type":"Answer","text":"교환사채 발행과 함께 빌린 주식을 시장에 파는 헤지 거래가 공시에 적혀 있어, 그 영향이 컸을 것으로 추정돼요. 공매도 자료에는 누가 팔았는지가 나오지 않아 확정할 수는 없어요."}},
+   {"@type":"Question","name":"카카오페이 교환사채 만기는 언제인가요?","acceptedAnswer":{"@type":"Answer","text":"2027년 3월 29일이에요. 만기에는 남은 물량이 카카오페이 주식으로 교환돼요."}}]}
+  </script>
+
+  <div class="footer-nav">
+    <a href="/">홈</a>
+    <a href="/insights.html">인사이트 목록</a>
+    <a href="/market-brief.html">시황분석 목록</a>
+    <a href="/about.html">소개</a>
+    <a href="/data-policy.html">데이터 출처</a>
+    <a href="/privacy.html">개인정보처리방침</a>
+    <a href="/contact.html">문의하기</a>
+  </div>
+</div>
+</body></html>
