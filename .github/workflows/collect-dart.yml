@@ -1,86 +1,19 @@
-# DART 공시 수집기
-# - 평일 08시·12시·16시·20시(한국시간) 5분에 DART 공시를 받아 dart-data 브랜치에 JSON으로 올려요.
-# - Actions 탭 → collect-dart → Run workflow 로 그날 원하는 종목을 지정해 바로 받을 수도 있어요.
-# ⚠️ GitHub 예약 실행 시간은 UTC 기준이라 한국시간 -9시간으로 적었어요.
-#    (한국 월~금 08시 = UTC 일~목 23시라서 첫 줄만 요일이 0-4예요)
-# ⚠️ GitHub가 바쁠 때는 예약 실행이 몇 분~수십 분 늦어질 수 있어요(정상).
 name: collect-dart
-
 on:
-  schedule:
-    - cron: '5 23 * * 0-4'       # 한국시간 평일 08:05
-    - cron: '5 3,7,11 * * 1-5'   # 한국시간 평일 12:05, 16:05, 20:05
   workflow_dispatch:
-    inputs:
-      stocks:
-        description: '종목코드나 종목명 (쉼표로 구분, 예: 005930,SK하이닉스). 비우면 기본 목록, all = 전체 상장사'
-        required: false
-        default: ''
-      days:
-        description: '며칠 전 공시까지 볼지 (1 = 오늘만, 최대 90). 비우면 targets.json 값'
-        required: false
-        default: ''
-      categories:
-        description: '카테고리 id (쉼표 구분, 예: treasury_stock,dividend). 비우면 전체'
-        required: false
-        default: ''
-      keep_today:
-        description: '이 종목을 오늘 남은 예약 실행에도 쓸까요? (true/false)'
-        required: false
-        default: 'true'
-      force:
-        description: '이미 받은 공시도 다시 받을까요? (true/false)'
-        required: false
-        default: 'false'
-
-permissions:
-  contents: write               # dart-data 브랜치에 JSON을 올리기 위해 필요
-
-concurrency:
-  group: collect-dart
-  cancel-in-progress: false     # 이전 실행이 끝날 때까지 기다림
-
+permissions: {}
 jobs:
-  collect:
+  diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
-      - name: 코드 가져오기
-        uses: actions/checkout@v4
-
-      - name: Node.js 준비
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-
-      - name: 이전 수집 결과(dart-data 브랜치) 가져오기
+      - env:
+          K: ${{ secrets.DART_API_KEY }}
         run: |
-          mkdir -p out
-          if git fetch origin dart-data --depth=1 2>/dev/null; then
-            git --work-tree=out checkout origin/dart-data -- .
-            git reset -q
-          else
-            echo "dart-data 브랜치가 아직 없어요 (첫 실행)"
-          fi
-
-      - name: DART 공시 수집
-        env:
-          DART_API_KEY: ${{ secrets.DART_API_KEY }}
-          OUT_DIR: out
-          INPUT_STOCKS: ${{ github.event.inputs.stocks }}
-          INPUT_DAYS: ${{ github.event.inputs.days }}
-          INPUT_CATEGORIES: ${{ github.event.inputs.categories }}
-          INPUT_KEEP_TODAY: ${{ github.event.inputs.keep_today }}
-          INPUT_FORCE: ${{ github.event.inputs.force }}
-        run: node dart/collect-dart.js
-
-      - name: dart-data 브랜치에 올리기 (기록은 항상 1개만 유지)
-        run: |
-          cd out
-          git init -q
-          git checkout -q -b dart-data
-          git config user.name "gemidata-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -q -m "dart $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dart-data
+          W='code=%{http_code} dns=%{time_namelookup} tcp=%{time_connect} tls=%{time_appconnect} first=%{time_starttransfer} total=%{time_total} size=%{size_download}\n'
+          for i in 1 2 3; do curl -sS -4 -m 40 -o /tmp/a -w "nokey $W" "https://opendart.fss.or.kr/api/list.json" || true; head -c 150 /tmp/a 2>/dev/null; echo; done
+          curl -sS -m 60 -o /dev/null -w "dart-site $W" https://dart.fss.or.kr/ || true
+          curl -sS -m 60 -o /dev/null -w "naver $W" https://www.naver.com/ || true
+          curl -sS -m 60 -o /tmp/l -w "list $W" "https://opendart.fss.or.kr/api/list.json?crtfc_key=$K&page_count=1" || true
+          grep -o '"status":"[0-9]*"' /tmp/l || true
+          curl -sS -m 200 -o /tmp/c -w "corp $W" "https://opendart.fss.or.kr/api/corpCode.xml?crtfc_key=$K" || true
