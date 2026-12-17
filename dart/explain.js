@@ -42,8 +42,8 @@ function bond(f, amount, priceKey, ratioKey, priceLabel, ratioText) {
   ];
 }
 const BY_ENDPOINT = {
-  cvbdIsDecsn: (f) => bond(f, 'bd_fta', 'cv_prc', 'cvisstk_tisstk_vs', '주식으로 바꾸는 가격은 1주에', (r) => `모두 바뀌면 주식 총수의 ${r}만큼 새 주식이 생겨요`),
-  bdwtIsDecsn: (f) => bond(f, 'bd_fta', 'ex_prc', 'nstk_isstk_tisstk_vs', '새 주식을 살 수 있는 가격은 1주에', (r) => `쿠폰을 모두 쓰면 주식 총수의 ${r}만큼 새 주식이 생겨요`),
+  cvbdIsDecsn: (f) => bond(f, 'bd_fta', 'cv_prc', 'cvisstk_tisstk_vs', '주식으로 바꾸는 가격은 1주에', (r) => `모두 바뀌면 새 주식이 전체의 ${r}를 차지해요`),
+  bdwtIsDecsn: (f) => bond(f, 'bd_fta', 'ex_prc', 'nstk_isstk_tisstk_vs', '새 주식을 살 수 있는 가격은 1주에', (r) => `쿠폰을 모두 쓰면 새 주식이 전체의 ${r}를 차지해요`),
   exbdIsDecsn: (f) => bond(f, 'bd_fta', 'ex_prc', 'extg_tisstk_vs', '주식으로 바꾸는 가격은 1주에', (r) => `바꿔줄 주식은 주식 총수의 ${r}예요`),
   piicDecsn: (f) => {
     const neu = num(f.nstk_ostk_cnt); const before = num(f.bfic_tisstk_ostk); const p = purposes(f);

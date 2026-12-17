@@ -161,6 +161,8 @@ function unzip(buf) {
 
 /** XML/HTML 바이트를 문자열로. 선언된 인코딩(EUC-KR 등)을 따르고, 깨지면 EUC-KR로 재시도. */
 function decodeText(buf) {
+  // 한국거래소 공시는 EUC-KR이라고 적혀 있어도 실제로는 UTF-8인 경우가 많아, 오류 없이 읽히면 UTF-8로 봄
+  try { return new TextDecoder('utf-8', { fatal: true }).decode(buf); } catch { /* EUC-KR 등 */ }
   const head = buf.subarray(0, 400).toString('latin1');
   const m = head.match(/encoding=["']([^"']+)["']/i) || head.match(/charset=["']?([\w-]+)/i);
   const enc = (m ? m[1] : 'utf-8').toLowerCase();

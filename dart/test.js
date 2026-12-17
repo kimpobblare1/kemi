@@ -1,7 +1,7 @@
 'use strict';
 // 실행: node dart/test.js  (인증키 없이 분류·해설 규칙만 점검해요)
 const assert = require('assert');
-const { compileRules, matchCategory, pickAutoCodes, resolveStocks, makeTargetMatcher } = require('./collect-dart');
+const { compileRules, matchCategory, pickAutoCodes, resolveStocks, makeTargetMatcher, decodeText } = require('./collect-dart');
 const { explainItem, won, guide } = require('./explain');
 const raw = require('./rules.json');
 const rules = compileRules(raw);
@@ -21,7 +21,7 @@ for (const c of raw.categories) { assert(guide[c.id], `해설 없음: ${c.id}`);
 assert.strictEqual(won(7e9), '70억 원'); assert.strictEqual(won(1.25e9), '12.5억 원'); assert.strictEqual(won(1.23e12), '1조 2,300억 원');
 const mk = (cat, o) => ({ rcept_no: '1', rcept_dt: '2026-12-17', corp: { name: 'x', stock_code: '000000', market: 'KOSDAQ' }, category: { id: cat, name: cat }, title: cat, source_url: '', ...o });
 const cb = explainItem(mk('cb_issue', { api: { endpoint: 'cvbdIsDecsn', fields: { bd_fta: '7,000,000,000', cv_prc: '10,000', cvisstk_tisstk_vs: '5.25', fdpp_op: '7,000,000,000' } } }));
-assert.deepStrictEqual(cb.facts, ['70억 원을 빌려요', '주식으로 바꾸는 가격은 1주에 10,000원', '모두 바뀌면 주식 총수의 5.25%만큼 새 주식이 생겨요', '돈 쓸 곳: 회사 운영 70억 원']);
+assert.deepStrictEqual(cb.facts, ['70억 원을 빌려요', '주식으로 바꾸는 가격은 1주에 10,000원', '모두 바뀌면 새 주식이 전체의 5.25%를 차지해요', '돈 쓸 곳: 회사 운영 70억 원']);
 assert.deepStrictEqual(explainItem(mk('cb_issue', { api: { endpoint: 'cvbdIsDecsn', fields: { bd_fta: '-' } } })).facts, []); // 값 없으면 문장도 없음
 const doc = { kv: [{ key: '2. 계약내역 > 계약금액(원)', value: '50,000,000,000' }, { key: '2. 계약내역 > 매출액대비(%)', value: '12.3' }] };
 assert.strictEqual(explainItem(mk('contract', { document: doc })).facts.length, 2);
@@ -31,4 +31,6 @@ const corp = { corp_code: '1', corp_name: '삼성전자', stock_code: '005930' }
 assert.strictEqual(resolveStocks(['005935'], { byStock: new Map([['005930', corp]]), byName: new Map() }).resolved.length, 1);
 const mt = makeTargetMatcher(['005935', 'SK 하이닉스']);
 assert.strictEqual(mt({ stock_code: '005930', corp_name: '삼성전자' }), '005935'); assert.strictEqual(mt({ stock_code: '000660', corp_name: 'SK하이닉스' }), 'SK 하이닉스'); assert.strictEqual(mt({ stock_code: '1', corp_name: 'x' }), null);
+assert.strictEqual(decodeText(Buffer.from('<meta charset=euc-kr>유상증자')), '<meta charset=euc-kr>유상증자');
+assert.strictEqual(decodeText(Buffer.concat([Buffer.from('<?xml encoding="euc-kr"?>'), Buffer.from([0xb0, 0xa1])])), '<?xml encoding="euc-kr"?>가');
 console.log('모든 점검 통과:', Object.keys(T).length, '개 제목,', raw.categories.length, '개 유형');
