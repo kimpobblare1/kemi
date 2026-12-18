@@ -1,0 +1,80 @@
+[
+  {
+    "started_at": "2026-12-19T01:42:39.903+09:00",
+    "trigger": "schedule",
+    "source": "dart/targets.json + 자동 57종목",
+    "targets": 0,
+    "period": {
+      "from": "2026-12-18",
+      "to": "2026-12-19"
+    },
+    "collected": 25,
+    "with_errors": 1,
+    "api_calls": 49
+  },
+  {
+    "started_at": "2026-12-18T18:24:56.530+09:00",
+    "trigger": "schedule",
+    "source": "dart/targets.json + 자동 57종목",
+    "targets": 0,
+    "period": {
+      "from": "2026-12-17",
+      "to": "2026-12-18"
+    },
+    "collected": 67,
+    "with_errors": 6,
+    "api_calls": 109
+  },
+  {
+    "started_at": "2026-12-18T10:58:29.116+09:00",
+    "trigger": "schedule",
+    "source": "dart/targets.json + 자동 55종목",
+    "targets": 0,
+    "period": {
+      "from": "2026-12-17",
+      "to": "2026-12-18"
+    },
+    "collected": 3,
+    "with_errors": 0,
+    "api_calls": 15
+  },
+  {
+    "started_at": "2026-12-18T02:10:51.946+09:00",
+    "trigger": "schedule",
+    "source": "dart/targets.json + 자동 57종목",
+    "targets": 0,
+    "period": {
+      "from": "2026-12-17",
+      "to": "2026-12-18"
+    },
+    "collected": 25,
+    "with_errors": 0,
+    "api_calls": 48
+  },
+  {
+    "started_at": "2026-12-17T17:35:27.700+09:00",
+    "trigger": "workflow_dispatch",
+    "source": "dart/targets.json + 자동 57종목",
+    "targets": 0,
+    "period": {
+      "from": "2026-12-11",
+      "to": "2026-12-17"
+    },
+    "collected": 320,
+    "with_errors": 9,
+    "api_calls": 488
+  },
+  {
+    "started_at": "2026-12-17T16:49:47.180+09:00",
+    "trigger": "workflow_dispatch",
+    "source": "dart/targets.json + 자동 57종목",
+    "targets": 0,
+    "period": {
+      "from": "2026-12-11",
+      "to": "2026-12-17"
+    },
+    "collected": 311,
+    "with_errors": 7,
+    "api_calls": 476
+  }
+]

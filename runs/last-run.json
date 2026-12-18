@@ -1,0 +1,36 @@
+{
+  "started_at": "2026-12-19T01:42:39.903+09:00",
+  "trigger": "schedule",
+  "targets": {
+    "source": "dart/targets.json + 자동 57종목",
+    "mode": "list",
+    "resolved": [],
+    "unresolved": []
+  },
+  "categories": "all",
+  "unknown_categories": [],
+  "period": {
+    "from": "2026-12-18",
+    "to": "2026-12-19"
+  },
+  "listed_total": 688,
+  "matched": 73,
+  "skipped_already_collected": 48,
+  "collected": 25,
+  "with_errors": 1,
+  "errors": [
+    {
+      "rcept_no": "20261218000405",
+      "corp": "아미코젠",
+      "errors": [
+        {
+          "step": "document",
+          "message": "DART 014: 파일이 존재하지 않습니다."
+        }
+      ]
+    }
+  ],
+  "finished_at": "2026-12-19T01:43:05.514+09:00",
+  "latest_count": 339,
+  "api_calls": 49
+}
