@@ -5,10 +5,18 @@
   <link>https://www.gemidata.co.kr/insights.html</link>
   <description>개미데이터가 정리하는 경제 개념, 산업·기업 분석, 재테크 실전 팁 모음입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Thu, 17 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 12:30:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/insights-rss.xml" rel="self" type="application/rss+xml" />
 
   <!-- ⬇⬇⬇ 새 글 발행시 이 자리(최상단)에 <item> 블록 추가 ⬇⬇⬇ -->
+
+  <item>
+    <title>외국인 순매수, 매체마다 숫자가 다른 이유: 장중 가집계와 장 마감 확정치</title>
+    <link>https://www.gemidata.co.kr/insights/2026-12-18-investor-flow-preliminary-vs-final.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-12-18-investor-flow-preliminary-vs-final.html</guid>
+    <pubDate>Fri, 18 Dec 2026 12:30:00 +0900</pubDate>
+    <description>12월 4일 장중 집계로는 개인이 5,069억 원 순매도였지만, 장 마감 확정치는 2,176억 원 순매수였어요. 같은 날 숫자가 왜 이렇게 다른지 정리했어요.</description>
+  </item>
 
   <item>
     <title>카카오페이 교환사채 공시 쉽게 풀기: 공매도 비중 41%와 이틀 15% 하락, 무슨 일이었나</title>
