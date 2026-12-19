@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Fri, 18 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 17:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 주간 마감 5,150 +1.70%…외국인 5.5조 매도에도 기관·자사주가 받쳐 5000선 사수, 12월 셋째 주 수급 결산</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-19-weekly.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-19-weekly.html</guid>
+    <pubDate>Sat, 19 Dec 2026 17:00:00 +0900</pubDate>
+    <description>코스피가 한 주 동안 1.70% 올라 5,150.48로 마감했어요. 외국인 11거래일 연속 순매도와 기관·자사주의 매수, 삼성전자 닷새 연속 엇갈림, 장중 4,862까지 밀린 5000선 공방, 11거래일 연속 늘어난 신용잔고를 주간 단위로 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 마감 5,150 -0.06%…마이크론 가이던스에 반도체 멈칫, 돈은 조선·자동차로</title>
