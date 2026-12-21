@@ -5,10 +5,18 @@
   <link>https://www.gemidata.co.kr/insights.html</link>
   <description>개미데이터가 정리하는 경제 개념, 산업·기업 분석, 재테크 실전 팁 모음입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Fri, 18 Dec 2026 12:30:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 12:30:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/insights-rss.xml" rel="self" type="application/rss+xml" />
 
   <!-- ⬇⬇⬇ 새 글 발행시 이 자리(최상단)에 <item> 블록 추가 ⬇⬇⬇ -->
+
+  <item>
+    <title>기업 다이어리 주문은 여름에 정해진다: 영업 현장 경험과 수급 데이터로 읽는 경기의 시차</title>
+    <link>https://www.gemidata.co.kr/insights/2026-12-21-corporate-diary-orders-economy.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-12-21-corporate-diary-orders-economy.html</guid>
+    <pubDate>Mon, 21 Dec 2026 12:30:00 +0900</pubDate>
+    <description>연말에 받는 회사 다이어리는 사실 여름에 정해져요. 영업 현장에서 배운 시차와 쏠림을 개미데이터 40거래일 외국인 매매로 확인해 봤어요.</description>
+  </item>
 
   <item>
     <title>외국인 순매수, 매체마다 숫자가 다른 이유: 장중 가집계와 장 마감 확정치</title>
