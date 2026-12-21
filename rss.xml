@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Sat, 19 Dec 2026 17:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 마감 5,290 +2.72%…기관 1.3조 매수에 현대차 15% 급등, 외국인은 반도체주 1조 매도</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-21.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-21.html</guid>
+    <pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
+    <description>코스피가 2.72% 올라 5,290.34로 마감했어요. 반도체 수출 호조, 현대차 15% 급등 배경, 외국인의 반도체 매도와 기관의 1조2,962억 원 매수, 12거래일 연속 늘어난 신용잔고를 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 주간 마감 5,150 +1.70%…외국인 5.5조 매도에도 기관·자사주가 받쳐 5000선 사수, 12월 셋째 주 수급 결산</title>
