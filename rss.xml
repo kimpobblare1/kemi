@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Mon, 21 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 마감 5,173 -2.21%…美 반도체 수출통제법에 외국인 1.1조 매도, 하루 만에 5200선 내줘</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-22.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-22.html</guid>
+    <pubDate>Tue, 22 Dec 2026 18:00:00 +0900</pubDate>
+    <description>코스피가 2.21% 내려 5,173.41로 마감했어요. 미국 반도체 수출통제 법안의 내용, 외국인 1조1천억 원 매도와 반도체 동조 매도, 현대차 공매도 급증을 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 마감 5,290 +2.72%…기관 1.3조 매수에 현대차 15% 급등, 외국인은 반도체주 1조 매도</title>
