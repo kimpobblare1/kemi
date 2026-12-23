@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Tue, 22 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 18:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 마감 5,223 +0.97%…기관 9,596억 매수에 5200선 회복, 두산에너빌리티 8% 급등</title>
+    <link>https://www.gemidata.co.kr/briefs/2026-12-23.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2026-12-23.html</guid>
+    <pubDate>Wed, 23 Dec 2026 18:00:00 +0900</pubDate>
+    <description>코스피가 0.97% 올라 5,223.44로 마감했어요. 기관 9,596억 원 순매수, 외국인 삼성전자 보통주 매수·우선주 매도, 체코 원전 금융지원에 두산에너빌리티 급등, 14거래일 연속 늘어난 신용잔고를 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 마감 5,173 -2.21%…美 반도체 수출통제법에 외국인 1.1조 매도, 하루 만에 5200선 내줘</title>
