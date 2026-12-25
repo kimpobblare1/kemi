@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-12-26T02:37:49.807+09:00",
+  "trigger": "schedule",
+  "targets": {
+    "source": "dart/targets.json + 자동 58종목",
+    "mode": "list",
+    "resolved": [],
+    "unresolved": []
+  },
+  "categories": "all",
+  "unknown_categories": [],
+  "period": {
+    "from": "2026-12-25",
+    "to": "2026-12-26"
+  },
+  "listed_total": 0,
+  "matched": 0,
+  "skipped_already_collected": 0,
+  "collected": 0,
+  "with_errors": 0,
+  "errors": [],
+  "finished_at": "2026-12-26T02:37:51.196+09:00",
+  "latest_count": 290,
+  "api_calls": 1
+}

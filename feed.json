@@ -1,0 +1,4296 @@
+{
+  "generated_at": "2026-12-26T02:37:50.921+09:00",
+  "period": {
+    "from": "2026-12-20",
+    "to": "2026-12-26"
+  },
+  "count": 290,
+  "items": [
+    {
+      "id": "20261224900951",
+      "date": "2026-12-24",
+      "corp": "육일씨엔에쓰",
+      "code": "191410",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900951",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900905",
+      "date": "2026-12-24",
+      "corp": "CSA 코스믹",
+      "code": "083660",
+      "market": "KOSDAQ",
+      "cat": "split_merge",
+      "catName": "주식분할·병합",
+      "title": "[기재정정]주식병합결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900905",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224900897",
+      "date": "2026-12-24",
+      "corp": "모아데이타",
+      "code": "288980",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "주권매매거래정지기간변경              (상장적격성 실질심사 대상 결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900897",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900890",
+      "date": "2026-12-24",
+      "corp": "에스아이리소스",
+      "code": "065420",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내              (상장폐지 관련 이의신청서 접수)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900890",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900889",
+      "date": "2026-12-24",
+      "corp": "아이윈",
+      "code": "090150",
+      "market": "KOSDAQ",
+      "cat": "cb_buyback",
+      "catName": "CB·BW 만기 전 되사기",
+      "title": "전환사채(해외전환사채포함)발행후만기전사채취득",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900889",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900888",
+      "date": "2026-12-24",
+      "corp": "싸이토젠",
+      "code": "217330",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액의조정              (제7회차)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900888",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900843",
+      "date": "2026-12-24",
+      "corp": "모아데이타",
+      "code": "288980",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내              (상장적격성 실질심사 대상 결정 )",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900843",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900818",
+      "date": "2026-12-24",
+      "corp": "신테카바이오",
+      "code": "226330",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900818",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224900750",
+      "date": "2026-12-24",
+      "corp": "앱튼",
+      "code": "270520",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액의조정              (제10회차, 제11회차)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900750",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900710",
+      "date": "2026-12-24",
+      "corp": "코아스템켐온",
+      "code": "166480",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900710",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900659",
+      "date": "2026-12-24",
+      "corp": "성원에너텍",
+      "code": "340930",
+      "market": "KOSDAQ",
+      "cat": "default_rehab",
+      "catName": "부도·회생·파산",
+      "title": "[기재정정]회생절차개시결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900659",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224900651",
+      "date": "2026-12-24",
+      "corp": "지엔코",
+      "code": "065060",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900651",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224900600",
+      "date": "2026-12-24",
+      "corp": "제이케이시냅스",
+      "code": "060230",
+      "market": "KOSDAQ",
+      "cat": "split_merge",
+      "catName": "주식분할·병합",
+      "title": "[기재정정]주식병합결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900600",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224900576",
+      "date": "2026-12-24",
+      "corp": "SBI인베스트먼트",
+      "code": "019550",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900576",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900546",
+      "date": "2026-12-24",
+      "corp": "모바일어플라이언스",
+      "code": "087260",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "주권매매거래정지기간변경              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900546",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900507",
+      "date": "2026-12-24",
+      "corp": "버킷스튜디오",
+      "code": "066410",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내              (개선기간 종료에 따른 상장폐지 여부 결정 안내)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900507",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900449",
+      "date": "2026-12-24",
+      "corp": "MSDI",
+      "code": "123010",
+      "market": "KOSDAQ",
+      "cat": "conversion",
+      "catName": "전환청구권·신주인수권 행사",
+      "title": "전환청구권행사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900449",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900411",
+      "date": "2026-12-24",
+      "corp": "에코프로비엠",
+      "code": "247540",
+      "market": "KOSDAQ",
+      "cat": "cb_buyback",
+      "catName": "CB·BW 만기 전 되사기",
+      "title": "전환사채(해외전환사채포함)발행후만기전사채취득",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900411",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900352",
+      "date": "2026-12-24",
+      "corp": "모바일어플라이언스",
+      "code": "087260",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900352",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224900304",
+      "date": "2026-12-24",
+      "corp": "멤레이비티",
+      "code": "072770",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900304",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224900249",
+      "date": "2026-12-24",
+      "corp": "대동기어",
+      "code": "008830",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액의조정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900249",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900182",
+      "date": "2026-12-24",
+      "corp": "시노펙스",
+      "code": "025320",
+      "market": "KOSDAQ",
+      "cat": "split_merge",
+      "catName": "주식분할·병합",
+      "title": "주식병합결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900182",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224900149",
+      "date": "2026-12-24",
+      "corp": "메디톡스",
+      "code": "086900",
+      "market": "KOSDAQ",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "[기재정정]주식소각결정              (상환전환우선주)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900149",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224800932",
+      "date": "2026-12-24",
+      "corp": "대동",
+      "code": "000490",
+      "market": "KOSPI",
+      "cat": "default_rehab",
+      "catName": "부도·회생·파산",
+      "title": "회생절차개시신청(종속회사의주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800932",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261224800810",
+      "date": "2026-12-24",
+      "corp": "삼성물산",
+      "code": "028260",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800810",
+      "facts": [
+        "계약 금액은 2조 3,154억 원이에요",
+        "최근 1년 매출의 5.68%예요"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261224800797",
+      "date": "2026-12-24",
+      "corp": "에쓰씨엔지니어링",
+      "code": "023960",
+      "market": "KOSPI",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액ㆍ신주인수권행사가액ㆍ교환가액의조정(안내공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800797",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224800769",
+      "date": "2026-12-24",
+      "corp": "에쓰씨엔지니어링",
+      "code": "023960",
+      "market": "KOSPI",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액ㆍ신주인수권행사가액ㆍ교환가액의조정(안내공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800769",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224800766",
+      "date": "2026-12-24",
+      "corp": "DL",
+      "code": "000210",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득신탁계약해지결정)(자회사의 주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800766",
+      "facts": [],
+      "notes": [
+        "계약을 끝낸다는 공시예요. 왜 끝났는지 원문을 꼭 확인하세요.",
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261224800239",
+      "date": "2026-12-24",
+      "corp": "SHD",
+      "code": "001770",
+      "market": "KOSPI",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800239",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224600950",
+      "date": "2026-12-24",
+      "corp": "이스트엔드",
+      "code": "0230E0",
+      "market": "KONEX",
+      "cat": "conversion",
+      "catName": "전환청구권·신주인수권 행사",
+      "title": "전환주식의전환청구권행사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224600950",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224600640",
+      "date": "2026-12-24",
+      "corp": "SK시그넷",
+      "code": "260870",
+      "market": "KONEX",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224600640",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224000646",
+      "date": "2026-12-24",
+      "corp": "MSDI",
+      "code": "123010",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000646",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224000561",
+      "date": "2026-12-24",
+      "corp": "제일엠앤에스",
+      "code": "412540",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000561",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224000554",
+      "date": "2026-12-24",
+      "corp": "제일엠앤에스",
+      "code": "412540",
+      "market": "KOSDAQ",
+      "cat": "capital_reduction",
+      "catName": "감자 결정",
+      "title": "[기재정정]주요사항보고서(감자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000554",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224000549",
+      "date": "2026-12-24",
+      "corp": "제일엠앤에스",
+      "code": "412540",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000549",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224000538",
+      "date": "2026-12-24",
+      "corp": "DL이앤씨",
+      "code": "375500",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000538",
+      "facts": [],
+      "notes": [
+        "계약을 끝낸다는 공시예요. 왜 끝났는지 원문을 꼭 확인하세요."
+      ]
+    },
+    {
+      "id": "20261224000536",
+      "date": "2026-12-24",
+      "corp": "영화금속",
+      "code": "012280",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000536",
+      "facts": [],
+      "notes": [
+        "계약을 끝낸다는 공시예요. 왜 끝났는지 원문을 꼭 확인하세요."
+      ]
+    },
+    {
+      "id": "20261224000530",
+      "date": "2026-12-24",
+      "corp": "삼천당제약",
+      "code": "000250",
+      "market": "KOSDAQ",
+      "cat": "bw_issue",
+      "catName": "신주인수권부사채(BW) 발행",
+      "title": "주요사항보고서(신주인수권부사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000530",
+      "facts": [
+        "70억 원을 빌려요",
+        "새 주식을 살 수 있는 가격은 1주에 191,265원",
+        "쿠폰을 모두 쓰면 새 주식이 전체의 0.16%를 차지해요",
+        "돈 쓸 곳: 회사 운영 70억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261224000523",
+      "date": "2026-12-24",
+      "corp": "삼천당제약",
+      "code": "000250",
+      "market": "KOSDAQ",
+      "cat": "bw_issue",
+      "catName": "신주인수권부사채(BW) 발행",
+      "title": "주요사항보고서(신주인수권부사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000523",
+      "facts": [
+        "230억 원을 빌려요",
+        "새 주식을 살 수 있는 가격은 1주에 191,265원",
+        "쿠폰을 모두 쓰면 새 주식이 전체의 0.51%를 차지해요",
+        "돈 쓸 곳: 회사 운영 230억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261224000520",
+      "date": "2026-12-24",
+      "corp": "삼천당제약",
+      "code": "000250",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000520",
+      "facts": [
+        "100억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 191,265원",
+        "모두 바뀌면 새 주식이 전체의 0.22%를 차지해요",
+        "돈 쓸 곳: 회사 운영 100억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261224000480",
+      "date": "2026-12-24",
+      "corp": "엑셀세라퓨틱스",
+      "code": "373110",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000480",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224000475",
+      "date": "2026-12-24",
+      "corp": "녹십자홀딩스",
+      "code": "005250",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000475",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224000416",
+      "date": "2026-12-24",
+      "corp": "대양전기공업",
+      "code": "108380",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000416",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224000407",
+      "date": "2026-12-24",
+      "corp": "헥토파이낸셜",
+      "code": "234340",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000407",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224000406",
+      "date": "2026-12-24",
+      "corp": "미래엔에듀파트너",
+      "code": "208890",
+      "market": "KONEX",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000406",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224000394",
+      "date": "2026-12-24",
+      "corp": "KS인더스트리",
+      "code": "101000",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000394",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224000388",
+      "date": "2026-12-24",
+      "corp": "온타이드",
+      "code": "005320",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "[기재정정]주요사항보고서(자기주식취득결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000388",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224000286",
+      "date": "2026-12-24",
+      "corp": "썬테크",
+      "code": "217320",
+      "market": "KONEX",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000286",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224000172",
+      "date": "2026-12-24",
+      "corp": "에프에스티",
+      "code": "036810",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000172",
+      "facts": [
+        "갖고 있던 자사주 7,179만 원어치를 넘겨요",
+        "보통주 2,430주",
+        "목적: 양도제한조건부주식(RSU) 행사에 따른 자기주식교부"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261224000164",
+      "date": "2026-12-24",
+      "corp": "헥토이노베이션",
+      "code": "214180",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000164",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261224000145",
+      "date": "2026-12-24",
+      "corp": "엑시큐어하이트론",
+      "code": "019490",
+      "market": "KOSPI",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000145",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261224000060",
+      "date": "2026-12-24",
+      "corp": "케이티앤지",
+      "code": "033780",
+      "market": "KOSPI",
+      "cat": "big_holder",
+      "catName": "5% 대량보유 보고",
+      "title": "[기재정정]주식등의대량보유상황보고서(약식)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000060",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223900904",
+      "date": "2026-12-23",
+      "corp": "아이티엠반도체",
+      "code": "084850",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "최대주주변경",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900904",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900849",
+      "date": "2026-12-23",
+      "corp": "유진스팩10호",
+      "code": "468760",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내              (주권 상장폐지 우려 예고)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900849",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900838",
+      "date": "2026-12-23",
+      "corp": "바이오에프디엔씨",
+      "code": "251120",
+      "market": "KOSDAQ",
+      "cat": "unfaithful",
+      "catName": "불성실공시법인",
+      "title": "불성실공시법인지정예고              (공시변경)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900838",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900770",
+      "date": "2026-12-23",
+      "corp": "그린플러스",
+      "code": "186230",
+      "market": "KOSDAQ",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정              (상환전환우선주)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900770",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900764",
+      "date": "2026-12-23",
+      "corp": "풍원정밀",
+      "code": "371950",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900764",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900678",
+      "date": "2026-12-23",
+      "corp": "티로보틱스",
+      "code": "117730",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "신주인수권행사가액의조정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900678",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900619",
+      "date": "2026-12-23",
+      "corp": "인산가",
+      "code": "277410",
+      "market": "KOSDAQ",
+      "cat": "conversion",
+      "catName": "전환청구권·신주인수권 행사",
+      "title": "신주인수권행사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900619",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900557",
+      "date": "2026-12-23",
+      "corp": "이베스트스팩6호",
+      "code": "478110",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내(관리종목지정우려종목)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900557",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900539",
+      "date": "2026-12-23",
+      "corp": "오성첨단소재",
+      "code": "052420",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액의조정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900539",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900495",
+      "date": "2026-12-23",
+      "corp": "지슨",
+      "code": "446840",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "유상증자최종발행가액확정              (일반공모-소액공모)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900495",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900491",
+      "date": "2026-12-23",
+      "corp": "아이티아이즈",
+      "code": "372800",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "유상증자결정(종속회사의주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900491",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261223900480",
+      "date": "2026-12-23",
+      "corp": "아리바이오홀딩스",
+      "code": "290690",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액의조정              (제6회차)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900480",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900479",
+      "date": "2026-12-23",
+      "corp": "인성정보",
+      "code": "033230",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900479",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900478",
+      "date": "2026-12-23",
+      "corp": "버킷스튜디오",
+      "code": "066410",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900478",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223900476",
+      "date": "2026-12-23",
+      "corp": "대성하이텍",
+      "code": "129920",
+      "market": "KOSDAQ",
+      "cat": "conversion",
+      "catName": "전환청구권·신주인수권 행사",
+      "title": "전환주식의전환청구권행사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900476",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900435",
+      "date": "2026-12-23",
+      "corp": "CG인바이츠",
+      "code": "083790",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900435",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223900402",
+      "date": "2026-12-23",
+      "corp": "하이딥",
+      "code": "365590",
+      "market": "KOSDAQ",
+      "cat": "conversion",
+      "catName": "전환청구권·신주인수권 행사",
+      "title": "전환청구권행사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900402",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900308",
+      "date": "2026-12-23",
+      "corp": "유니테스트",
+      "code": "086390",
+      "market": "KOSDAQ",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "[기재정정]주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900308",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223900205",
+      "date": "2026-12-23",
+      "corp": "엔키AX",
+      "code": "134580",
+      "market": "KOSDAQ",
+      "cat": "conversion",
+      "catName": "전환청구권·신주인수권 행사",
+      "title": "교환청구권행사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900205",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223900164",
+      "date": "2026-12-23",
+      "corp": "덕산테코피아",
+      "code": "317330",
+      "market": "KOSDAQ",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900164",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223800898",
+      "date": "2026-12-23",
+      "corp": "남양유업",
+      "code": "003920",
+      "market": "KOSPI",
+      "cat": "embezzlement",
+      "catName": "횡령·배임",
+      "title": "횡령ㆍ배임사실확인",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800898",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223800897",
+      "date": "2026-12-23",
+      "corp": "현대건설",
+      "code": "000720",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800897",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223800864",
+      "date": "2026-12-23",
+      "corp": "LS네트웍스",
+      "code": "000680",
+      "market": "KOSPI",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800864",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223800759",
+      "date": "2026-12-23",
+      "corp": "티와이홀딩스",
+      "code": "363280",
+      "market": "KOSPI",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)(자회사의 주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800759",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261223800738",
+      "date": "2026-12-23",
+      "corp": "화천기공",
+      "code": "000850",
+      "market": "KOSPI",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "최대주주변경",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800738",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223800731",
+      "date": "2026-12-23",
+      "corp": "한화에어로스페이스",
+      "code": "012450",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800731",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223800711",
+      "date": "2026-12-23",
+      "corp": "화천기공",
+      "code": "000850",
+      "market": "KOSPI",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "최대주주등소유주식변동신고서(최대주주변경시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800711",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223800588",
+      "date": "2026-12-23",
+      "corp": "두산에너빌리티",
+      "code": "034020",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800588",
+      "facts": [
+        "계약 금액은 6,195억 원이에요",
+        "최근 1년 매출의 3.6%예요"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223800550",
+      "date": "2026-12-23",
+      "corp": "두산에너빌리티",
+      "code": "034020",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800550",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223800545",
+      "date": "2026-12-23",
+      "corp": "한화시스템",
+      "code": "272210",
+      "market": "KOSPI",
+      "cat": "mna",
+      "catName": "합병·분할·인수",
+      "title": "[기재정정]타법인주식및출자증권처분결정(종속회사의주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800545",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요.",
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261223800475",
+      "date": "2026-12-23",
+      "corp": "엘에스일렉트릭",
+      "code": "010120",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800475",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223800430",
+      "date": "2026-12-23",
+      "corp": "STX엔진",
+      "code": "077970",
+      "market": "KOSPI",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800430",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223800388",
+      "date": "2026-12-23",
+      "corp": "한화시스템",
+      "code": "272210",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800388",
+      "facts": [
+        "계약 금액은 1,653억 원이에요",
+        "최근 1년 매출의 4.51%예요"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223800216",
+      "date": "2026-12-23",
+      "corp": "쏘카",
+      "code": "403550",
+      "market": "KOSPI",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "유상증자결정(종속회사의주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800216",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261223800117",
+      "date": "2026-12-23",
+      "corp": "카카오",
+      "code": "035720",
+      "market": "KOSPI",
+      "cat": "mna",
+      "catName": "합병·분할·인수",
+      "title": "회사분할결정(종속회사의주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261223800003",
+      "date": "2026-12-23",
+      "corp": "삼성바이오로직스",
+      "code": "207940",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800003",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000794",
+      "date": "2026-12-24",
+      "corp": "이엠앤아이",
+      "code": "083470",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000794",
+      "facts": [
+        "모으려는 돈은 30억 원이에요",
+        "새 보통주 3,671,970주",
+        "지금 보통주의 17.21%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 30억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000782",
+      "date": "2026-12-23",
+      "corp": "아이티엠반도체",
+      "code": "084850",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000782",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000780",
+      "date": "2026-12-23",
+      "corp": "아이티엠반도체",
+      "code": "084850",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000780",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000774",
+      "date": "2026-12-23",
+      "corp": "육일씨엔에쓰",
+      "code": "191410",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000774",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000766",
+      "date": "2026-12-23",
+      "corp": "타임X AI",
+      "code": "304840",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000766",
+      "facts": [
+        "543억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 1,892원",
+        "모두 바뀌면 새 주식이 전체의 63.77%를 차지해요",
+        "돈 쓸 곳: 기타 543억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000745",
+      "date": "2026-12-23",
+      "corp": "씨메스로보틱스",
+      "code": "475400",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000745",
+      "facts": [
+        "50억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 25,000원",
+        "모두 바뀌면 새 주식이 전체의 1.6%를 차지해요",
+        "돈 쓸 곳: 회사 운영 50억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000739",
+      "date": "2026-12-23",
+      "corp": "씨메스로보틱스",
+      "code": "475400",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000739",
+      "facts": [
+        "모으려는 돈은 50억 원이에요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 50억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000725",
+      "date": "2026-12-23",
+      "corp": "루닛",
+      "code": "328130",
+      "market": "KOSDAQ",
+      "cat": "insider_plan",
+      "catName": "임원·주요주주 거래계획",
+      "title": "임원ㆍ주요주주특정증권등거래계획보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000725",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000721",
+      "date": "2026-12-23",
+      "corp": "루닛",
+      "code": "328130",
+      "market": "KOSDAQ",
+      "cat": "insider_plan",
+      "catName": "임원·주요주주 거래계획",
+      "title": "임원ㆍ주요주주특정증권등거래계획보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000721",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000709",
+      "date": "2026-12-23",
+      "corp": "그린플러스",
+      "code": "186230",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000709",
+      "facts": [
+        "사는 기간: 2026년 12월 29일 ~ 2026년 12월 29일",
+        "목적: 상환전환우선주 상환에 따른 자기주식 취득"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000698",
+      "date": "2026-12-23",
+      "corp": "태영건설",
+      "code": "009410",
+      "market": "KOSPI",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000698",
+      "facts": [
+        "모으려는 돈은 300억 원이에요",
+        "새 보통주 12,992,747주",
+        "지금 보통주의 3.63%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 기타 300억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000695",
+      "date": "2026-12-23",
+      "corp": "한화솔루션",
+      "code": "009830",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000695",
+      "facts": [
+        "갖고 있던 자사주 116억 원어치를 넘겨요",
+        "보통주 514,981주",
+        "목적: 주식기준보상(RSU제도)에 따른 주식의 지급"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000687",
+      "date": "2026-12-23",
+      "corp": "SIMPAC",
+      "code": "009160",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "[기재정정]주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000687",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000667",
+      "date": "2026-12-23",
+      "corp": "SK증권",
+      "code": "001510",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000667",
+      "facts": [
+        "갖고 있던 자사주 18.9억 원어치를 넘겨요",
+        "보통주 1,062,000주",
+        "목적: 직원 대상 자기주식 지급"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000665",
+      "date": "2026-12-23",
+      "corp": "아인스팩씨엔에스",
+      "code": "206400",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000665",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000649",
+      "date": "2026-12-23",
+      "corp": "엑셀세라퓨틱스",
+      "code": "373110",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000649",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000622",
+      "date": "2026-12-23",
+      "corp": "모아데이타",
+      "code": "288980",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000622",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000604",
+      "date": "2026-12-23",
+      "corp": "머니무브",
+      "code": "179720",
+      "market": "KONEX",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[첨부정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000604",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000592",
+      "date": "2026-12-23",
+      "corp": "SIMPAC",
+      "code": "009160",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "[기재정정]주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000592",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000583",
+      "date": "2026-12-23",
+      "corp": "한화에어로스페이스",
+      "code": "012450",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000583",
+      "facts": [
+        "갖고 있던 자사주 170억 원어치를 넘겨요",
+        "보통주 23,399주",
+        "목적: 임직원 보상목적\n양도제한조건부주식(RSU) 부여에 따른 주식 지급"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000562",
+      "date": "2026-12-23",
+      "corp": "메타랩스",
+      "code": "090370",
+      "market": "KOSPI",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000562",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000548",
+      "date": "2026-12-23",
+      "corp": "유티아이",
+      "code": "179900",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000548",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000541",
+      "date": "2026-12-23",
+      "corp": "SK",
+      "code": "034730",
+      "market": "KOSPI",
+      "cat": "mna",
+      "catName": "합병·분할·인수",
+      "title": "[기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000541",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000529",
+      "date": "2026-12-23",
+      "corp": "유티아이",
+      "code": "179900",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000529",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000528",
+      "date": "2026-12-23",
+      "corp": "대양전기공업",
+      "code": "108380",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000528",
+      "facts": [
+        "갖고 있던 자사주 861만 원어치를 넘겨요",
+        "보통주 503주",
+        "목적: 장기근속자에 대한 자사주 지급"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000526",
+      "date": "2026-12-23",
+      "corp": "우성",
+      "code": "006980",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000526",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000519",
+      "date": "2026-12-23",
+      "corp": "한화오션",
+      "code": "042660",
+      "market": "KOSPI",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000519",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000517",
+      "date": "2026-12-23",
+      "corp": "삼부토건",
+      "code": "001470",
+      "market": "KOSPI",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000517",
+      "facts": [
+        "50억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 1,000원",
+        "모두 바뀌면 새 주식이 전체의 12.77%를 차지해요",
+        "돈 쓸 곳: 회사 운영 50억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000489",
+      "date": "2026-12-23",
+      "corp": "버킷스튜디오",
+      "code": "066410",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000489",
+      "facts": [
+        "모으려는 돈은 50억 원이에요",
+        "새 보통주 2,266,546주",
+        "지금 보통주의 1.64%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 50억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000486",
+      "date": "2026-12-23",
+      "corp": "헥토파이낸셜",
+      "code": "234340",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000486",
+      "facts": [
+        "갖고 있던 자사주 2.2억 원어치를 넘겨요",
+        "보통주 10,000주",
+        "목적: 임원 상여금 지급"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000475",
+      "date": "2026-12-23",
+      "corp": "한국가구",
+      "code": "004590",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000475",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000455",
+      "date": "2026-12-23",
+      "corp": "다보링크",
+      "code": "340360",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000455",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000448",
+      "date": "2026-12-23",
+      "corp": "다보링크",
+      "code": "340360",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000448",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000444",
+      "date": "2026-12-23",
+      "corp": "지슨",
+      "code": "446840",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000444",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000440",
+      "date": "2026-12-23",
+      "corp": "다보링크",
+      "code": "340360",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000440",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000426",
+      "date": "2026-12-23",
+      "corp": "더코디",
+      "code": "224060",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000426",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000409",
+      "date": "2026-12-23",
+      "corp": "일신바이오",
+      "code": "068330",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000409",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000406",
+      "date": "2026-12-23",
+      "corp": "에코프로",
+      "code": "086520",
+      "market": "KOSDAQ",
+      "cat": "big_holder",
+      "catName": "5% 대량보유 보고",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000406",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000398",
+      "date": "2026-12-23",
+      "corp": "헥토이노베이션",
+      "code": "214180",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000398",
+      "facts": [
+        "갖고 있던 자사주 2.6억 원어치를 넘겨요",
+        "보통주 15,000주",
+        "목적: 임원 상여지급"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000351",
+      "date": "2026-12-23",
+      "corp": "현대글로비스",
+      "code": "086280",
+      "market": "KOSPI",
+      "cat": "big_holder",
+      "catName": "5% 대량보유 보고",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000351",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000335",
+      "date": "2026-12-23",
+      "corp": "MSDI",
+      "code": "123010",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000335",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261223000147",
+      "date": "2026-12-23",
+      "corp": "하이젠알앤엠",
+      "code": "160190",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000147",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000126",
+      "date": "2026-12-23",
+      "corp": "와이엠텍",
+      "code": "273640",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000126",
+      "facts": [
+        "10억 원어치를 사들일 계획이에요",
+        "보통주 222,717주",
+        "사는 기간: 2026년 12월 24일 ~ 2027년 03월 23일",
+        "목적: 주주가치 제고 및 주가안정화"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261223000120",
+      "date": "2026-12-23",
+      "corp": "지에이이노더스",
+      "code": "076340",
+      "market": "KONEX",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000120",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000090",
+      "date": "2026-12-23",
+      "corp": "제일기획",
+      "code": "030000",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식취득결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000090",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000049",
+      "date": "2026-12-23",
+      "corp": "엑셈",
+      "code": "205100",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식취득결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000049",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000042",
+      "date": "2026-12-23",
+      "corp": "푸드웰",
+      "code": "005670",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000042",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261223000009",
+      "date": "2026-12-23",
+      "corp": "세븐브로이맥주",
+      "code": "267080",
+      "market": "KONEX",
+      "cat": "capital_reduction",
+      "catName": "감자 결정",
+      "title": "[첨부정정]주요사항보고서(감자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000009",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222900983",
+      "date": "2026-12-22",
+      "corp": "메쎄이상",
+      "code": "408920",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내(관리종목지정우려종목)              (거래량 미달)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900983",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900982",
+      "date": "2026-12-22",
+      "corp": "모아텍",
+      "code": "033200",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내(관리종목지정우려종목)              (거래량 미달)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900982",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900981",
+      "date": "2026-12-22",
+      "corp": "YW",
+      "code": "051390",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내(관리종목지정우려종목)              (거래량 미달)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900981",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900979",
+      "date": "2026-12-22",
+      "corp": "미래에셋비전스팩4호",
+      "code": "477380",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "주권매매거래정지              (상장폐지 사유발생)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900979",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900908",
+      "date": "2026-12-22",
+      "corp": "중앙오션",
+      "code": "054180",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "최대주주변경",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900908",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900896",
+      "date": "2026-12-22",
+      "corp": "아이에이",
+      "code": "038880",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "기타주요경영사항              (주주배정 유상증자 결정 철회)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900896",
+      "facts": [],
+      "notes": [
+        "계획을 취소하거나 거둬들인다는 공시예요. 아래 설명과 방향이 반대일 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222900855",
+      "date": "2026-12-22",
+      "corp": "SBI인베스트먼트",
+      "code": "019550",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내              (주가 미달에 따른 상장폐지 우려 관련 안내)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900855",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900844",
+      "date": "2026-12-22",
+      "corp": "엠투엔",
+      "code": "033310",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900844",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222900840",
+      "date": "2026-12-22",
+      "corp": "아인스팩씨엔에스",
+      "code": "206400",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내              (관리종목 지정사유 추가 우려)(시가총액200억원 미달))",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900840",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900839",
+      "date": "2026-12-22",
+      "corp": "나노신소재",
+      "code": "121600",
+      "market": "KOSDAQ",
+      "cat": "cb_buyback",
+      "catName": "CB·BW 만기 전 되사기",
+      "title": "신주인수권부사채(해외신주인수권부사채포함)발행후만기전사채취득",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900839",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900800",
+      "date": "2026-12-22",
+      "corp": "서부T&D",
+      "code": "006730",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900800",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222900772",
+      "date": "2026-12-22",
+      "corp": "금양그린파워",
+      "code": "282720",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900772",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222900764",
+      "date": "2026-12-22",
+      "corp": "대성창투",
+      "code": "027830",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내              (주가 미달에 따른 상장폐지 우려 관련 안내)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900764",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900740",
+      "date": "2026-12-22",
+      "corp": "마음AI",
+      "code": "377480",
+      "market": "KOSDAQ",
+      "cat": "conversion",
+      "catName": "전환청구권·신주인수권 행사",
+      "title": "전환주식의전환청구권행사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900740",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900667",
+      "date": "2026-12-22",
+      "corp": "GC메디아이",
+      "code": "032620",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900667",
+      "facts": [],
+      "notes": [
+        "계획을 취소하거나 거둬들인다는 공시예요. 아래 설명과 방향이 반대일 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222900604",
+      "date": "2026-12-22",
+      "corp": "엔투텍",
+      "code": "227950",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액의조정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900604",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900589",
+      "date": "2026-12-22",
+      "corp": "동일기연",
+      "code": "032960",
+      "market": "KOSDAQ",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900589",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900541",
+      "date": "2026-12-22",
+      "corp": "비덴트",
+      "code": "121800",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내              (개선기간 종료에 따른 상장폐지 여부 결정 안내)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900541",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900534",
+      "date": "2026-12-22",
+      "corp": "팬스타엔터프라이즈",
+      "code": "054300",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900534",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900481",
+      "date": "2026-12-22",
+      "corp": "펄어비스",
+      "code": "263750",
+      "market": "KOSDAQ",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900481",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900391",
+      "date": "2026-12-22",
+      "corp": "시너지이노베이션",
+      "code": "048870",
+      "market": "KOSDAQ",
+      "cat": "cb_buyback",
+      "catName": "CB·BW 만기 전 되사기",
+      "title": "전환사채(해외전환사채포함)발행후만기전사채취득",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900391",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900308",
+      "date": "2026-12-22",
+      "corp": "알체라",
+      "code": "347860",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환주식의전환가액조정              (전환우선주)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900308",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900291",
+      "date": "2026-12-22",
+      "corp": "상상인",
+      "code": "038540",
+      "market": "KOSDAQ",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900291",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900266",
+      "date": "2026-12-22",
+      "corp": "원텍",
+      "code": "336570",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액의조정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900266",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222900193",
+      "date": "2026-12-22",
+      "corp": "삐아",
+      "code": "451250",
+      "market": "KOSDAQ",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900193",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222800798",
+      "date": "2026-12-22",
+      "corp": "포스코퓨처엠",
+      "code": "003670",
+      "market": "KOSPI",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800798",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222800781",
+      "date": "2026-12-22",
+      "corp": "효성중공업",
+      "code": "298040",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800781",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222800756",
+      "date": "2026-12-22",
+      "corp": "AK홀딩스",
+      "code": "006840",
+      "market": "KOSPI",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "유상증자결정(종속회사의주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800756",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261222800732",
+      "date": "2026-12-22",
+      "corp": "DB손해보험",
+      "code": "005830",
+      "market": "KOSPI",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800732",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222800695",
+      "date": "2026-12-22",
+      "corp": "한솔홈데코",
+      "code": "025750",
+      "market": "KOSPI",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "투자유의안내              (관리종목지정 우려 예고)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800695",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222800641",
+      "date": "2026-12-22",
+      "corp": "한화머시너리앤서비스홀딩스",
+      "code": "0220W0",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)(자회사의 주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800641",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261222800488",
+      "date": "2026-12-22",
+      "corp": "미스토홀딩스",
+      "code": "081660",
+      "market": "KOSPI",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800488",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222800351",
+      "date": "2026-12-22",
+      "corp": "HJ중공업",
+      "code": "097230",
+      "market": "KOSPI",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800351",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222800326",
+      "date": "2026-12-22",
+      "corp": "온타이드",
+      "code": "005320",
+      "market": "KOSPI",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "[기재정정]주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800326",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222800318",
+      "date": "2026-12-22",
+      "corp": "MH머트리얼즈",
+      "code": "001080",
+      "market": "KOSPI",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800318",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222800003",
+      "date": "2026-12-22",
+      "corp": "한화에어로스페이스",
+      "code": "012450",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800003",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222800002",
+      "date": "2026-12-22",
+      "corp": "한화에어로스페이스",
+      "code": "012450",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000671",
+      "date": "2026-12-23",
+      "corp": "SKAI",
+      "code": "357880",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000671",
+      "facts": [
+        "300억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 1,213원",
+        "모두 바뀌면 새 주식이 전체의 30.44%를 차지해요",
+        "돈 쓸 곳: 시설 투자 300억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000669",
+      "date": "2026-12-23",
+      "corp": "아이티아이즈",
+      "code": "372800",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000669",
+      "facts": [
+        "모으려는 돈은 10억 원이에요",
+        "새 보통주 469,483주",
+        "지금 보통주의 6.54%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 10억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000667",
+      "date": "2026-12-23",
+      "corp": "세븐브로이맥주",
+      "code": "267080",
+      "market": "KONEX",
+      "cat": "capital_reduction",
+      "catName": "감자 결정",
+      "title": "[기재정정]주요사항보고서(감자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000667",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000664",
+      "date": "2026-12-22",
+      "corp": "엔젠바이오",
+      "code": "354200",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000664",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000659",
+      "date": "2026-12-22",
+      "corp": "루켄테크놀러지스",
+      "code": "162120",
+      "market": "KONEX",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000659",
+      "facts": [
+        "모으려는 돈은 50억 원이에요",
+        "새 보통주 769,231주",
+        "지금 보통주의 6.89%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 50억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000658",
+      "date": "2026-12-22",
+      "corp": "엔젠바이오",
+      "code": "354200",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000658",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000656",
+      "date": "2026-12-22",
+      "corp": "아이에이",
+      "code": "038880",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000656",
+      "facts": [
+        "60억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 2,819원",
+        "모두 바뀌면 새 주식이 전체의 22.07%를 차지해요",
+        "돈 쓸 곳: 회사 운영 60억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000655",
+      "date": "2026-12-22",
+      "corp": "삼부토건",
+      "code": "001470",
+      "market": "KOSPI",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000655",
+      "facts": [
+        "100억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 1,000원",
+        "모두 바뀌면 새 주식이 전체의 25.55%를 차지해요",
+        "돈 쓸 곳: 회사 운영 100억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000653",
+      "date": "2026-12-22",
+      "corp": "삼부토건",
+      "code": "001470",
+      "market": "KOSPI",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000653",
+      "facts": [
+        "100억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 1,000원",
+        "모두 바뀌면 새 주식이 전체의 25.55%를 차지해요",
+        "돈 쓸 곳: 회사 운영 65억 원, 빚 갚기 35억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000642",
+      "date": "2026-12-22",
+      "corp": "아이에이",
+      "code": "038880",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000642",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000640",
+      "date": "2026-12-22",
+      "corp": "세븐브로이맥주",
+      "code": "267080",
+      "market": "KONEX",
+      "cat": "capital_reduction",
+      "catName": "감자 결정",
+      "title": "[기재정정]주요사항보고서(감자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000640",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000622",
+      "date": "2026-12-22",
+      "corp": "한화시스템",
+      "code": "272210",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000622",
+      "facts": [
+        "갖고 있던 자사주 51.9억 원어치를 넘겨요",
+        "보통주 72,562주",
+        "목적: 주식기준보상(RSU제도)에 따른 주식의 지급"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000621",
+      "date": "2026-12-22",
+      "corp": "제이에스링크",
+      "code": "127120",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000621",
+      "facts": [
+        "모으려는 돈은 100억 원이에요",
+        "새 보통주 513,849주",
+        "지금 보통주의 1.37%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 100억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000620",
+      "date": "2026-12-22",
+      "corp": "신테카바이오",
+      "code": "226330",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000620",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000616",
+      "date": "2026-12-22",
+      "corp": "쏘닉스",
+      "code": "088280",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000616",
+      "facts": [
+        "100억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 4,637원",
+        "모두 바뀌면 새 주식이 전체의 11.08%를 차지해요",
+        "돈 쓸 곳: 시설 투자 30억 원, 회사 운영 70억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000605",
+      "date": "2026-12-22",
+      "corp": "유티아이",
+      "code": "179900",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000605",
+      "facts": [
+        "갖고 있던 자사주 9,875만 원어치를 넘겨요",
+        "보통주 4,067주",
+        "목적: 자기주식을 교환대상으로 하는 제4회 무기명식 무보증 사모 교환사채 인수계약서에서 약정한 사항에 따라 교환가격 조정에 따른 교환대상 부족 주식수를 한국예탁결제원 관리계좌에 추가 입고"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000595",
+      "date": "2026-12-22",
+      "corp": "유티아이",
+      "code": "179900",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000595",
+      "facts": [
+        "갖고 있던 자사주 15.7억 원어치를 넘겨요",
+        "보통주 695,000주",
+        "목적: 양산 설비 자금조달\n(양산설비 투자 관련 차입금 상환을 위한 대물변제)"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000593",
+      "date": "2026-12-22",
+      "corp": "중앙오션",
+      "code": "054180",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000593",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000591",
+      "date": "2026-12-22",
+      "corp": "아리바이오LAB",
+      "code": "261780",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000591",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000587",
+      "date": "2026-12-22",
+      "corp": "플래티어",
+      "code": "367000",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000587",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222000536",
+      "date": "2026-12-22",
+      "corp": "아이에이",
+      "code": "038880",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000536",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000525",
+      "date": "2026-12-22",
+      "corp": "SIMPAC",
+      "code": "009160",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000525",
+      "facts": [
+        "갖고 있던 자사주 81.2억 원어치를 넘겨요",
+        "보통주 1,425,287주",
+        "목적: 심팩 우리사주조합 출연"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000504",
+      "date": "2026-12-22",
+      "corp": "CSA 코스믹",
+      "code": "083660",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000504",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000503",
+      "date": "2026-12-22",
+      "corp": "우성",
+      "code": "006980",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000503",
+      "facts": [
+        "갖고 있던 자사주 3.8억 원어치를 넘겨요",
+        "보통주 20,000주",
+        "목적: 직원 성과 보상\n(우리사주조합 무상 출연)"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000495",
+      "date": "2026-12-22",
+      "corp": "아이씨에이치",
+      "code": "368600",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000495",
+      "facts": [
+        "모으려는 돈은 50억 원이에요",
+        "새 보통주 1,436,782주",
+        "지금 보통주의 27.15%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 빚 갚기 50억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000488",
+      "date": "2026-12-22",
+      "corp": "현대차증권",
+      "code": "001500",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000488",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222000474",
+      "date": "2026-12-22",
+      "corp": "미스토홀딩스",
+      "code": "081660",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000474",
+      "facts": [
+        "100억 원어치를 사들일 계획이에요",
+        "보통주 335,008주",
+        "사는 기간: 2026년 12월 23일 ~ 2027년 03월 22일",
+        "목적: 주가 변동성 완화\n및 자사주 소각을 통한 주주가치 제고"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000473",
+      "date": "2026-12-22",
+      "corp": "한화비전",
+      "code": "489790",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000473",
+      "facts": [
+        "갖고 있던 자사주 8.6억 원어치를 넘겨요",
+        "보통주 18,645주",
+        "목적: 주식기준보상(RSU제도)에 따른 주식의 지급"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000465",
+      "date": "2026-12-22",
+      "corp": "프리티",
+      "code": "006490",
+      "market": "KOSPI",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000465",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000463",
+      "date": "2026-12-22",
+      "corp": "한국첨단솔루션",
+      "code": "223310",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000463",
+      "facts": [
+        "모으려는 돈은 20억 원이에요",
+        "새 보통주 1,047,668주",
+        "지금 보통주의 7.68%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 20억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000454",
+      "date": "2026-12-22",
+      "corp": "와이엠티",
+      "code": "251370",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000454",
+      "facts": [
+        "30억 원어치를 사들일 계획이에요",
+        "보통주 495,049주",
+        "사는 기간: 2026년 12월 23일 ~ 2027년 03월 22일",
+        "목적: 1. 자기주식 취득 및 소각을 통한 주주가치 제고\n2. 임직원 성과보상 활용을 통한 동기부여 강화"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000432",
+      "date": "2026-12-22",
+      "corp": "한화",
+      "code": "000880",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000432",
+      "facts": [
+        "갖고 있던 자사주 133억 원어치를 넘겨요",
+        "보통주 145,548주",
+        "목적: RSU(양도제한조건부주식)\n제도에 따른 주식의 지급"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000416",
+      "date": "2026-12-22",
+      "corp": "프리티",
+      "code": "006490",
+      "market": "KOSPI",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000416",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000346",
+      "date": "2026-12-22",
+      "corp": "플럼라인생명과학",
+      "code": "222670",
+      "market": "KONEX",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000346",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000335",
+      "date": "2026-12-22",
+      "corp": "MH머트리얼즈",
+      "code": "001080",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000335",
+      "facts": [
+        "50억 원어치를 사들일 계획이에요",
+        "보통주 996,015주",
+        "사는 기간: 2026년 12월 23일 ~ 2027년 03월 22일",
+        "목적: 주주가치 제고를 위한 자기주식 취득"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261222000326",
+      "date": "2026-12-22",
+      "corp": "유니드비티플러스",
+      "code": "446070",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000326",
+      "facts": [],
+      "notes": [
+        "계약을 끝낸다는 공시예요. 왜 끝났는지 원문을 꼭 확인하세요."
+      ]
+    },
+    {
+      "id": "20261222000283",
+      "date": "2026-12-22",
+      "corp": "프럼파스트",
+      "code": "035200",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000283",
+      "facts": [],
+      "notes": [
+        "계약을 끝낸다는 공시예요. 왜 끝났는지 원문을 꼭 확인하세요."
+      ]
+    },
+    {
+      "id": "20261222000185",
+      "date": "2026-12-22",
+      "corp": "오건에코텍",
+      "code": "212310",
+      "market": "KONEX",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000185",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000183",
+      "date": "2026-12-22",
+      "corp": "오건에코텍",
+      "code": "212310",
+      "market": "KONEX",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000183",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261222000163",
+      "date": "2026-12-22",
+      "corp": "강원랜드",
+      "code": "035250",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식취득결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000163",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222000095",
+      "date": "2026-12-22",
+      "corp": "상상인",
+      "code": "038540",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식취득결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000095",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261222000001",
+      "date": "2026-12-22",
+      "corp": "이화공영",
+      "code": "001840",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000001",
+      "facts": [
+        "모으려는 돈은 20.9억 원이에요",
+        "새 보통주 2,200,000주",
+        "지금 보통주의 7.79%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 13억 원, 빚 갚기 7.9억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221900868",
+      "date": "2026-12-21",
+      "corp": "육일씨엔에쓰",
+      "code": "191410",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900868",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221900829",
+      "date": "2026-12-21",
+      "corp": "금양그린파워",
+      "code": "282720",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900829",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221900742",
+      "date": "2026-12-21",
+      "corp": "대성하이텍",
+      "code": "129920",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900742",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221900735",
+      "date": "2026-12-21",
+      "corp": "유니트론텍",
+      "code": "142210",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액의조정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900735",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900734",
+      "date": "2026-12-21",
+      "corp": "판타지오",
+      "code": "032800",
+      "market": "KOSDAQ",
+      "cat": "unfaithful",
+      "catName": "불성실공시법인",
+      "title": "불성실공시법인지정예고              (공시번복)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900734",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900726",
+      "date": "2026-12-21",
+      "corp": "엑사이엔씨",
+      "code": "054940",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900726",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900718",
+      "date": "2026-12-21",
+      "corp": "SKAI",
+      "code": "357880",
+      "market": "KOSDAQ",
+      "cat": "conversion",
+      "catName": "전환청구권·신주인수권 행사",
+      "title": "전환청구권행사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900718",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900714",
+      "date": "2026-12-21",
+      "corp": "스타플렉스",
+      "code": "115570",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900714",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900699",
+      "date": "2026-12-21",
+      "corp": "삼진엘앤디",
+      "code": "054090",
+      "market": "KOSDAQ",
+      "cat": "split_merge",
+      "catName": "주식분할·병합",
+      "title": "[기재정정]주식병합결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900699",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221900671",
+      "date": "2026-12-21",
+      "corp": "젠큐릭스",
+      "code": "229000",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "상장적격성실질심사관련주요개선계획(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900671",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900654",
+      "date": "2026-12-21",
+      "corp": "천보",
+      "code": "278280",
+      "market": "KOSDAQ",
+      "cat": "conversion",
+      "catName": "전환청구권·신주인수권 행사",
+      "title": "신주인수권행사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900654",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900653",
+      "date": "2026-12-21",
+      "corp": "젬백스",
+      "code": "082270",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900653",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221900624",
+      "date": "2026-12-21",
+      "corp": "미코",
+      "code": "059090",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900624",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221900615",
+      "date": "2026-12-21",
+      "corp": "파루",
+      "code": "043200",
+      "market": "KOSDAQ",
+      "cat": "unfaithful",
+      "catName": "불성실공시법인",
+      "title": "불성실공시법인지정예고              (공시불이행)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900615",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900614",
+      "date": "2026-12-21",
+      "corp": "한울앤제주",
+      "code": "276730",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "유상증자결정(종속회사의주요경영사항)              (제3자배정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900614",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261221900604",
+      "date": "2026-12-21",
+      "corp": "아이씨디",
+      "code": "040910",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "신주인수권행사가액의조정              (제6회차)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900604",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900588",
+      "date": "2026-12-21",
+      "corp": "엑스플러스",
+      "code": "373200",
+      "market": "KOSDAQ",
+      "cat": "default_rehab",
+      "catName": "부도·회생·파산",
+      "title": "파산신청기각",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900588",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900583",
+      "date": "2026-12-21",
+      "corp": "엑스플러스",
+      "code": "373200",
+      "market": "KOSDAQ",
+      "cat": "cb_buyback",
+      "catName": "CB·BW 만기 전 되사기",
+      "title": "전환사채(해외전환사채포함)발행후만기전사채취득              (제2회차)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900583",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900566",
+      "date": "2026-12-21",
+      "corp": "뉴보텍",
+      "code": "060260",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900566",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900537",
+      "date": "2026-12-21",
+      "corp": "머큐리",
+      "code": "100590",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액의조정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900537",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900504",
+      "date": "2026-12-21",
+      "corp": "한화플러스제5호스팩",
+      "code": "498390",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "주권매매거래정지              (SPAC 소멸합병)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900504",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900502",
+      "date": "2026-12-21",
+      "corp": "다보링크",
+      "code": "340360",
+      "market": "KOSDAQ",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900502",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900469",
+      "date": "2026-12-21",
+      "corp": "오리엔트정공",
+      "code": "065500",
+      "market": "KOSDAQ",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900469",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900464",
+      "date": "2026-12-21",
+      "corp": "아미코젠",
+      "code": "092040",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "최대주주변경",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900464",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900437",
+      "date": "2026-12-21",
+      "corp": "미코",
+      "code": "059090",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)(자회사의 주요경영사항)              (제6회차)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900437",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261221900427",
+      "date": "2026-12-21",
+      "corp": "하나머티리얼즈",
+      "code": "166090",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900427",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221900325",
+      "date": "2026-12-21",
+      "corp": "CS",
+      "code": "065770",
+      "market": "KOSDAQ",
+      "cat": "default_rehab",
+      "catName": "부도·회생·파산",
+      "title": "해산사유발생(종속회사의주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900325",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261221900267",
+      "date": "2026-12-21",
+      "corp": "삼표시멘트",
+      "code": "038500",
+      "market": "KOSDAQ",
+      "cat": "owner_change",
+      "catName": "최대주주 변경",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900267",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221900211",
+      "date": "2026-12-21",
+      "corp": "유니테스트",
+      "code": "086390",
+      "market": "KOSDAQ",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900211",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221900188",
+      "date": "2026-12-21",
+      "corp": "알체라",
+      "code": "347860",
+      "market": "KOSDAQ",
+      "cat": "refixing",
+      "catName": "전환가액·행사가액 조정 (리픽싱)",
+      "title": "전환가액의조정              (제4회차)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900188",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221800877",
+      "date": "2026-12-21",
+      "corp": "에이프로젠",
+      "code": "007460",
+      "market": "KOSPI",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)(자회사의 주요경영사항)              (제3자배정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800877",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요.",
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261221800876",
+      "date": "2026-12-21",
+      "corp": "에이프로젠",
+      "code": "007460",
+      "market": "KOSPI",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)(자회사의 주요경영사항)              (제3자배정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800876",
+      "facts": [],
+      "notes": [
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261221800696",
+      "date": "2026-12-21",
+      "corp": "범양건영",
+      "code": "002410",
+      "market": "KOSPI",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타시장안내              (상장폐지결정 효력정지 가처분 신청 취하에 따른 정리매매절차 재개)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800696",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221800675",
+      "date": "2026-12-21",
+      "corp": "콘텐트리중앙",
+      "code": "036420",
+      "market": "KOSPI",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "투자유의안내              (관리종목지정 우려 예고)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800675",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221800582",
+      "date": "2026-12-21",
+      "corp": "메타랩스",
+      "code": "090370",
+      "market": "KOSPI",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "투자유의안내              (관리종목지정 우려 예고)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800582",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221800549",
+      "date": "2026-12-21",
+      "corp": "범양건영",
+      "code": "002410",
+      "market": "KOSPI",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "기타경영사항(자율공시)              (상장폐지결정 등 효력정지 가처분 신청 취하)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800549",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221800497",
+      "date": "2026-12-21",
+      "corp": "국제약품",
+      "code": "002720",
+      "market": "KOSPI",
+      "cat": "business_suspension",
+      "catName": "영업정지·생산중단",
+      "title": "생산중단",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800497",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221800316",
+      "date": "2026-12-21",
+      "corp": "HD한국조선해양",
+      "code": "009540",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800316",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요.",
+        "이 회사가 아니라 자회사 이야기예요."
+      ]
+    },
+    {
+      "id": "20261221800290",
+      "date": "2026-12-21",
+      "corp": "한화에어로스페이스",
+      "code": "012450",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800290",
+      "facts": [
+        "계약 금액은 8,612억 원이에요",
+        "최근 1년 매출의 3.23%예요"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221800276",
+      "date": "2026-12-21",
+      "corp": "현대글로비스",
+      "code": "086280",
+      "market": "KOSPI",
+      "cat": "dividend",
+      "catName": "배당 관련 결정",
+      "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800276",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221800263",
+      "date": "2026-12-21",
+      "corp": "미창석유공업",
+      "code": "003650",
+      "market": "KOSPI",
+      "cat": "delisting_risk",
+      "catName": "거래정지·관리종목·상장폐지",
+      "title": "매매거래정지및정지해제(중요내용공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800263",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221800251",
+      "date": "2026-12-21",
+      "corp": "미창석유공업",
+      "code": "003650",
+      "market": "KOSPI",
+      "cat": "stock_cancellation",
+      "catName": "주식 소각 결정",
+      "title": "주식소각결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800251",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221800125",
+      "date": "2026-12-21",
+      "corp": "엘에스일렉트릭",
+      "code": "010120",
+      "market": "KOSPI",
+      "cat": "contract",
+      "catName": "공급계약 체결",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800125",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000398",
+      "date": "2026-12-22",
+      "corp": "비트맥스",
+      "code": "377030",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000398",
+      "facts": [
+        "모으려는 돈은 460억 원이에요",
+        "새 보통주 48,677,248주",
+        "지금 보통주의 340.6%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 88억 원, 빚 갚기 55억 원, 다른 회사 주식 사기 317억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000397",
+      "date": "2026-12-22",
+      "corp": "앱튼",
+      "code": "270520",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000397",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000395",
+      "date": "2026-12-22",
+      "corp": "앱튼",
+      "code": "270520",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000395",
+      "facts": [
+        "모으려는 돈은 117억 원이에요",
+        "새 보통주 4,928,390주",
+        "지금 보통주의 110.81%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 117억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000394",
+      "date": "2026-12-22",
+      "corp": "머니무브",
+      "code": "179720",
+      "market": "KONEX",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000394",
+      "facts": [
+        "모으려는 돈은 36억 원이에요",
+        "새 보통주 429,545주",
+        "지금 보통주의 15.62%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 36억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000391",
+      "date": "2026-12-22",
+      "corp": "육일씨엔에쓰",
+      "code": "191410",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000391",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000389",
+      "date": "2026-12-22",
+      "corp": "KS인더스트리",
+      "code": "101000",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000389",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000383",
+      "date": "2026-12-21",
+      "corp": "미래엔에듀파트너",
+      "code": "208890",
+      "market": "KONEX",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[첨부추가]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000383",
+      "facts": [
+        "모으려는 돈은 9,000만 원이에요",
+        "새 보통주 90,000주",
+        "지금 보통주의 2.25%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 9,000만 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000379",
+      "date": "2026-12-21",
+      "corp": "PS일렉트로닉스",
+      "code": "332570",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000379",
+      "facts": [
+        "200억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 8,122원",
+        "모두 바뀌면 새 주식이 전체의 5.09%를 차지해요",
+        "돈 쓸 곳: 회사 운영 200억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000376",
+      "date": "2026-12-21",
+      "corp": "PS일렉트로닉스",
+      "code": "332570",
+      "market": "KOSDAQ",
+      "cat": "eb_issue",
+      "catName": "교환사채(EB) 발행",
+      "title": "주요사항보고서(교환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000376",
+      "facts": [
+        "33.2억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 30,650원",
+        "돈 쓸 곳: 회사 운영 33.2억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000374",
+      "date": "2026-12-21",
+      "corp": "PS일렉트로닉스",
+      "code": "332570",
+      "market": "KOSDAQ",
+      "cat": "eb_issue",
+      "catName": "교환사채(EB) 발행",
+      "title": "주요사항보고서(교환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000374",
+      "facts": [
+        "9.8억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 61,100원",
+        "돈 쓸 곳: 회사 운영 9.8억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000370",
+      "date": "2026-12-21",
+      "corp": "PS일렉트로닉스",
+      "code": "332570",
+      "market": "KOSDAQ",
+      "cat": "eb_issue",
+      "catName": "교환사채(EB) 발행",
+      "title": "주요사항보고서(교환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000370",
+      "facts": [
+        "160억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 87,400원",
+        "돈 쓸 곳: 회사 운영 160억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000365",
+      "date": "2026-12-21",
+      "corp": "PS일렉트로닉스",
+      "code": "332570",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000365",
+      "facts": [
+        "260억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 8,122원",
+        "모두 바뀌면 새 주식이 전체의 6.51%를 차지해요",
+        "돈 쓸 곳: 회사 운영 260억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000337",
+      "date": "2026-12-21",
+      "corp": "알지노믹스",
+      "code": "476830",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000337",
+      "facts": [
+        "500억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 37,400원",
+        "모두 바뀌면 새 주식이 전체의 4.74%를 차지해요",
+        "돈 쓸 곳: 회사 운영 500억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000336",
+      "date": "2026-12-21",
+      "corp": "SK하이닉스",
+      "code": "000660",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식취득결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221000327",
+      "date": "2026-12-21",
+      "corp": "삼천리",
+      "code": "004690",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "[기재정정]주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000327",
+      "facts": [
+        "갖고 있던 자사주 38.9억 원어치를 넘겨요",
+        "보통주 26,450주",
+        "목적: 임직원 특별상여 지급을 위한 \n자기주식 처분"
+      ],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000298",
+      "date": "2026-12-21",
+      "corp": "광진실업",
+      "code": "026910",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000298",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000280",
+      "date": "2026-12-21",
+      "corp": "코어라인소프트",
+      "code": "384470",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000280",
+      "facts": [
+        "모으려는 돈은 13.1억 원이에요",
+        "새 보통주 566,171주",
+        "지금 보통주의 3.15%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 회사 운영 13.1억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000274",
+      "date": "2026-12-21",
+      "corp": "삼천리",
+      "code": "004690",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000274",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221000255",
+      "date": "2026-12-21",
+      "corp": "엔젠바이오",
+      "code": "354200",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000255",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000230",
+      "date": "2026-12-21",
+      "corp": "케이씨피드",
+      "code": "025880",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000230",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221000224",
+      "date": "2026-12-21",
+      "corp": "아이텍",
+      "code": "119830",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000224",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000219",
+      "date": "2026-12-21",
+      "corp": "한화오션",
+      "code": "042660",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000219",
+      "facts": [
+        "갖고 있던 자사주 23.9억 원어치를 넘겨요",
+        "보통주 45,070주",
+        "목적: 주식기준보상제도(RSU)에 따른 주식의 지급"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000212",
+      "date": "2026-12-21",
+      "corp": "씨메스로보틱스",
+      "code": "475400",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000212",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000210",
+      "date": "2026-12-21",
+      "corp": "씨메스로보틱스",
+      "code": "475400",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000210",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000192",
+      "date": "2026-12-21",
+      "corp": "지슨",
+      "code": "446840",
+      "market": "KOSDAQ",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000192",
+      "facts": [
+        "모으려는 돈은 30억 원이에요",
+        "새 보통주 1,084,990주",
+        "지금 보통주의 9.85%만큼 늘어나요",
+        "방식: 일반공모증자",
+        "돈 쓸 곳: 회사 운영 30억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000155",
+      "date": "2026-12-21",
+      "corp": "코미코",
+      "code": "183300",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000155",
+      "facts": [
+        "1,500억 원을 빌려요",
+        "주식으로 바꾸는 가격은 1주에 17,370원",
+        "모두 바뀌면 새 주식이 전체의 16.81%를 차지해요",
+        "돈 쓸 곳: 시설 투자 700억 원, 회사 운영 500억 원, 빚 갚기 300억 원"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000149",
+      "date": "2026-12-21",
+      "corp": "카스",
+      "code": "016920",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000149",
+      "facts": [
+        "6억 원어치를 사들일 계획이에요",
+        "보통주 592,300주",
+        "사는 기간: 2026년 12월 22일 ~ 2027년 03월 21일",
+        "목적: 주가안정 및 주주가치 제고"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000137",
+      "date": "2026-12-21",
+      "corp": "풍원정밀",
+      "code": "371950",
+      "market": "KOSDAQ",
+      "cat": "cb_issue",
+      "catName": "전환사채(CB) 발행",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000137",
+      "facts": [],
+      "notes": [
+        "먼저 낸 공시를 고친 거예요. 무엇이 바뀌었는지 원문 첫 장에서 볼 수 있어요."
+      ]
+    },
+    {
+      "id": "20261221000135",
+      "date": "2026-12-21",
+      "corp": "메타바이오메드",
+      "code": "059210",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000135",
+      "facts": [
+        "176억 원어치를 사들일 계획이에요",
+        "보통주 3,200,000주",
+        "사는 기간: 2026년 12월 22일 ~ 2027년 01월 11일",
+        "목적: 자기주식 취득 및 소각을 통한 \n주주가치 제고"
+      ],
+      "notes": []
+    },
+    {
+      "id": "20261221000071",
+      "date": "2026-12-21",
+      "corp": "메가스터디교육",
+      "code": "215200",
+      "market": "KOSDAQ",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000071",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261221000061",
+      "date": "2026-12-21",
+      "corp": "현대모비스",
+      "code": "012330",
+      "market": "KOSPI",
+      "cat": "treasury_stock",
+      "catName": "자기주식 취득·처분",
+      "title": "자기주식처분결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000061",
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "20261218000497",
+      "date": "2026-12-21",
+      "corp": "디아이동일",
+      "code": "001530",
+      "market": "KOSPI",
+      "cat": "rights_issue",
+      "catName": "유상증자 결정",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000497",
+      "facts": [
+        "모으려는 돈은 101억 원이에요",
+        "새 보통주 406,052주",
+        "지금 보통주의 1.96%만큼 늘어나요",
+        "방식: 제3자배정증자",
+        "돈 쓸 곳: 다른 회사 주식 사기 101억 원"
+      ],
+      "notes": []
+    }
+  ]
+}
