@@ -5,10 +5,18 @@
   <link>https://www.gemidata.co.kr/insights.html</link>
   <description>개미데이터가 정리하는 경제 개념, 산업·기업 분석, 재테크 실전 팁 모음입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Tue, 22 Dec 2026 12:30:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 21:40:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/insights-rss.xml" rel="self" type="application/rss+xml" />
 
   <!-- ⬇⬇⬇ 새 글 발행시 이 자리(최상단)에 <item> 블록 추가 ⬇⬇⬇ -->
+
+  <item>
+    <title>12월 자사주 소각 공시 67곳 전수 분석: 금액보다 '발행주식 대비 비율'을 봐야 하는 이유</title>
+    <link>https://www.gemidata.co.kr/insights/2026-12-29-treasury-stock-cancellation-december-67-disclosures.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2026-12-29-treasury-stock-cancellation-december-67-disclosures.html</guid>
+    <pubDate>Tue, 29 Dec 2026 21:40:00 +0900</pubDate>
+    <description>상법 개정 뒤 연말 자사주 소각 공시가 쏟아졌어요. 67곳의 소각 비율 순위와, 금액 숫자에 숨은 함정을 DART 원문으로 정리했어요.</description>
+  </item>
 
   <item>
     <title>삼성전자 종가가 두 개? 정규장 종가와 애프터마켓 가격이 다른 이유</title>

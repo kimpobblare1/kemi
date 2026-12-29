@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="alternate" type="application/rss+xml" title="개미데이터 인사이트 RSS" href="https://www.gemidata.co.kr/insights-rss.xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<title>12월 자사주 소각 공시 67곳 전수 분석: 금액보다 '발행주식 대비 비율'을 봐야 하는 이유 | 개미데이터</title>
+<link rel="canonical" href="https://www.gemidata.co.kr/insights/2026-12-29-treasury-stock-cancellation-december-67-disclosures.html">
+<meta name="description" content="12월 11~29일 DART 자사주 소각 결정 공시 67곳을 개미데이터가 전부 모아 발행주식 대비 소각 비율로 비교했어요. 노루홀딩스·SK는 20% 넘게, 중간값은 1.34%. 장부가·시세가 섞인 소각금액 읽는 법도 정리했어요.">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="12월 자사주 소각 공시 67곳 전수 분석: 금액보다 '발행주식 대비 비율'을 봐야 하는 이유 | 개미데이터">
+<meta property="og:description" content="자사주 소각 공시 67곳, 비율로 보면 중간값 1.34%·최대 22%예요.">
+<meta property="og:url" content="https://www.gemidata.co.kr/insights/2026-12-29-treasury-stock-cancellation-december-67-disclosures.html">
+<meta property="og:image" content="https://www.gemidata.co.kr/og-image.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<style>
+  :root{
+    --bg:#FFFFFF; --surface:#F6F7F9; --border:#E8EAED;
+    --text:#16181C; --text-soft:#646A73; --accent:#0A7A70; --accent-soft:#E4F6F3;
+    --up:#D42A36; --down:#2563EB;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:'Pretendard', -apple-system, sans-serif; line-height:1.85; font-size:15.5px;
+  }
+  .wrap{ max-width:700px; margin:0 auto; padding:32px 20px 80px; }
+  .back{ display:inline-flex; align-items:center; gap:6px; color:var(--text-soft); text-decoration:none; font-size:13px; font-weight:600; margin-bottom:24px; }
+  .back:hover{ color:var(--accent); }
+  .meta{ font-size:12.5px; color:var(--text-soft); margin-bottom:10px; display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+  .meta .tag{ background:var(--accent-soft); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; }
+  .meta .cat{ background:var(--accent-soft); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; }
+  h1{ font-size:25px; font-weight:800; margin:0 0 20px; line-height:1.4; }
+  h2{ font-size:19px; font-weight:800; margin:34px 0 12px; }
+  h3{ font-size:16px; font-weight:700; margin:22px 0 10px; color:var(--accent); }
+  p{ margin:0 0 18px; }
+  strong{ font-weight:700; }
+  ul, ol{ margin:0 0 18px; padding-left:22px; }
+  li{ margin-bottom:8px; }
+  .up{ color:var(--up); font-weight:700; }
+  .down{ color:var(--down); font-weight:700; }
+  table{ width:100%; border-collapse:collapse; margin:16px 0 24px; font-size:14px; }
+  th, td{ padding:9px 10px; text-align:left; border-bottom:1px solid var(--border); }
+  th{ font-size:12px; color:var(--text-soft); font-weight:700; }
+  .example{ background:var(--surface); border-left:3px solid var(--accent); border-radius:8px; padding:14px 18px; font-size:14px; color:var(--text); margin:16px 0; }
+  .example b{ color: var(--accent); }
+  .caution{ background:#FDECEC; border-left:3px solid var(--up); border-radius:8px; padding:14px 18px; font-size:14px; margin:16px 0; }
+  .insight-box{ background:var(--accent-soft); border-radius:12px; padding:20px 22px; margin:20px 0; }
+  .insight-box h2, .insight-box h3{ margin-top:0; }
+  .disclaimer{ font-size:12.5px; color:var(--text-soft); background:var(--surface); border-radius:8px; padding:12px 16px; margin:28px 0 0; }
+  a{ color:var(--accent); }
+  .footer-nav{ margin-top:48px; padding-top:20px; border-top:1px solid var(--border); font-size:12.5px; color:var(--text-soft); display:flex; gap:16px; flex-wrap:wrap; }
+  .footer-nav a{ color:var(--text-soft); text-decoration:none; }
+  .footer-nav a:hover{ color:var(--accent); }
+  .post-nav{ display:flex; justify-content:space-between; gap:12px; margin-top:32px; padding-top:20px; border-top:1px solid var(--border); font-size:13.5px; }
+  .post-nav a{ color:var(--accent); text-decoration:none; }
+  .topbar{ position:sticky; top:0; z-index:50; background:var(--surface); border-bottom:1px solid var(--border); }
+  .topbar-inner{ max-width:1000px; margin:0 auto; padding:14px 20px 12px; display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .brand{ display:flex; align-items:center; gap:8px; }
+  .brand-mark{ width:22px; height:22px; flex-shrink:0; display:block; }
+  .brand-name{ font-weight:800; font-size:16px; color:var(--text); letter-spacing:-0.01em; }
+  .brand-tag{ font-size:11.5px; color:var(--text-soft); }
+  .tab-nav{ background:var(--surface); border-bottom:1px solid var(--border); }
+  .tab-nav-inner{ max-width:1000px; margin:0 auto; padding:0 20px; display:flex; gap:22px; overflow-x:auto; scrollbar-width:none; }
+  .tab-nav-inner::-webkit-scrollbar{ display:none; }
+  .tab-link{
+    background:none; border:none; white-space:nowrap; flex-shrink:0;
+    padding:12px 2px; font-size:13.5px; font-weight:600; color:var(--text-soft);
+    border-bottom:2px solid transparent; margin-bottom:-1px; transition:color .12s, border-color .12s;
+    text-decoration:none; display:inline-block; position:relative;
+  }
+  .new-badge{
+    position:absolute; top:2px; right:-22px; background:var(--up); color:#fff;
+    font-size:9px; font-weight:800; padding:1.5px 4px; border-radius:6px; letter-spacing:.02em; line-height:1.4;
+  }
+  .tab-link:hover{ color:var(--text); }
+  .tab-link.active{ color:var(--text); border-bottom-color:var(--text); font-weight:700; }
+  @media (max-width:640px){
+    .topbar-inner{ padding:12px 14px 10px; }
+    .tab-nav-inner{ padding:0 14px; gap:16px; }
+  }
+  table.num th, table.num td{ white-space:nowrap; }
+  .bars{ margin:8px 0 22px; }
+  .bar-row{ display:flex; align-items:center; gap:10px; margin-bottom:6px; font-size:13px; }
+  .bar-label{ width:44px; color:var(--text-soft); font-weight:600; flex-shrink:0; }
+  .bar-track{ flex:1; background:var(--surface); border-radius:4px; height:16px; overflow:hidden; }
+  .bar{ display:block; height:100%; background:var(--down); border-radius:4px; }
+  .bar-val{ width:62px; text-align:right; font-weight:700; color:var(--down); flex-shrink:0; }
+  table:not(.num) td:first-child, table:not(.num) th:first-child{ min-width:84px; }
+  .dbars{ margin:8px 0 6px; }
+  .dbar-row{ display:flex; align-items:center; gap:6px; margin-bottom:5px; font-size:12.5px; }
+  .dbar-label{ width:74px; color:var(--text-soft); font-weight:600; flex-shrink:0; }
+  .dbar-neg, .dbar-pos{ flex:1; height:14px; display:flex; background:var(--surface); }
+  .dbar-neg{ justify-content:flex-end; border-radius:4px 0 0 4px; border-right:1px solid var(--text-soft); }
+  .dbar-pos{ border-radius:0 4px 4px 0; }
+  .dbar-neg .bar, .dbar-pos .bar{ display:block; height:100%; }
+  .bar.up{ background:var(--up); } .bar.down{ background:var(--down); }
+  .dbar-val{ width:56px; text-align:right; font-weight:700; flex-shrink:0; }
+  .dbar-sep{ font-size:12px; font-weight:700; color:var(--accent); margin:10px 0 6px; }
+
+  /* gd-fix-20261206 : 디자인 리뷰 반영 */
+  .new-badge{position:static!important;display:inline-block;margin-left:3px;vertical-align:2px;background:#C8323A!important;color:#fff;font-size:9px;font-weight:800;padding:1px 4px!important;line-height:1.3;border-radius:5px}
+  .tab-nav{position:relative}
+  @media (max-width:1040px){.tab-nav::after{content:"";position:absolute;top:0;right:0;bottom:1px;width:36px;pointer-events:none;background:linear-gradient(to right,transparent,var(--surface) 80%)}}
+  .table-scroll{background:linear-gradient(to right,var(--surface) 30%,transparent) left center/24px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right center/24px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.14),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.14),transparent) right center/10px 100% no-repeat scroll}
+  .gd-summary{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:0 0 24px}
+  .gd-summary-title{font-size:13px;font-weight:800;color:var(--accent);margin:0 0 8px;display:flex;align-items:center}
+  .gd-summary ul{margin:0;padding-left:18px}
+  .gd-summary li{font-size:14.5px;line-height:1.65;margin:2px 0;color:var(--text)}
+  .gd-more-btn{display:block;width:100%;margin:6px 0 24px;padding:13px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--accent);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+  .gd-more-btn:hover{border-color:var(--accent)}
+  .post-card.gd-hidden{display:none}
+  .gi{display:inline-block;width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:5px;background:currentColor;flex-shrink:0;-webkit-mask:var(--gi) center/contain no-repeat;mask:var(--gi) center/contain no-repeat}
+.gi-bulb{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 22h4'/%3E%3Cpath d='M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z'/%3E%3C/svg%3E")}
+.gi-clock{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E")}
+.gi-alert{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 17h.01'/%3E%3C/svg%3E")}
+.gi-chart{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M8 16v-5M13 16V8M18 16v-3'/%3E%3C/svg%3E")}
+.gi-pen{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z'/%3E%3C/svg%3E")}
+.gi-eye{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E")}
+.gi-pin{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 17v5'/%3E%3Cpath d='M9 3h6l-1 6 3 3v2H7v-2l3-3z'/%3E%3C/svg%3E")}
+.gi-news{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Cpath d='M7 8h10M7 12h10M7 16h6'/%3E%3C/svg%3E")}
+.gi-book{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z'/%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'/%3E%3C/svg%3E")}
+.gi-mega{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z'/%3E%3Cpath d='M16 9a4 4 0 0 1 0 6'/%3E%3C/svg%3E")}
+.gi-cal{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E")}
+.gi-up{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l6-6 4 4 8-8'/%3E%3Cpath d='M15 7h6v6'/%3E%3C/svg%3E")}
+.gi-down{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7l6 6 4-4 8 8'/%3E%3Cpath d='M15 17h6v-6'/%3E%3C/svg%3E")}
+.gi-chat{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/%3E%3C/svg%3E")}
+.gi-share{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12v8h16v-8'/%3E%3Cpath d='M12 3v13M7 8l5-5 5 5'/%3E%3C/svg%3E")}
+.gi-hand{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-2a2 2 0 0 0-4 0'/%3E%3C/svg%3E")}
+.gi-sun{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
+.gi-moon{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'/%3E%3C/svg%3E")}
+.gi-check{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
+
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "12월 자사주 소각 공시 67곳 전수 분석: 금액보다 '발행주식 대비 비율'을 봐야 하는 이유",
+  "description": "12월 11~29일 DART 자사주 소각 결정 공시 67곳을 개미데이터가 전부 모아 발행주식 대비 소각 비율로 비교했어요. 노루홀딩스·SK는 20% 넘게, 중간값은 1.34%. 장부가·시세가 섞인 소각금액 읽는 법도 정리했어요.",
+  "datePublished": "2026-12-29T21:40:00+09:00",
+  "dateModified": "2026-12-29T21:40:00+09:00",
+  "author": { "@type": "Organization", "name": "개미데이터" },
+  "publisher": {
+    "@type": "Organization", "name": "개미데이터",
+    "logo": { "@type": "ImageObject", "url": "https://www.gemidata.co.kr/og-image.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.gemidata.co.kr/insights/2026-12-29-treasury-stock-cancellation-december-67-disclosures.html" },
+  "image": "https://www.gemidata.co.kr/og-image.png"
+}
+</script>
+<meta property="article:published_time" content="2026-12-29T21:40:00+09:00">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="/" style="text-decoration:none;"><div class="brand"><span class="brand-mark"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" width="22" height="22">
+  <g stroke="#0F9B8E" stroke-width="4.2" stroke-linecap="round" fill="none">
+    <path d="M24 27 Q13 25 8 18"/>
+    <path d="M22 32 Q9 32 5 32"/>
+    <path d="M24 37 Q13 41 9 48"/>
+    <path d="M40 27 Q51 25 56 18"/>
+    <path d="M42 32 Q55 32 59 32"/>
+    <path d="M40 37 Q51 41 55 48"/>
+  </g>
+  <g stroke="#0F9B8E" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M27 11 Q22 4 19 2"/>
+    <path d="M37 11 Q42 4 45 2"/>
+  </g>
+  <circle cx="19" cy="2" r="2.6" fill="#0F9B8E"/>
+  <circle cx="45" cy="2" r="2.6" fill="#0F9B8E"/>
+  <ellipse cx="32" cy="48.5" rx="13.2" ry="12.6" fill="#0F9B8E"/>
+  <circle cx="32" cy="31" r="8.4" fill="#0F9B8E"/>
+  <circle cx="32" cy="15" r="8.8" fill="#0F9B8E"/>
+</svg></span><span class="brand-name">개미데이터</span></div></a>
+    <span class="brand-tag">데일리 코스피 공매도 순위·신용잔고 보는 사이트</span>
+  </div>
+  <nav class="tab-nav">
+    <div class="tab-nav-inner">
+      <a class="tab-link" href="/">홈</a>
+      <a class="tab-link" href="/#shortflow">공매도</a>
+      <a class="tab-link" href="/#creditflow">신용잔고</a>
+      <a class="tab-link" href="/#cap">시가총액</a>
+      <a class="tab-link" href="/#volume">거래량</a>
+      <a class="tab-link" href="/#fluctuation">등락률</a>
+      <a class="tab-link" href="/#instflow">기관매매</a>
+      <a class="tab-link" href="/#foreignflow">외국인매매</a>
+      <a class="tab-link" href="/market-brief.html">시황분석<span class="new-badge">NEW</span></a>
+      <a class="tab-link" href="/flow-archive.html">TOP5 조회</a>
+      <a class="tab-link" href="/guru-portfolio.html">13F 보고서<span class="new-badge">NEW</span></a>
+      <a class="tab-link active" href="/insights.html">인사이트<span class="new-badge">NEW</span></a>
+    </div>
+  </nav>
+</header>
+<div class="wrap">
+  <a class="back" href="/insights.html">← 인사이트 목록으로</a>
+  <div class="meta"><span class="cat">공시 해설</span>2026.12.29</div>
+
+  <h1>12월 자사주 소각 공시 67곳 전수 분석: 금액보다 '발행주식 대비 비율'을 봐야 하는 이유</h1>
+
+  <div class="insight-box" style="margin-top:0;">
+    <h3 style="margin-bottom:12px;"><span class="gi gi-pin" aria-hidden="true"></span>3줄 요약</h3>
+    <ol style="margin:0; padding-left:20px;">
+      <li style="margin-bottom:10px;">개미데이터가 12월 11일~29일 DART에 올라온 <strong>주식 소각 결정 공시를 전부 모아 보니 67곳</strong>이었어요. 하루 평균 5곳 넘게 소각을 결정한 셈이에요.</li>
+      <li style="margin-bottom:10px;">발행주식 대비 소각 비율의 중간값은 <strong>1.34%</strong>예요. 반면 노루홀딩스·SK처럼 <strong>20%를 넘게</strong> 없애는 곳도 있었어요.</li>
+      <li style="margin-bottom:0;">소각예정금액은 회사마다 장부가·시가 등 계산 기준이 달라요. 그래서 금액 순위보다 <strong>비율과 '새로 사서 소각하는지'</strong>를 먼저 봐야 해요.</li>
+    </ol>
+  </div>
+
+  <p>12월 29일 하루에만 강원랜드·iM금융지주·노루홀딩스가 자사주 소각을 결정했어요. 전날에도 디오·영우디에스피 등 5곳이 같은 공시를 냈고요. 요즘 공시 목록을 열면 '주식소각결정'이 거의 매일 보여요. 개미데이터는 DART 공시를 하루 네 번 자동으로 모으고 있어서, 이번에는 이 공시만 따로 뽑아 <strong>회사별 숫자를 직접 비교</strong>해 봤어요. 뉴스로는 잘 안 보이는, 공시 표 안의 숫자로만 할 수 있는 정리예요.</p>
+
+  <h2>1. 왜 이렇게 많을까요? 바뀐 상법 때문이에요</h2>
+  <p>2026년 2월 국회를 통과한 3차 상법 개정안이 <strong>3월 6일부터 시행</strong>됐어요. 핵심은 회사가 가진 자사주를 원칙적으로 없애라는 거예요.</p>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>구분</th><th>바뀐 내용</th></tr></thead>
+    <tbody>
+      <tr><td>새로 산 자사주</td><td>원칙적으로 1년 안에 소각</td></tr>
+      <tr><td>시행 전부터 갖고 있던 자사주</td><td>2027년 9월까지 소각</td></tr>
+      <tr><td>남겨 두고 싶다면</td><td>임직원 보상 등 용도를 정한 보유·처분계획을 만들어 매년 주주총회 승인</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>파이낸셜뉴스 집계로는 법 시행 뒤인 3~10월 소각 결정 공시가 <strong>월평균 54.4건</strong>으로, 그 전 13개월 평균(24.7건)의 2.2배였어요. 그리고 소각 결정의 92.8%가 <strong>원래 갖고 있던 자사주</strong>였어요. 12월에 공시가 몰린 것도 같은 흐름으로 보여요. 내년 3월 정기주주총회에서 보유 계획을 승인받아야 하고 9월 시한도 다가오니, 연말 이사회에서 정리하는 회사가 많은 거예요. SK도 공시에 "2027년 3월 정기주주총회에서 전체 소각 계획을 설명하겠다"고 적었어요.</p>
+
+  <h2>2. 개미데이터 집계: 12월 11일~29일 67곳</h2>
+  <p>개미데이터 수집기는 12월 11일부터 전체 상장사의 소각 공시를 모으고 있어요. 같은 회사가 정정 공시를 내면 한 번만 세고, 자회사 소각을 지주회사가 대신 알린 공시(예: 농심홀딩스의 농심 소각)는 뺐어요.</p>
+  <div class="bars">
+    <div class="bar-row"><span class="bar-label">12/11</span><span class="bar-track"><span class="bar" style="width:40.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">4곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/14</span><span class="bar-track"><span class="bar" style="width:90.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">9곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/15</span><span class="bar-track"><span class="bar" style="width:70.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">7곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/16</span><span class="bar-track"><span class="bar" style="width:100.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">10곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/17</span><span class="bar-track"><span class="bar" style="width:40.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">4곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/18</span><span class="bar-track"><span class="bar" style="width:60.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">6곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/21</span><span class="bar-track"><span class="bar" style="width:20.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">2곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/22</span><span class="bar-track"><span class="bar" style="width:100.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">10곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/23</span><span class="bar-track"><span class="bar" style="width:50.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">5곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/24</span><span class="bar-track"><span class="bar" style="width:20.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">2곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/28</span><span class="bar-track"><span class="bar" style="width:50.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">5곳</span></div>
+    <div class="bar-row"><span class="bar-label">12/29</span><span class="bar-track"><span class="bar" style="width:30.0%;background:#0A7A70"></span></span><span class="bar-val" style="color:#0A7A70">3곳</span></div>
+  </div>
+  <p style="font-size:13px;color:var(--text-soft);">날짜별 소각 결정 공시 회사 수 (접수일 기준, 정정 공시는 마지막 날짜로 셈). 출처: DART, 개미데이터 집계.</p>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>구분</th><th>회사 수</th></tr></thead>
+    <tbody>
+      <tr><td>코스피</td><td>24곳</td></tr>
+      <tr><td>코스닥</td><td>43곳</td></tr>
+      <tr><td>이미 가진 자사주를 소각</td><td>62곳</td></tr>
+      <tr><td>새로 사서(장내·장외) 소각</td><td>5곳</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>숫자에서 바로 보이는 게 있어요. <strong>67곳 중 62곳은 이미 갖고 있던 자사주를 없애는 것</strong>이에요. 새로 시장에서 주식을 사서 소각하는 곳은 KB금융·iM금융지주·엠브레인 등 소수예요. 이 차이가 왜 중요한지는 4번에서 설명할게요.</p>
+
+  <h2>3. 발행주식 대비 소각 비율 TOP12</h2>
+  <p>소각 규모를 비교할 때 가장 공정한 잣대는 <strong>"전체 주식 중 몇 %를 없애나"</strong>예요. 공시 표의 '소각할 주식 수'를 '발행주식 총수'로 나눠 계산했어요(보통주 기준, 비율을 계산할 수 있는 64곳).</p>
+  <div style="overflow-x:auto;">
+  <table class="num">
+    <thead><tr><th>순위</th><th>회사</th><th>시장</th><th>소각 비율</th><th>소각 주식 수</th><th>공시일</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800548" target="_blank" rel="noopener noreferrer">노루홀딩스</a></td><td>코스피</td><td><strong>22.28%</strong></td><td>2,961,228주</td><td>12/29</td></tr>
+      <tr><td>2</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901338" target="_blank" rel="noopener noreferrer">휴맥스</a> (정정)</td><td>코스닥</td><td><strong>22.21%</strong></td><td>1,671,373주</td><td>12/16</td></tr>
+      <tr><td>3</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801716" target="_blank" rel="noopener noreferrer">SK</a> (정정)</td><td>코스피</td><td><strong>21.27%</strong></td><td>15,423,289주</td><td>12/15</td></tr>
+      <tr><td>4</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900089" target="_blank" rel="noopener noreferrer">유니온바이오메트릭스</a></td><td>코스닥</td><td><strong>14.26%</strong></td><td>2,008,304주</td><td>12/14</td></tr>
+      <tr><td>5</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800251" target="_blank" rel="noopener noreferrer">미창석유공업</a></td><td>코스피</td><td><strong>13.03%</strong></td><td>226,693주</td><td>12/21</td></tr>
+      <tr><td>6</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800659" target="_blank" rel="noopener noreferrer">SIMPAC</a></td><td>코스피</td><td><strong>8.22%</strong></td><td>5,370,968주</td><td>12/11</td></tr>
+      <tr><td>7</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801094" target="_blank" rel="noopener noreferrer">강원랜드</a></td><td>코스피</td><td><strong>8.04%</strong></td><td>17,206,276주</td><td>12/29</td></tr>
+      <tr><td>8</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800239" target="_blank" rel="noopener noreferrer">SHD</a></td><td>코스피</td><td><strong>7.92%</strong></td><td>96,249주</td><td>12/24</td></tr>
+      <tr><td>9</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800735" target="_blank" rel="noopener noreferrer">경동인베스트</a></td><td>코스피</td><td><strong>7.81%</strong></td><td>184,671주</td><td>12/28</td></tr>
+      <tr><td>10</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800732" target="_blank" rel="noopener noreferrer">DB손해보험</a></td><td>코스피</td><td><strong>7.42%</strong></td><td>4,856,880주</td><td>12/22</td></tr>
+      <tr><td>11</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900291" target="_blank" rel="noopener noreferrer">상상인</a></td><td>코스닥</td><td><strong>7.26%</strong></td><td>4,018,938주</td><td>12/22</td></tr>
+      <tr><td>12</td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901673" target="_blank" rel="noopener noreferrer">광무</a></td><td>코스닥</td><td><strong>6.46%</strong></td><td>3,859,995주</td><td>12/15</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>비율이 5%를 넘는 곳은 <strong>12곳</strong>뿐이고, 1%가 안 되는 곳이 <strong>29곳</strong>이에요. 중간값 1.34%는 100주 중 1주 남짓 줄어든다는 뜻이에요. 같은 '소각 결정'이라도 주주에게 돌아가는 효과는 회사마다 수십 배 차이가 나요.</p>
+  <p>눈에 띄는 곳을 몇 개만 볼게요.</p>
+  <ul>
+    <li><strong>노루홀딩스(22.28%)</strong> — 보통주 2,961,228주를 1월 13일 소각해요. 소각 뒤 발행주식은 10,573,311주로 줄어요. 오늘(12/29) 결정한 건이에요.</li>
+    <li><strong>SK(21.27%)</strong> — 3월에 결정한 소각 물량에 임직원 보상용으로 남겨 두려던 730,688주를 더해 15,423,289주로 늘렸어요. 소각은 3월 정기주총 뒤(3월 31일 예정)로 미뤘어요.</li>
+    <li><strong>강원랜드(8.04%)</strong> — 이미 가진 자사주 17,206,276주를 1월 15일 소각해요. 발행주식은 213,940,500주에서 196,734,224주로 줄어요. 오늘 결정한 3건 중 규모가 가장 커요.</li>
+    <li><strong>DB손해보험(7.42%)</strong> — 4,856,880주를 12월 28일 소각했어요. 소각예정금액은 장부가 기준 8,150억 원이에요.</li>
+  </ul>
+  <p>휴맥스는 11월 10일 결정(11월 18일 소각 예정)한 건의 소각금액만 고친 정정 공시라, 12월에 새로 결정한 게 아니에요. 표에서 <strong>(정정)</strong> 표시가 붙은 회사는 새 결정이 아니라 예전 결정을 고친 공시이니 날짜를 꼭 확인하세요.</p>
+
+  <h2>4. 공시 볼 때 꼭 확인할 세 가지</h2>
+  <h3>① 소각예정금액은 회사마다 계산법이 달라요</h3>
+  <p>이번 집계에서 가장 놀란 부분이에요. 같은 칸인데 어떤 회사는 <strong>장부가(예전에 산 가격)</strong>, 어떤 회사는 <strong>전날 종가(지금 시세)</strong>로 적어요. 차이가 얼마나 큰지 공시 원문 숫자로 비교해 볼게요.</p>
+  <div style="overflow-x:auto;">
+  <table class="num">
+    <thead><tr><th>회사</th><th>장부가 기준</th><th>시세 기준</th><th>차이</th></tr></thead>
+    <tbody>
+      <tr><td>SK</td><td>1조6,957억 원</td><td>8조9,308억 원 (공시 금액)</td><td>약 5.3배</td></tr>
+      <tr><td>노루홀딩스</td><td>85억 원 (공시 금액)</td><td>456억 원 (주석)</td><td>약 5.4배</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>SK는 시세 기준 금액을 본문에, 노루홀딩스는 장부가 기준 금액을 본문에 적고 다른 기준은 주석에 달았어요. 그래서 <strong>"소각 금액 ○조 원" 순위는 기준이 섞여 있을 수 있어요.</strong> 개미데이터가 금액 대신 비율로 순위를 매긴 이유예요.</p>
+
+  <h3>② '이미 가진 주식'인지 '새로 사는 주식'인지</h3>
+  <p>이미 갖고 있던 자사주는 시장에서 거래되지 않던 주식이에요. 없애면 주당 가치가 오르는 효과는 있지만, <strong>새로 사는 돈이 시장에 들어오지는 않아요.</strong> 반대로 iM금융지주는 100억 원어치(12/28 종가 16,070원 기준 약 622,277주)를 <strong>1월 4일부터 29일까지 장내에서 사서</strong> 소각해요. 이런 경우는 사는 기간 동안 실제 매수세가 생겨요. KB금융도 7월부터 12월 16일까지 7,000억 원어치(4,132,389주)를 장내에서 사서 12월 23일 소각했어요.</p>
+
+  <h3>③ 정정·자회사 공시를 거르기</h3>
+  <p>같은 소각이 여러 번 보일 수 있어요. 정정 공시(제목 앞 [기재정정])는 예전 결정을 고친 것이고, 지주회사가 '자회사의 주요경영사항'으로 낸 공시는 자회사 소각을 한 번 더 알린 거예요. 이 둘을 빼지 않으면 건수가 부풀려져요. 메디톡스처럼 보통주가 아니라 상환전환우선주(RCPS)를 상환하고 없애는 경우도 '주식소각결정'으로 올라와요.</p>
+
+  <div class="example">
+    <b><span class="gi gi-bulb" aria-hidden="true"></span>비유로 이해하기</b><br>
+    피자 10조각을 친구 10명이 나눠 먹기로 했는데, 가게 주인이 자기 몫 2조각을 버리기로 했어요. 피자 크기는 그대로인데 남은 사람 몫은 커지죠. 이게 소각이에요. 다만 주인이 '버리겠다'고 말만 한 날과 실제로 버린 날은 다를 수 있으니, 소각 예정일까지 확인해야 해요.
+  </div>
+
+  <h2>5. 그래서 투자자는 무엇을 보면 될까요?</h2>
+  <p>소각 공시가 흔해진 만큼, 공시 제목만 보고 반응하기보다 <strong>표 안의 세 숫자</strong>를 보는 습관이 필요해요. 발행주식 대비 비율, 취득 방법(기취득·장내매수), 소각 예정일이에요. 비율이 1%도 안 되는 소각은 법이 요구해서 정리하는 성격이 강하고, 비율이 크거나 새로 사서 없애는 소각은 회사가 주주환원에 더 적극적이라는 신호로 읽을 수 있어요. 2027년 9월 시한까지 이런 공시는 계속 나올 거예요. 개미데이터는 앞으로 월·수·금요일마다 DART 공시 하나를 골라 이렇게 숫자로 풀어볼게요.</p>
+
+  <div class="insight-box">
+    <h3><span class="gi gi-pin" aria-hidden="true"></span>핵심 정리</h3>
+    <p>12월 11~29일 자사주 소각 결정 공시는 67곳이었고, 대부분(62곳)은 이미 가진 자사주를 법 시한에 맞춰 없애는 것이었어요. 소각 비율 중간값은 1.34%로 작지만, 노루홀딩스·SK처럼 20%를 넘는 곳도 있었어요. 금액은 계산 기준이 회사마다 달라서, <strong>비율·취득 방법·예정일</strong>로 비교하는 게 정확해요.</p>
+  </div>
+
+  <h2>함께 보면 좋은 글</h2>
+  <p>오늘 시장 전체 흐름은 <a href="/briefs/2026-12-29.html">12/29 코스피 마감 시황</a>에서 볼 수 있어요. 큰 주주의 주식 거래 공시를 읽는 법은 <a href="/insights/2026-12-17-kakaopay-alipay-exchangeable-bond-disclosure.html">카카오페이 교환사채 공시 해설</a>에서 다뤘어요.</p>
+
+  <div class="disclaimer">
+    <span class="gi gi-chart" aria-hidden="true"></span>출처: 전자공시시스템(DART) 주식소각결정 공시(2026.12.11~12.29 접수분, 개미데이터 자동 수집), <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801716" target="_blank" rel="noopener noreferrer">SK 정정 공시</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800548" target="_blank" rel="noopener noreferrer">노루홀딩스</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801094" target="_blank" rel="noopener noreferrer">강원랜드</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800641" target="_blank" rel="noopener noreferrer">iM금융지주</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801575" target="_blank" rel="noopener noreferrer">KB금융</a>, <a href="https://www.fnnews.com/news/202611251822467724" target="_blank" rel="noopener noreferrer">파이낸셜뉴스(2026.11.25)</a>.
+  </div>
+
+  <div class="caution">
+    <span class="gi gi-alert" aria-hidden="true"></span>이 글은 2026년 12월 29일 20시까지 수집된 공시로 작성했어요. 개미데이터 수집기는 12월 11일부터 운영해 그 이전 공시는 포함하지 않아요. 소각 주식 수와 예정일은 정정 공시로 바뀔 수 있어요. 특정 종목을 사거나 팔라는 뜻이 아니며, 투자 판단과 책임은 본인에게 있어요.
+  </div>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+   {"@type":"Question","name":"요즘 자사주 소각 공시가 많은 이유는 뭔가요?","acceptedAnswer":{"@type":"Answer","text":"2026년 3월 6일 시행된 개정 상법으로 새로 산 자사주는 1년 안에, 기존 보유 자사주는 2027년 9월까지 소각해야 하기 때문이에요. 남기려면 주주총회 승인을 받아야 해요."}},
+   {"@type":"Question","name":"자사주 소각 규모는 무엇으로 비교해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"소각예정금액은 회사마다 장부가나 시세 등 기준이 달라서, 발행주식 총수 대비 소각 주식 수 비율로 비교하는 게 정확해요."}},
+   {"@type":"Question","name":"기취득 자기주식 소각과 장내매수 소각은 어떻게 다른가요?","acceptedAnswer":{"@type":"Answer","text":"기취득은 이미 가진 주식을 없애는 것이라 새 매수세가 없고, 장내매수 소각은 정해진 기간에 시장에서 주식을 사서 없애므로 그 기간 실제 매수세가 생겨요."}}]}
+  </script>
+
+  <div class="footer-nav">
+    <a href="/">홈</a>
+    <a href="/insights.html">인사이트 목록</a>
+    <a href="/market-brief.html">시황분석 목록</a>
+    <a href="/about.html">소개</a>
+    <a href="/data-policy.html">데이터 출처</a>
+    <a href="/privacy.html">개인정보처리방침</a>
+    <a href="/contact.html">문의하기</a>
+  </div>
+</div>
+</body></html>
