@@ -799,9 +799,15 @@
   </url>
   <url>
     <loc>https://www.gemidata.co.kr/insights.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.gemidata.co.kr/insights/2026-12-30-samsung-biologics-cmo-contract-increase-disclosure.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.gemidata.co.kr/insights/2026-12-29-treasury-stock-cancellation-december-67-disclosures.html</loc>
