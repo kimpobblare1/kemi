@@ -5,10 +5,18 @@
   <link>https://www.gemidata.co.kr/insights.html</link>
   <description>개미데이터가 정리하는 경제 개념, 산업·기업 분석, 재테크 실전 팁 모음입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Wed, 30 Dec 2026 11:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 11:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/insights-rss.xml" rel="self" type="application/rss+xml" />
 
   <!-- ⬇⬇⬇ 새 글 발행시 이 자리(최상단)에 <item> 블록 추가 ⬇⬇⬇ -->
+
+  <item>
+    <title>소각 대신 직원에게: 12월 자사주 '보상용 처분' 공시 34곳 전수 분석, 1,435억 원은 어디로 갔나</title>
+    <link>https://www.gemidata.co.kr/insights/2027-01-01-treasury-stock-disposal-employee-compensation-december.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/insights/2027-01-01-treasury-stock-disposal-employee-compensation-december.html</guid>
+    <pubDate>Fri, 01 Jan 2027 11:00:00 +0900</pubDate>
+    <description>상법 개정 뒤 남겨 둔 자사주는 어디로 갈까요? 12월 임직원 보상용 자사주 처분 공시 36건을 DART 원문 숫자로 정리했어요.</description>
+  </item>
 
   <item>
     <title>삼성바이오로직스 2,738억 위탁생산 공시: 자율공시가 '의무공시'로 바뀐 이유와 매출 대비 6.01%의 의미</title>

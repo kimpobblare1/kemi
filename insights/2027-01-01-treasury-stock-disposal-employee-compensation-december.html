@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="alternate" type="application/rss+xml" title="개미데이터 인사이트 RSS" href="https://www.gemidata.co.kr/insights-rss.xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<title>소각 대신 직원에게: 12월 자사주 '보상용 처분' 공시 34곳 전수 분석, 1,435억 원은 어디로 갔나 | 개미데이터</title>
+<link rel="canonical" href="https://www.gemidata.co.kr/insights/2027-01-01-treasury-stock-disposal-employee-compensation-december.html">
+<meta name="description" content="12월 11~31일 DART 자기주식 처분 결정 공시를 개미데이터가 전부 모아 보니 임직원 보상 목적이 34곳·36건, 약 1,435억 원이었어요. 한미반도체·한화 계열 RSU가 금액을 이끌었고, 현대로템 처분가 기준 차이와 의무예탁 읽는 법도 정리했어요.">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="소각 대신 직원에게: 12월 자사주 '보상용 처분' 공시 34곳 전수 분석, 1,435억 원은 어디로 갔나 | 개미데이터">
+<meta property="og:description" content="자사주 보상용 처분 34곳·1,435억 원, 상위 5건이 66%예요.">
+<meta property="og:url" content="https://www.gemidata.co.kr/insights/2027-01-01-treasury-stock-disposal-employee-compensation-december.html">
+<meta property="og:image" content="https://www.gemidata.co.kr/og-image.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<style>
+  :root{
+    --bg:#FFFFFF; --surface:#F6F7F9; --border:#E8EAED;
+    --text:#16181C; --text-soft:#646A73; --accent:#0A7A70; --accent-soft:#E4F6F3;
+    --up:#D42A36; --down:#2563EB;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:'Pretendard', -apple-system, sans-serif; line-height:1.85; font-size:15.5px;
+  }
+  .wrap{ max-width:700px; margin:0 auto; padding:32px 20px 80px; }
+  .back{ display:inline-flex; align-items:center; gap:6px; color:var(--text-soft); text-decoration:none; font-size:13px; font-weight:600; margin-bottom:24px; }
+  .back:hover{ color:var(--accent); }
+  .meta{ font-size:12.5px; color:var(--text-soft); margin-bottom:10px; display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+  .meta .tag{ background:var(--accent-soft); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; }
+  .meta .cat{ background:var(--accent-soft); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; }
+  h1{ font-size:25px; font-weight:800; margin:0 0 20px; line-height:1.4; }
+  h2{ font-size:19px; font-weight:800; margin:34px 0 12px; }
+  h3{ font-size:16px; font-weight:700; margin:22px 0 10px; color:var(--accent); }
+  p{ margin:0 0 18px; }
+  strong{ font-weight:700; }
+  ul, ol{ margin:0 0 18px; padding-left:22px; }
+  li{ margin-bottom:8px; }
+  .up{ color:var(--up); font-weight:700; }
+  .down{ color:var(--down); font-weight:700; }
+  table{ width:100%; border-collapse:collapse; margin:16px 0 24px; font-size:14px; }
+  th, td{ padding:9px 10px; text-align:left; border-bottom:1px solid var(--border); }
+  th{ font-size:12px; color:var(--text-soft); font-weight:700; }
+  .example{ background:var(--surface); border-left:3px solid var(--accent); border-radius:8px; padding:14px 18px; font-size:14px; color:var(--text); margin:16px 0; }
+  .example b{ color: var(--accent); }
+  .caution{ background:#FDECEC; border-left:3px solid var(--up); border-radius:8px; padding:14px 18px; font-size:14px; margin:16px 0; }
+  .insight-box{ background:var(--accent-soft); border-radius:12px; padding:20px 22px; margin:20px 0; }
+  .insight-box h2, .insight-box h3{ margin-top:0; }
+  .disclaimer{ font-size:12.5px; color:var(--text-soft); background:var(--surface); border-radius:8px; padding:12px 16px; margin:28px 0 0; }
+  a{ color:var(--accent); }
+  .footer-nav{ margin-top:48px; padding-top:20px; border-top:1px solid var(--border); font-size:12.5px; color:var(--text-soft); display:flex; gap:16px; flex-wrap:wrap; }
+  .footer-nav a{ color:var(--text-soft); text-decoration:none; }
+  .footer-nav a:hover{ color:var(--accent); }
+  .post-nav{ display:flex; justify-content:space-between; gap:12px; margin-top:32px; padding-top:20px; border-top:1px solid var(--border); font-size:13.5px; }
+  .post-nav a{ color:var(--accent); text-decoration:none; }
+  .topbar{ position:sticky; top:0; z-index:50; background:var(--surface); border-bottom:1px solid var(--border); }
+  .topbar-inner{ max-width:1000px; margin:0 auto; padding:14px 20px 12px; display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .brand{ display:flex; align-items:center; gap:8px; }
+  .brand-mark{ width:22px; height:22px; flex-shrink:0; display:block; }
+  .brand-name{ font-weight:800; font-size:16px; color:var(--text); letter-spacing:-0.01em; }
+  .brand-tag{ font-size:11.5px; color:var(--text-soft); }
+  .tab-nav{ background:var(--surface); border-bottom:1px solid var(--border); }
+  .tab-nav-inner{ max-width:1000px; margin:0 auto; padding:0 20px; display:flex; gap:22px; overflow-x:auto; scrollbar-width:none; }
+  .tab-nav-inner::-webkit-scrollbar{ display:none; }
+  .tab-link{
+    background:none; border:none; white-space:nowrap; flex-shrink:0;
+    padding:12px 2px; font-size:13.5px; font-weight:600; color:var(--text-soft);
+    border-bottom:2px solid transparent; margin-bottom:-1px; transition:color .12s, border-color .12s;
+    text-decoration:none; display:inline-block; position:relative;
+  }
+  .new-badge{
+    position:absolute; top:2px; right:-22px; background:var(--up); color:#fff;
+    font-size:9px; font-weight:800; padding:1.5px 4px; border-radius:6px; letter-spacing:.02em; line-height:1.4;
+  }
+  .tab-link:hover{ color:var(--text); }
+  .tab-link.active{ color:var(--text); border-bottom-color:var(--text); font-weight:700; }
+  @media (max-width:640px){
+    .topbar-inner{ padding:12px 14px 10px; }
+    .tab-nav-inner{ padding:0 14px; gap:16px; }
+  }
+  table.num th, table.num td{ white-space:nowrap; }
+  .bars{ margin:8px 0 22px; }
+  .bar-row{ display:flex; align-items:center; gap:10px; margin-bottom:6px; font-size:13px; }
+  .bar-label{ width:44px; color:var(--text-soft); font-weight:600; flex-shrink:0; }
+  .bar-track{ flex:1; background:var(--surface); border-radius:4px; height:16px; overflow:hidden; }
+  .bar{ display:block; height:100%; background:var(--down); border-radius:4px; }
+  .bar-val{ width:62px; text-align:right; font-weight:700; color:var(--down); flex-shrink:0; }
+  table:not(.num) td:first-child, table:not(.num) th:first-child{ min-width:84px; }
+  .dbars{ margin:8px 0 6px; }
+  .dbar-row{ display:flex; align-items:center; gap:6px; margin-bottom:5px; font-size:12.5px; }
+  .dbar-label{ width:74px; color:var(--text-soft); font-weight:600; flex-shrink:0; }
+  .dbar-neg, .dbar-pos{ flex:1; height:14px; display:flex; background:var(--surface); }
+  .dbar-neg{ justify-content:flex-end; border-radius:4px 0 0 4px; border-right:1px solid var(--text-soft); }
+  .dbar-pos{ border-radius:0 4px 4px 0; }
+  .dbar-neg .bar, .dbar-pos .bar{ display:block; height:100%; }
+  .bar.up{ background:var(--up); } .bar.down{ background:var(--down); }
+  .dbar-val{ width:56px; text-align:right; font-weight:700; flex-shrink:0; }
+  .dbar-sep{ font-size:12px; font-weight:700; color:var(--accent); margin:10px 0 6px; }
+
+  /* gd-fix-20261206 : 디자인 리뷰 반영 */
+  .new-badge{position:static!important;display:inline-block;margin-left:3px;vertical-align:2px;background:#C8323A!important;color:#fff;font-size:9px;font-weight:800;padding:1px 4px!important;line-height:1.3;border-radius:5px}
+  .tab-nav{position:relative}
+  @media (max-width:1040px){.tab-nav::after{content:"";position:absolute;top:0;right:0;bottom:1px;width:36px;pointer-events:none;background:linear-gradient(to right,transparent,var(--surface) 80%)}}
+  .table-scroll{background:linear-gradient(to right,var(--surface) 30%,transparent) left center/24px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right center/24px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.14),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.14),transparent) right center/10px 100% no-repeat scroll}
+  .gd-summary{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:0 0 24px}
+  .gd-summary-title{font-size:13px;font-weight:800;color:var(--accent);margin:0 0 8px;display:flex;align-items:center}
+  .gd-summary ul{margin:0;padding-left:18px}
+  .gd-summary li{font-size:14.5px;line-height:1.65;margin:2px 0;color:var(--text)}
+  .gd-more-btn{display:block;width:100%;margin:6px 0 24px;padding:13px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--accent);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+  .gd-more-btn:hover{border-color:var(--accent)}
+  .post-card.gd-hidden{display:none}
+  .gi{display:inline-block;width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:5px;background:currentColor;flex-shrink:0;-webkit-mask:var(--gi) center/contain no-repeat;mask:var(--gi) center/contain no-repeat}
+.gi-bulb{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 22h4'/%3E%3Cpath d='M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z'/%3E%3C/svg%3E")}
+.gi-clock{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E")}
+.gi-alert{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 17h.01'/%3E%3C/svg%3E")}
+.gi-chart{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M8 16v-5M13 16V8M18 16v-3'/%3E%3C/svg%3E")}
+.gi-pen{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z'/%3E%3C/svg%3E")}
+.gi-eye{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E")}
+.gi-pin{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 17v5'/%3E%3Cpath d='M9 3h6l-1 6 3 3v2H7v-2l3-3z'/%3E%3C/svg%3E")}
+.gi-news{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Cpath d='M7 8h10M7 12h10M7 16h6'/%3E%3C/svg%3E")}
+.gi-book{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z'/%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'/%3E%3C/svg%3E")}
+.gi-mega{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z'/%3E%3Cpath d='M16 9a4 4 0 0 1 0 6'/%3E%3C/svg%3E")}
+.gi-cal{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E")}
+.gi-up{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l6-6 4 4 8-8'/%3E%3Cpath d='M15 7h6v6'/%3E%3C/svg%3E")}
+.gi-down{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7l6 6 4-4 8 8'/%3E%3Cpath d='M15 17h6v-6'/%3E%3C/svg%3E")}
+.gi-chat{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/%3E%3C/svg%3E")}
+.gi-share{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12v8h16v-8'/%3E%3Cpath d='M12 3v13M7 8l5-5 5 5'/%3E%3C/svg%3E")}
+.gi-hand{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-2a2 2 0 0 0-4 0'/%3E%3C/svg%3E")}
+.gi-sun{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
+.gi-moon{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'/%3E%3C/svg%3E")}
+.gi-check{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+h1 .gi,h2 .gi,h3 .gi{color:var(--accent)}
+
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "소각 대신 직원에게: 12월 자사주 '보상용 처분' 공시 34곳 전수 분석, 1,435억 원은 어디로 갔나",
+  "description": "12월 11~31일 DART 자기주식 처분 결정 공시를 개미데이터가 전부 모아 보니 임직원 보상 목적이 34곳·36건, 약 1,435억 원이었어요. 한미반도체·한화 계열 RSU가 금액을 이끌었고, 현대로템 처분가 기준 차이와 의무예탁 읽는 법도 정리했어요.",
+  "datePublished": "2027-01-01T11:00:00+09:00",
+  "dateModified": "2027-01-01T11:00:00+09:00",
+  "author": { "@type": "Organization", "name": "개미데이터" },
+  "publisher": {
+    "@type": "Organization", "name": "개미데이터",
+    "logo": { "@type": "ImageObject", "url": "https://www.gemidata.co.kr/og-image.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.gemidata.co.kr/insights/2027-01-01-treasury-stock-disposal-employee-compensation-december.html" },
+  "image": "https://www.gemidata.co.kr/og-image.png"
+}
+</script>
+<meta property="article:published_time" content="2027-01-01T11:00:00+09:00">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="/" style="text-decoration:none;"><div class="brand"><span class="brand-mark"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" width="22" height="22">
+  <g stroke="#0F9B8E" stroke-width="4.2" stroke-linecap="round" fill="none">
+    <path d="M24 27 Q13 25 8 18"/>
+    <path d="M22 32 Q9 32 5 32"/>
+    <path d="M24 37 Q13 41 9 48"/>
+    <path d="M40 27 Q51 25 56 18"/>
+    <path d="M42 32 Q55 32 59 32"/>
+    <path d="M40 37 Q51 41 55 48"/>
+  </g>
+  <g stroke="#0F9B8E" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M27 11 Q22 4 19 2"/>
+    <path d="M37 11 Q42 4 45 2"/>
+  </g>
+  <circle cx="19" cy="2" r="2.6" fill="#0F9B8E"/>
+  <circle cx="45" cy="2" r="2.6" fill="#0F9B8E"/>
+  <ellipse cx="32" cy="48.5" rx="13.2" ry="12.6" fill="#0F9B8E"/>
+  <circle cx="32" cy="31" r="8.4" fill="#0F9B8E"/>
+  <circle cx="32" cy="15" r="8.8" fill="#0F9B8E"/>
+</svg></span><span class="brand-name">개미데이터</span></div></a>
+    <span class="brand-tag">데일리 코스피 공매도 순위·신용잔고 보는 사이트</span>
+  </div>
+  <nav class="tab-nav">
+    <div class="tab-nav-inner">
+      <a class="tab-link" href="/">홈</a>
+      <a class="tab-link" href="/#shortflow">공매도</a>
+      <a class="tab-link" href="/#creditflow">신용잔고</a>
+      <a class="tab-link" href="/#cap">시가총액</a>
+      <a class="tab-link" href="/#volume">거래량</a>
+      <a class="tab-link" href="/#fluctuation">등락률</a>
+      <a class="tab-link" href="/#instflow">기관매매</a>
+      <a class="tab-link" href="/#foreignflow">외국인매매</a>
+      <a class="tab-link" href="/market-brief.html">시황분석<span class="new-badge">NEW</span></a>
+      <a class="tab-link" href="/flow-archive.html">TOP5 조회</a>
+      <a class="tab-link" href="/guru-portfolio.html">13F 보고서<span class="new-badge">NEW</span></a>
+      <a class="tab-link active" href="/insights.html">인사이트<span class="new-badge">NEW</span></a>
+    </div>
+  </nav>
+</header>
+<div class="wrap">
+  <a class="back" href="/insights.html">← 인사이트 목록으로</a>
+  <div class="meta"><span class="cat">공시 해설</span>2027.01.01</div>
+
+  <h1>소각 대신 직원에게: 12월 자사주 '보상용 처분' 공시 34곳 전수 분석, 1,435억 원은 어디로 갔나</h1>
+
+  <div class="insight-box" style="margin-top:0;">
+    <h3 style="margin-bottom:12px;"><span class="gi gi-pin" aria-hidden="true"></span>3줄 요약</h3>
+    <ol style="margin:0; padding-left:20px;">
+      <li style="margin-bottom:10px;">개미데이터가 12월 11일~31일 DART의 자기주식 처분 결정 공시를 모두 모아 보니 <strong>임직원 보상 목적이 34곳·36건, 처분예정금액 합계 약 1,435억 원</strong>이었어요.</li>
+      <li style="margin-bottom:10px;">건수는 많지만 돈은 몰려 있어요. <strong>상위 5건이 전체 금액의 66%</strong>이고, 한화그룹 6개사 RSU 지급만 약 503억 원이에요. 중간값은 약 10억 원이에요.</li>
+      <li style="margin-bottom:0;">처분 주식은 없어지지 않고 <strong>직원 계좌로 옮겨져 시장에 나올 수 있는 주식</strong>이 돼요. 그래서 소각 공시와는 반대로 읽어야 하고, 처분 가격 기준·의무예탁 여부를 꼭 봐야 해요.</li>
+    </ol>
+  </div>
+
+  <p>12월 31일은 증시가 쉬었지만 공시는 계속 올라왔어요. 현대로템은 직원들에게 자사주 139,650주를 넘겼다는 결과를 알렸고, 우림피티에스는 스톡옵션 행사분을, 노바텍은 특별성과급을 자사주로 주겠다고 공시했어요. 지난 12월 29일 개미데이터는 <a href="/insights/2026-12-29-treasury-stock-cancellation-december-67-disclosures.html">자사주 소각 공시 67곳</a>을 분석했는데요, 이번에는 그 반대편을 봤어요. <strong>없애지 않고 남겨 둔 자사주가 실제로 누구에게 가는지</strong>를 같은 수집 데이터로 전부 세어 본 거예요.</p>
+
+  <h2>1. 12월 31일에 나온 처분 공시 4곳</h2>
+  <p>먼저 마지막 날 공시부터 볼게요. 표의 숫자는 공시 원문 그대로이고, '차이'만 개미데이터가 계산했어요.</p>
+  <div style="overflow-x:auto;">
+  <table class="num">
+    <thead><tr><th>회사</th><th>공시 종류</th><th>주식 수</th><th>1주당 가격</th><th>금액</th><th>받는 사람</th></tr></thead>
+    <tbody>
+      <tr><td>현대로템</td><td>처분 결과</td><td>139,650주</td><td>60,200원</td><td>84억 693만 원</td><td>직원</td></tr>
+      <tr><td>에스넷시스템</td><td>처분 결과</td><td>300,000주</td><td>4,445원</td><td>13억 3,350만 원</td><td>직원 266명 (하반기 성과급)</td></tr>
+      <tr><td>우림피티에스</td><td>처분 결정 2건</td><td>105,000주 + 15,000주</td><td>5,320원 / 4,115원</td><td>5억 5,860만 원 / 6,173만 원</td><td>임직원 (스톡옵션 행사)</td></tr>
+      <tr><td>노바텍</td><td>처분 결정</td><td>1,000주</td><td>13,340원</td><td>1,334만 원</td><td>임직원 (특별성과급, 무상)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>현대로템 공시에는 눈여겨볼 문장이 하나 있어요. 1주당 처분가액 60,200원은 11월 25일 결정 때 적은 가격이고, <strong>실제 처분일(12월 30일) 종가 74,100원으로 계산하면 총액은 103억 4,806만 원</strong>이라고 주석에 따로 적었어요. 같은 주식인데 기준에 따라 약 19억 원(23.1%, 개미데이터 계산) 차이가 나는 거예요. 처분 예정은 139,980주였는데 지급 대상 인원이 줄어 139,650주만 나갔고, 처분 뒤 남은 자사주는 54,309주(0.05%)예요.</p>
+  <p>우림피티에스의 5,320원·4,115원은 지금 주가가 아니라 <strong>스톡옵션을 준 날(2022년 1월)의 종가</strong>예요. 행사 기간이 1월 4일·1월 21일부터 열리니, 직원이 이 가격을 내고 주식을 받아 가는 구조예요.</p>
+
+  <h2>2. 자사주 '처분'이 뭔가요? 소각과 정반대예요</h2>
+  <p>2026년 3월 6일 시행된 3차 개정 상법은 회사가 가진 자사주를 원칙적으로 소각하게 했어요. 다만 <strong>주주총회에서 승인받은 '자기주식 보유·처분계획'에 따른 보유·처분은 가능</strong>해요. 그래서 이번 처분 공시에는 거의 빠짐없이 "보유처분계획 주총 승인일" 칸이 채워져 있어요(한미반도체 3월 20일, 한화에어로스페이스 3월 24일, 우림피티에스 3월 31일 등).</p>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>구분</th><th>소각</th><th>보상용 처분</th></tr></thead>
+    <tbody>
+      <tr><td>주식은 어떻게 되나</td><td>없어져요 (발행주식 감소)</td><td>직원 계좌로 옮겨져요 (발행주식 그대로)</td></tr>
+      <tr><td>시장에서 거래되는 주식</td><td>변화 없음 (원래 잠겨 있던 주식)</td><td>늘어날 수 있어요</td></tr>
+      <tr><td>필요한 절차</td><td>이사회 결의</td><td>주총 승인받은 보유·처분계획 + 이사회 결의</td></tr>
+      <tr><td>기존 자사주 시한</td><td colspan="2">보유·처분계획이 없으면 2027년 9월 5일까지 소각</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="example">
+    <b><span class="gi gi-bulb" aria-hidden="true"></span>비유로 이해하기</b><br>
+    회사 금고에 상품권이 잔뜩 있다고 생각해 보세요. 소각은 상품권을 찢어 버리는 거라 시중의 상품권 수가 줄어요. 보상용 처분은 그 상품권을 직원 월급봉투에 넣어 주는 거예요. 회사는 현금 대신 상품권으로 성과급을 주니 돈이 덜 나가지만, 받은 직원이 언제든 상품권을 팔 수 있어 시중 물량은 늘어날 수 있어요. 단, '몇 년 동안 못 판다'는 조건이 붙은 상품권도 있어요.
+  </div>
+
+  <h2>3. 개미데이터 집계: 12월 11~31일 보상용 처분 34곳·36건</h2>
+  <p>개미데이터 수집기가 12월 11일부터 모은 '주요사항보고서(자기주식처분결정)' 공시를 전부 열어 처분 목적 칸을 읽고 나눴어요. 정정 공시는 원래 결정 한 건으로 세고, 지주회사가 자회사 처분을 대신 알린 공시(매일홀딩스의 매일유업, 한화머시너리앤서비스홀딩스의 한화비전 등)는 뺐어요. 처분 '결과' 보고서도 따로 세지 않았어요.</p>
+  <div class="bars">
+    <div class="bar-row"><span class="bar-label">12/11</span><span class="bar-track"><span class="bar" style="width:42.9%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">3건</span></div>
+    <div class="bar-row"><span class="bar-label">12/14</span><span class="bar-track"><span class="bar" style="width:42.9%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">3건</span></div>
+    <div class="bar-row"><span class="bar-label">12/15</span><span class="bar-track"><span class="bar" style="width:14.3%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">1건</span></div>
+    <div class="bar-row"><span class="bar-label">12/16</span><span class="bar-track"><span class="bar" style="width:14.3%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">1건</span></div>
+    <div class="bar-row"><span class="bar-label">12/18</span><span class="bar-track"><span class="bar" style="width:42.9%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">3건</span></div>
+    <div class="bar-row"><span class="bar-label">12/21</span><span class="bar-track"><span class="bar" style="width:28.6%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">2건</span></div>
+    <div class="bar-row"><span class="bar-label">12/22</span><span class="bar-track"><span class="bar" style="width:57.1%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">4건</span></div>
+    <div class="bar-row"><span class="bar-label">12/23</span><span class="bar-track"><span class="bar" style="width:100.0%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">7건</span></div>
+    <div class="bar-row"><span class="bar-label">12/24</span><span class="bar-track"><span class="bar" style="width:14.3%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">1건</span></div>
+    <div class="bar-row"><span class="bar-label">12/28</span><span class="bar-track"><span class="bar" style="width:42.9%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">3건</span></div>
+    <div class="bar-row"><span class="bar-label">12/29</span><span class="bar-track"><span class="bar" style="width:57.1%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">4건</span></div>
+    <div class="bar-row"><span class="bar-label">12/30</span><span class="bar-track"><span class="bar" style="width:14.3%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">1건</span></div>
+    <div class="bar-row"><span class="bar-label">12/31</span><span class="bar-track"><span class="bar" style="width:42.9%;background:#7A4FBF"></span></span><span class="bar-val" style="color:#7A4FBF">3건</span></div>
+  </div>
+  <p style="font-size:13px;color:var(--text-soft);">날짜별 임직원 보상 목적 자기주식 처분 결정 공시 건수 (접수일 기준). 출처: DART, 개미데이터 집계.</p>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>구분</th><th>건수</th><th>비고</th></tr></thead>
+    <tbody>
+      <tr><td>성과급·상여·격려금 등</td><td>20건</td><td>에스넷·삼천리·SK증권 등</td></tr>
+      <tr><td>RSU·RSA(양도제한조건부주식)</td><td>9건</td><td>한화 계열 6곳, CJ ENM 등</td></tr>
+      <tr><td>우리사주조합 출연</td><td>4건</td><td>현대모비스·SIMPAC·우성·GST</td></tr>
+      <tr><td>스톡옵션 행사</td><td>3건</td><td>SK, 우림피티에스(2건)</td></tr>
+      <tr><td><strong>보상 목적 합계</strong></td><td><strong>36건(34곳)</strong></td><td>코스피 16곳 · 코스닥 18곳</td></tr>
+      <tr><td>보상 외 목적</td><td>5건(4곳)</td><td>자금 조달·인수 대금·대물변제 등</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>금액 순으로 보면 쏠림이 뚜렷해요. 처분예정금액은 대부분 '이사회 결의 전날 종가 × 주식 수'로 적혀 있어요.</p>
+  <div style="overflow-x:auto;">
+  <table class="num">
+    <thead><tr><th>순위</th><th>회사</th><th>주식 수</th><th>처분예정금액</th><th>방식·대상</th><th>공시일</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>한미반도체</td><td>243,041주</td><td>398억 원</td><td>중장기 보상(3년 재직요건)</td><td>12/30</td></tr>
+      <tr><td>2</td><td>한화에어로스페이스</td><td>23,399주</td><td>170억 원</td><td>RSU · 302명</td><td>12/23</td></tr>
+      <tr><td>3</td><td>한화</td><td>145,548주</td><td>133억 원</td><td>RSU · 210명</td><td>12/22</td></tr>
+      <tr><td>4</td><td>현대모비스</td><td>31,919주</td><td>124억 원</td><td>우리사주조합(단체교섭)</td><td>12/18</td></tr>
+      <tr><td>5</td><td>한화솔루션</td><td>514,981주</td><td>116억 원</td><td>RSU · 287명</td><td>12/23</td></tr>
+      <tr><td>6</td><td>SIMPAC (정정)</td><td>1,425,287주</td><td>83억 원</td><td>우리사주조합 출연</td><td>12/23</td></tr>
+      <tr><td>7</td><td>대신증권</td><td>354,245주</td><td>60억 원</td><td>성과급 이연지급 · 17명</td><td>12/14</td></tr>
+      <tr><td>8</td><td>SK</td><td>57,354주</td><td>52억 원</td><td>스톡옵션 행사</td><td>12/11</td></tr>
+      <tr><td>9</td><td>한화시스템</td><td>72,562주</td><td>52억 원</td><td>RSU · 204명</td><td>12/22</td></tr>
+      <tr><td>10</td><td>삼천리 (정정)</td><td>26,450주</td><td>39억 원</td><td>특별상여 · 877명</td><td>12/21</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>36건 중 100억 원이 넘는 건 5건뿐인데, 이 5건이 합계 1,435억 원의 66%를 차지해요. 반대로 절반인 18건은 10억 원이 안 되고, 노바텍(1,334만 원)처럼 직원 몇 명에게 주는 소규모 지급도 많아요. 그룹으로 보면 <strong>한화·한화에어로스페이스·한화솔루션·한화시스템·한화오션·한화비전 6곳의 RSU 지급이 약 503억 원(35%)</strong>이에요. 연말에 RSU 가득(지급 조건 충족) 시점이 몰린 영향으로 보여요. 한화솔루션은 공시에 "2020년 2월~2024년 12월 부여분의 Vesting 기간 종료"라고 적었어요.</p>
+  <p>개미데이터 수급 데이터와 겹치는 종목도 있어요. 한화솔루션은 폐장일인 12월 30일 <a href="/briefs/2026-12-30.html">기관 순매수 3위(+76억 원)</a>였어요. 다만 이번 RSU 주식은 1월 5일부터 지급 예정이라, 30일 매매와 처분은 시점이 달라요. 둘을 곧바로 연결해 해석하지는 않는 게 좋아요.</p>
+  <p>참고로 CEO스코어데일리 조사에서 2025년 시총 500대 기업의 자사주 처분 3조 1,273억 원 중 임직원 보상이 2조 245억 원(64.7%)이었어요. 개미데이터가 모은 12월 공시는 건수로는 88%(41건 중 36건)가 보상 목적이지만, 금액으로는 47%예요. 더블유게임즈 한 건(1,082억 원, 자회사 지분 인수용 차입금 상환)이 보상 외 금액을 크게 키웠기 때문이에요.</p>
+
+  <h2>4. 처분 공시 볼 때 확인할 세 가지</h2>
+  <h3>① 처분 가격이 '언제 가격'인지</h3>
+  <p>같은 '1주당 처분가액' 칸이라도 기준이 제각각이에요. 한미반도체·한화에어로스페이스는 이사회 전날 종가, 우림피티에스는 2022년 스톡옵션 부여일 종가, 현대로템은 결정 당시 가격이에요. 에스넷시스템은 결정 공시에 4,730원을 적었다가 결과 보고서에는 처분일 종가 4,445원을 적었어요. <strong>금액 순위는 참고용으로만 보고, 주식 수와 대상 인원을 함께 보는 게 정확해요.</strong></p>
+  <h3>② 받은 주식을 바로 팔 수 있는지</h3>
+  <p>현대모비스는 우리사주조합에 출연한 주식을 <strong>4년 동안 의무예탁</strong>한다고 적었어요. 이런 경우는 당장 시장에 나오기 어려워요. 반면 성과급·RSU로 직원 개인 계좌에 바로 들어가는 주식은 받은 사람이 언제든 팔 수 있어요. 한화솔루션·한미반도체처럼 "원천징수 상당 주식은 빼고 지급"한다고 밝힌 곳은 실제 지급 주식 수가 공시보다 줄어요.</p>
+  <h3>③ 보상이 아닌 처분은 따로 보기</h3>
+  <p>5건은 보상과 무관했어요. 더블유게임즈는 1,717,003주를 주가수익스왑(PRS, 2년) 계약과 함께 넘겨 차입금을 갚기로 했고, 보로노이(정정)는 운영자금 마련, 엔지켐생명과학(정정)은 다른 회사 주식을 사는 대금으로 자사주를 주기로 했어요. 유티아이는 차입금 대물변제와 교환사채 교환으로 2건이었어요. 이런 처분은 회사 자금 사정과 연결돼 있어서, 보상용 처분과 같은 눈으로 보면 안 돼요.</p>
+
+  <h2>5. 그래서 투자자는 무엇을 보면 될까요?</h2>
+  <p>소각 공시가 "주식 수가 줄어든다"는 뉴스라면, 보상용 처분 공시는 "잠겨 있던 주식이 사람들 손으로 간다"는 뉴스예요. 규모가 발행주식에 비해 아주 작으면(현대로템처럼 처분 후 잔여 0.05% 수준) 영향은 제한적일 수 있지만, 지급 대상이 많고 바로 팔 수 있는 주식이라면 지급일 전후 물량을 확인해 볼 만해요. 공시에서 볼 곳은 세 칸이에요. <strong>처분예정기간(언제 지급되나), 처분상대방과 인원(누구에게 가나), 기타 참고사항의 예탁·원천징수 문구(바로 팔 수 있나)</strong>예요. 개미데이터는 2027년 9월 소각 시한까지 소각과 처분 공시를 계속 모아 비교해 볼게요.</p>
+
+  <div class="insight-box">
+    <h3><span class="gi gi-pin" aria-hidden="true"></span>핵심 정리</h3>
+    <p>12월 11~31일 임직원 보상 목적 자사주 처분 결정은 34곳·36건, 처분예정금액 약 1,435억 원이었어요. 상위 5건이 66%, 한화 계열 RSU가 35%를 차지했어요. 처분 주식은 소각과 달리 직원 계좌로 옮겨져 거래될 수 있으니, <strong>처분 가격 기준·지급 시점·의무예탁 여부</strong>를 함께 보는 게 중요해요.</p>
+  </div>
+
+  <h2>함께 보면 좋은 글</h2>
+  <p>같은 기간 자사주를 없앤 회사들은 <a href="/insights/2026-12-29-treasury-stock-cancellation-december-67-disclosures.html">12월 자사주 소각 공시 67곳 전수 분석</a>에서 볼 수 있어요. 한 해 마지막 장의 흐름은 <a href="/briefs/2026-12-30.html">12/30 코스피 마감 시황</a>에 정리했어요. 큰 주주의 주식 거래 공시를 읽는 법은 <a href="/insights/2026-12-17-kakaopay-alipay-exchangeable-bond-disclosure.html">카카오페이 교환사채 공시 해설</a>에서 다뤘어요.</p>
+
+  <div class="disclaimer">
+    <span class="gi gi-chart" aria-hidden="true"></span>출처: 전자공시시스템(DART) 자기주식처분결정·처분결과 공시(2026.12.11~12.31 접수분, 개미데이터 자동 수집), <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000366" target="_blank" rel="noopener noreferrer">현대로템 처분결과</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000364" target="_blank" rel="noopener noreferrer">에스넷시스템 처분결과</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000533" target="_blank" rel="noopener noreferrer">우림피티에스</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000001" target="_blank" rel="noopener noreferrer">노바텍</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000740" target="_blank" rel="noopener noreferrer">한미반도체</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000695" target="_blank" rel="noopener noreferrer">한화솔루션</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000058" target="_blank" rel="noopener noreferrer">현대모비스</a>, <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000081" target="_blank" rel="noopener noreferrer">더블유게임즈</a>, <a href="https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=217411" target="_blank" rel="noopener noreferrer">법률신문(자기주식 소각 의무화 개정 상법 시행)</a>, <a href="https://ceoscoredaily.com/page/view/2026011914144778544" target="_blank" rel="noopener noreferrer">CEO스코어데일리(2026.01)</a>.
+  </div>
+
+  <div class="caution">
+    <span class="gi gi-alert" aria-hidden="true"></span>이 글은 2027년 1월 1일 오전까지 수집된 공시(12월 31일 접수분 포함)로 작성했어요. 개미데이터 수집기는 12월 11일부터 운영해 그 이전 공시는 포함하지 않아요. 처분 주식 수·금액은 실제 지급 과정과 정정 공시로 바뀔 수 있어요. 특정 종목을 사거나 팔라는 뜻이 아니며, 투자 판단과 책임은 본인에게 있어요.
+  </div>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+   {"@type":"Question","name":"자사주 처분과 자사주 소각은 어떻게 다른가요?","acceptedAnswer":{"@type":"Answer","text":"소각은 주식을 없애 발행주식 수가 줄어요. 처분은 회사가 가진 주식을 직원이나 다른 곳에 넘기는 것이라 주식이 그대로 남고, 시장에서 거래될 수 있는 주식이 늘어날 수 있어요."}},
+   {"@type":"Question","name":"상법 개정 뒤에도 자사주를 직원에게 줄 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 2026년 3월 6일 시행된 개정 상법은 소각을 원칙으로 하지만, 주주총회에서 승인받은 자기주식 보유·처분계획에 따른 보유·처분은 가능해요. 그래서 처분 공시에 주총 승인일이 적혀 있어요."}},
+   {"@type":"Question","name":"자사주 처분 공시에서 무엇을 확인해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"처분 가격의 기준일, 처분예정기간, 처분상대방과 인원, 그리고 우리사주 의무예탁이나 원천징수 공제 같은 기타 참고사항을 함께 보면 실제로 시장에 나올 수 있는 물량을 가늠할 수 있어요."}}]}
+  </script>
+
+  <div class="footer-nav">
+    <a href="/">홈</a>
+    <a href="/insights.html">인사이트 목록</a>
+    <a href="/market-brief.html">시황분석 목록</a>
+    <a href="/about.html">소개</a>
+    <a href="/data-policy.html">데이터 출처</a>
+    <a href="/privacy.html">개인정보처리방침</a>
+    <a href="/contact.html">문의하기</a>
+  </div>
+</div>
+</body></html>
