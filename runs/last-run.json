@@ -1,0 +1,25 @@
+{
+  "started_at": "2027-01-02T03:49:11.215+09:00",
+  "trigger": "schedule",
+  "targets": {
+    "source": "dart/targets.json + 자동 59종목",
+    "mode": "list",
+    "resolved": [],
+    "unresolved": []
+  },
+  "categories": "all",
+  "unknown_categories": [],
+  "period": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+  },
+  "listed_total": 0,
+  "matched": 0,
+  "skipped_already_collected": 0,
+  "collected": 0,
+  "with_errors": 0,
+  "errors": [],
+  "finished_at": "2027-01-02T03:49:12.191+09:00",
+  "latest_count": 252,
+  "api_calls": 1
+}
