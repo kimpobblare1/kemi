@@ -5,8 +5,16 @@
   <link>https://www.gemidata.co.kr/</link>
   <description>개미데이터가 매일 코스피·코스닥 지수, 개인·외국인·기관 수급, 신용잔고 현황을 데이터로 정리하는 시황분석입니다.</description>
   <language>ko-kr</language>
-  <lastBuildDate>Wed, 30 Dec 2026 18:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 17:00:00 +0900</lastBuildDate>
   <atom:link href="https://www.gemidata.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>코스피 주간 마감 5,177 -1.31%…반도체 규제에 밀린 올해 마지막 주, 외국인은 반도체 팔고 코스닥은 5.68% 급등</title>
+    <link>https://www.gemidata.co.kr/briefs/2027-01-02-weekly.html</link>
+    <guid isPermaLink="true">https://www.gemidata.co.kr/briefs/2027-01-02-weekly.html</guid>
+    <pubDate>Sat, 02 Jan 2027 17:00:00 +0900</pubDate>
+    <description>2026년 마지막 주 코스피는 1.31% 내린 5,177.80, 코스닥은 5.68% 오른 779.11로 마감했어요. 배당락·양도세 시한이 흔든 기관·개인 수급, 외국인의 반도체 매도와 바이오·방산 매수, 교차 12건, 공매도, 신용잔고 26.35조·예탁금 93.9조를 주간 단위로 정리했어요.</description>
+  </item>
 
   <item>
     <title>코스피 마감 5,177 -1.16%…폐장일 반도체 규제에 밀렸지만 연간 +22.9%, 코스닥은 2.27% 반등</title>
